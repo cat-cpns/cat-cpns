@@ -4,8 +4,8 @@
 // Tes  : tes                                (label tes, single: true)
 // Tambahkan/naikkan `count` setelah membuat folder paket baru.
 export const PACKAGE_GROUPS = [
-    { label: "Lawas", folder: "data/paket_lawas", prefix: "lawas_", count: 18 },
     { label: "Baru", folder: "baru", prefix: "baru_", count: 3 },
+    { label: "Lawas", folder: "data/paket_lawas", prefix: "lawas_", count: 18 },
     { label: "Tes", folder: "tes", prefix: "tes", count: 1, single: true, name: "tiu_1" },
 ];
 
