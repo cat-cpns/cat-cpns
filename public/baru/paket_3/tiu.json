@@ -1,0 +1,632 @@
+[
+  {
+    "kode": "tiu-114-11",
+    "gambar": "",
+    "soal": "Diketahui: Bilangan m dan n adalah bilangan bulat positif.<br><br>Ditanyakan: Apakah m > 5?<br><br>Pernyataan (1): m × n = 24<br>Pernyataan (2): n − m = 2<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-114-12",
+    "gambar": "",
+    "soal": "Diketahui: Sebuah toko roti menjual roti tawar dan roti manis. Hari ini toko itu menjual 140 roti.<br><br>Ditanyakan: Berapa banyak roti manis yang terjual hari ini?<br><br>Pernyataan (1): Roti manis yang terjual lebih banyak daripada roti tawar.<br>Pernyataan (2): Banyak roti tawar yang terjual merupakan kelipatan 20.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-114-13",
+    "gambar": "",
+    "soal": "Diketahui: Sebuah komunitas lari merencanakan pengeluaran acara jalan sehat untuk dua keperluan, yaitu cetak spanduk dan sewa sound system.<br><br>Ditanyakan: Berapakah total biaya cetak spanduk dan sewa sound system?<br><br>Pernyataan (1): Biaya cetak spanduk lebih kecil daripada biaya sewa sound system.<br>Pernyataan (2): Biaya sewa sound system Rp2.100.000,00, dan jumlah itu 40% lebih besar daripada biaya cetak spanduk.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-114-14",
+    "gambar": "baru/paket_3/img/114_14_tabel.png",
+    "soal": "Diketahui: Dua tim petugas pertamanan memangkas pohon peneduh. Setiap petugas bekerja sama cepat, dan banyak pohon yang dipangkas kedua tim juga sama. Data kedua tim ada pada tabel berikut.<br><br>Ditanyakan: Apakah pemangkasan oleh Tim B selesai dalam waktu tidak lebih dari 12 hari?<br><br>Pernyataan (1): Tim B memiliki 15 petugas.<br>Pernyataan (2): Tim B memiliki paling sedikit 13 petugas.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-114-15",
+    "gambar": "",
+    "soal": "Diketahui: Harga satu botol sampo m rupiah dan harga satu batang sabun n rupiah.<br><br>Ditanyakan: Berapakah harga 3 botol sampo dan 2 batang sabun?<br><br>Pernyataan (1): Harga 9 botol sampo dan 6 batang sabun Rp420.000,00.<br>Pernyataan (2): Harga satu botol sampo Rp30.000,00 lebih mahal daripada harga satu batang sabun.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-55-22",
+    "gambar": "",
+    "soal": "Mulai bulan Juli, operator kereta komuter di Kota X memberikan diskon tarif 30 persen bagi penumpang pada jam sibuk pagi dan sore. Dua bulan setelah diskon berlaku, jumlah penumpang harian kereta komuter naik dari 50 ribu menjadi 68 ribu orang. Kepala dinas perhubungan menyimpulkan bahwa diskon tarif tersebut menjadi penyebab utama naiknya jumlah penumpang kereta komuter.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan kepala dinas tersebut?",
+    "opsi": {
+      "A": "Survei terhadap penumpang baru menunjukkan sebagian besar dari mereka mulai naik kereta karena tarifnya kini lebih murah.",
+      "B": "Jalan tol yang sejajar dengan jalur kereta sempat ditutup untuk perbaikan pada bulan April,",
+      "C": "Sebagian penumpang lama mengeluh gerbong menjadi sangat penuh dan sesak pada jam sibuk pagi maupun sore hari.",
+      "D": "Stasiun kereta komuter di kota itu dicat ulang dengan warna baru sesuai ciri khas perusahaan operator kereta.",
+      "E": "Bersamaan dengan berlakunya diskon, jalan tol yang sejajar dengan jalur kereta ditutup sehingga banyak pengendara beralih ke kereta."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-55-23",
+    "gambar": "",
+    "soal": "Pada musim tanam lalu, Dinas Pertanian Kabupaten X membagikan bibit padi unggul bersubsidi kepada separuh petani di Kecamatan P yang dipilih secara undian. Setelah panen berikutnya selesai, hasil gabah petani penerima bibit naik rata-rata 25 persen dibandingkan musim tanam sebelumnya. Kepala dinas pertanian menyimpulkan bahwa bibit padi unggul tersebut menjadi penyebab utama naiknya hasil panen para petani di kecamatan itu.<br><br>Pernyataan manakah yang paling MEMPERKUAT kesimpulan kepala dinas tersebut?",
+    "opsi": {
+      "A": "Bibit padi unggul itu dikemas dalam karung berlabel dan dibagikan melalui kelompok tani di setiap desa di kecamatan.",
+      "B": "Pada musim tanam yang sama, curah hujan di kecamatan itu jauh lebih merata dan cukup dibandingkan musim tanam sebelumnya.",
+      "C": "Dinas pertanian membutuhkan waktu tiga bulan untuk mengumpulkan data penerima karena banyak petani belum memiliki kartu tani.",
+      "D": "Di kecamatan yang sama, harga jual gabah petani yang memakai bibit lama dengan pupuk yang sama juga tidak naik.",
+      "E": "Hasil panen petani yang tidak terpilih undian dan tetap memakai bibit lama serta pupuk serupa ternyata tidak naik."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-55-24",
+    "gambar": "",
+    "soal": "Sejak dua bulan lalu, sebuah kafe kecil di Jalan A mengadakan pertunjukan musik live pada beberapa malam dalam sepekan. Catatan kasir selama periode itu menunjukkan malam dengan musik live selalu memiliki jumlah pengunjung dua kali lebih banyak daripada malam tanpa musik. Pemilik kafe menyimpulkan bahwa pertunjukan musik live itulah yang membuat kafenya ramai dikunjungi para pembeli.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan pemilik kafe tersebut?",
+    "opsi": {
+      "A": "Pada malam pertunjukan, pengunjung yang ditanya pelayan mengaku sengaja datang karena ingin menonton penampilan musik live itu.",
+      "B": "Musik live hanya diadakan pada malam ketika kafe biasanya sudah ramai, seperti malam Sabtu dan malam Minggu.",
+      "C": "Tahun lalu, kafe itu sempat mengadakan musik live pada malam yang biasanya sepi, seperti malam Senin dan malam Selasa.",
+      "D": "Beberapa warga di sekitar kafe mengeluh suara musik terlalu keras hingga larut malam dan mengganggu waktu istirahat.",
+      "E": "Pemain musik yang tampil di kafe itu sebagian besar adalah mahasiswa dari kampus yang berada di dekatnya."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-55-25",
+    "gambar": "",
+    "soal": "Bagian entri data Perusahaan X menangani ribuan formulir pelanggan setiap hari dengan target waktu penyelesaian yang ketat. Dalam beberapa bulan terakhir, jumlah kesalahan input data terus meningkat sehingga banyak formulir harus diperiksa ulang oleh supervisor. Manajer operasional kemudian menyarankan perusahaan memberi istirahat 10 menit setiap dua jam kerja karena kelelahan membuat kesalahan input data meningkat.<br><br>Pernyataan manakah yang paling MEMPERKUAT alasan manajer operasional tersebut?",
+    "opsi": {
+      "A": "Sebagian besar kesalahan input ternyata terjadi pada formulir yang tulisan tangan pelanggannya sulit dibaca, bukan karena pegawai lelah.",
+      "B": "Beberapa supervisor khawatir istirahat tambahan akan memperlambat penyelesaian formulir dan membuat target harian tim menjadi sulit tercapai.",
+      "C": "Catatan menunjukkan kesalahan input naik tajam setelah pegawai bekerja lebih dari dua jam tanpa jeda istirahat sama sekali.",
+      "D": "Rekap supervisor menunjukkan kecepatan input pegawai sedikit menurun setelah bekerja lebih dari dua jam tanpa jeda istirahat.",
+      "E": "Perusahaan menyediakan ruang istirahat kecil yang dilengkapi kursi empuk, dispenser air minum, dan jendela kaca yang cukup lebar."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-56-01",
+    "gambar": "",
+    "soal": "Sejak awal tahun, Pemerintah Kabupaten X mewajibkan seluruh ASN bersepeda ke kantor setiap hari Jumat sebagai bagian dari gerakan hidup sehat. Enam bulan kemudian, bagian kepegawaian mencatat jumlah izin sakit ASN turun 30 persen dibandingkan periode yang sama tahun sebelumnya. Dalam rapat evaluasi, bupati menyimpulkan bahwa program bersepeda tersebut telah membuat kesehatan para ASN meningkat secara nyata.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan bupati tersebut?",
+    "opsi": {
+      "A": "Sebagian ASN mengaku mudah lelah dan sering terlambat tiba di kantor setiap hari Jumat karena jarak rumah mereka cukup jauh.",
+      "B": "Bersamaan dengan dimulainya program, bagian kepegawaian mewajibkan setiap pengajuan izin sakit dilengkapi surat dokter yang telah diverifikasi.",
+      "C": "Pemeriksaan kesehatan berkala menunjukkan tekanan darah rata-rata ASN peserta program menjadi lebih stabil dalam enam bulan terakhir ini.",
+      "D": "Pada bulan yang sama, bagian kepegawaian memperketat syarat pengajuan cuti tahunan dengan persetujuan langsung dari kepala dinas.",
+      "E": "Seiring dimulainya program, pemerintah kabupaten membangun jalur sepeda di sepanjang jalan utama menuju kompleks perkantoran daerah."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-112-10",
+    "gambar": "",
+    "soal": "Penerbit mencetak buku dalam beberapa gelombang. Setiap gelombang mencetak buku dalam jumlah yang sama. Dua rencana cetak manakah yang menghasilkan jumlah buku sama?",
+    "opsi": {
+      "A": "35 × 342 dan 42 × 283",
+      "B": "28 × 185 dan 35 × 150",
+      "C": "36 × 343 dan 63 × 176",
+      "D": "24 × 136 dan 32 × 102",
+      "E": "12 × 320 dan 15 × 266"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kesetaraan Perkalian",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-112-11",
+    "gambar": "",
+    "soal": "(@ Perkalian mana yang hasilnya sama?",
+    "opsi": {
+      "A": "32 × 297 dan 72 × 132",
+      "B": "45 × 376 dan 72 × 236",
+      "C": "28 × 357 dan 49 × 224",
+      "D": "45 × 238 dan 63 × 169",
+      "E": "25 × 441 dan 35 × 305"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kesetaraan Perkalian",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-112-12",
+    "gambar": "",
+    "soal": "Pasangan bentuk perkalian berikut yang bernilai sama adalah...",
+    "opsi": {
+      "A": "305 × 26 dan 121 × 65",
+      "B": "342 × 28 dan 152 × 63",
+      "C": "414 × 44 dan 204 × 99",
+      "D": "351 × 24 dan 166 × 54",
+      "E": "272 × 72 dan 206 × 96"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kesetaraan Perkalian",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-101-24",
+    "gambar": "",
+    "soal": "Sebuah toko alat tulis membagi pensil sama rata ke beberapa etalase. Pembagian mana yang menghasilkan jumlah pensil per etalase sama besar?",
+    "opsi": {
+      "A": "592 ÷ 37 dan 435 ÷ 29",
+      "B": "572 ÷ 22 dan 864 ÷ 36",
+      "C": "868 ÷ 28 dan 992 ÷ 31",
+      "D": "1.443 ÷ 39 dan 585 ÷ 15",
+      "E": "493 ÷ 29 dan 646 ÷ 38"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kesetaraan Pembagian",
+      "topik": "Kesetaraan Pembagian",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-304-04",
+    "gambar": "",
+    "soal": "Pasangan hitungan manakah yang nilainya sama?",
+    "opsi": {
+      "A": "882 ÷ 49 dan 1.113 ÷ 53",
+      "B": "1.638 ÷ 39 dan 2.184 ÷ 52",
+      "C": "2.254 ÷ 49 dan 816 ÷ 17",
+      "D": "702 ÷ 39 dan 1.092 ÷ 52",
+      "E": "969 ÷ 19 dan 2.444 ÷ 47"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kesetaraan Pembagian",
+      "topik": "Kesetaraan Pembagian",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-55-17",
+    "gambar": "",
+    "soal": "Pada awal tahun, pemerintah desa membuka balai latihan kerja di Desa P yang menyediakan pelatihan menjahit, perbengkelan, dan pengolahan makanan. Satu tahun setelah balai dibuka, data kependudukan desa menunjukkan tingkat pengangguran warga turun dari 14 persen menjadi 8 persen. Kepala desa menyimpulkan bahwa balai latihan kerja tersebut telah berhasil membantu warga yang menganggur memperoleh pekerjaan tetap.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan kepala desa tersebut?",
+    "opsi": {
+      "A": "Sebagian besar lulusan pelatihan menjahit kini bekerja tetap di usaha konveksi yang baru dibuka oleh warga di desa itu.",
+      "B": "Peserta pelatihan perbengkelan menilai peralatan di balai latihan kerja sudah sangat tua dan sering rusak ketika sedang dipakai berlatih.",
+      "C": "Balai latihan kerja itu dibuka setiap hari Senin sampai Sabtu dan dapat diikuti warga tanpa dipungut biaya apa pun.",
+      "D": "Sepanjang tahun setelah balai dibuka, banyak warga yang menganggur pindah ke kota sehingga tidak lagi tercatat dalam data Desa P.",
+      "E": "Dua tahun sebelum balai dibuka, banyak warga menganggur sudah pindah ke kota sehingga tidak tercatat dalam data Desa P."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperlemah Argumen",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-55-18",
+    "gambar": "",
+    "soal": "Banyak siswa SMA X mengaku jarang sarapan di rumah karena harus berangkat sangat pagi untuk menghindari kemacetan di jalan. Guru juga mengamati bahwa sebagian siswa tampak lesu dan sulit fokus mengikuti penjelasan pada jam pelajaran pertama. Wakil kepala sekolah menyarankan sekolah menyediakan sarapan gratis setiap pagi karena siswa yang tidak sarapan sulit berkonsentrasi saat belajar.<br><br>Pernyataan manakah yang paling MEMPERKUAT alasan wakil kepala sekolah tersebut?",
+    "opsi": {
+      "A": "Penelitian di sekolah lain menemukan konsentrasi siswa lebih dipengaruhi lamanya tidur malam daripada kebiasaan sarapan pada pagi hari.",
+      "B": "Data sekolah menunjukkan nilai kuis jam pertama siswa yang tidak sarapan lebih rendah daripada nilai siswa yang sarapan.",
+      "C": "Penyediaan sarapan gratis setiap pagi akan membutuhkan biaya yang besar dan tenaga tambahan untuk menyiapkan makanan bagi siswa.",
+      "D": "Catatan guru memperlihatkan nilai kuis jam pertama siswa kelas sepuluh hampir sama dengan nilai siswa kelas sebelas.",
+      "E": "Sebagian siswa lebih suka membawa bekal dari rumah karena sudah terbiasa dengan masakan buatan orang tua mereka."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperkuat Argumen",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-55-19",
+    "gambar": "",
+    "soal": "Sejak awal tahun lalu, Puskesmas X membuka klinik berhenti merokok yang memberikan pendampingan mingguan selama tiga bulan bagi warga perokok yang ingin berhenti. Laporan akhir tahun lalu mencatat 70 persen peserta klinik berhasil berhenti merokok sepenuhnya setelah program pendampingan selesai. Kepala puskesmas menyimpulkan bahwa klinik tersebut sangat efektif membuat para perokok di wilayah kerjanya berhenti merokok.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan kepala puskesmas tersebut?",
+    "opsi": {
+      "A": "Peserta hanya diterima bila sudah mengurangi jumlah rokok atas usaha sendiri dan lulus wawancara motivasi sebelum program dimulai.",
+      "B": "Pemeriksaan kadar karbon monoksida napas membuktikan bahwa peserta yang mengaku berhenti memang sudah tidak merokok lagi hingga akhir program.",
+      "C": "Mulai tahun ini, calon peserta baru hanya diterima bila sudah mengurangi jumlah rokok atas usaha sendiri sebelum mendaftar.",
+      "D": "Jadwal pendampingan mingguan itu diadakan pada sore hari sehingga ruang tunggu puskesmas menjadi lebih ramai daripada biasanya.",
+      "E": "Klinik itu juga membagikan brosur tentang bahaya asap rokok kepada keluarga peserta setiap kali pertemuan mingguan berlangsung di puskesmas."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperlemah Argumen",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-55-20",
+    "gambar": "",
+    "soal": "Pendapatan pedagang di pasar tradisional Kota X terus menurun dalam dua tahun terakhir karena jumlah pembeli makin sedikit. Kondisi pasar yang becek dan kotor pada musim hujan juga sering dikeluhkan oleh para pengunjung yang datang berbelanja. Kepala dinas perdagangan menyarankan pembangunan pasar modern untuk menaikkan pendapatan pedagang karena pembeli enggan datang ke pasar yang becek.<br><br>Pernyataan manakah yang paling MEMPERLEMAH alasan kepala dinas tersebut?",
+    "opsi": {
+      "A": "Survei pembeli menunjukkan alasan utama mereka enggan datang adalah lokasi pasar yang jauh dan sulit parkir, bukan kondisi becek.",
+      "B": "Penghitungan petugas pasar menunjukkan jumlah pembeli selalu turun sangat drastis pada hari-hari hujan ketika lantai pasar tergenang air kotor.",
+      "C": "Menurut survei pembeli, alasan utama mereka memilih pedagang langganan adalah harga yang murah, bukan kebersihan lapak pedagang itu.",
+      "D": "Pembangunan pasar modern diperkirakan membutuhkan anggaran yang besar dan waktu pengerjaan sekitar dua tahun hingga benar-benar selesai dibangun.",
+      "E": "Sebagian pedagang sudah lama berjualan di pasar itu secara turun-temurun sejak zaman orang tua dan kakek mereka dahulu."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperlemah Argumen",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-55-21",
+    "gambar": "",
+    "soal": "Sejak tiga tahun lalu, Pemerintah Kabupaten X bersama warga menanam ribuan bibit mangrove di sepanjang pesisir yang rawan terkikis gelombang laut. Pengukuran terbaru tahun ini menunjukkan luas pantai yang hilang akibat abrasi berkurang rata-rata 40 persen dibandingkan sebelum penanaman. Kepala dinas lingkungan hidup menyimpulkan bahwa penanaman mangrove menjadi penyebab utama berkurangnya abrasi di pesisir kabupaten itu.<br><br>Pernyataan manakah yang paling MEMPERKUAT kesimpulan kepala dinas tersebut?",
+    "opsi": {
+      "A": "Pada periode yang sama, tinggi gelombang laut di perairan kabupaten itu tercatat menurun karena perubahan pola angin musiman.",
+      "B": "Sebagian nelayan mengeluh perahu mereka kini sulit ditambatkan karena akar mangrove yang lebat menutupi sebagian tepi pantai desa.",
+      "C": "Abrasi paling berkurang di pantai dengan mangrove paling rapat, dan makin jarang mangrovenya makin kecil penurunan abrasinya.",
+      "D": "Tangkapan kepiting paling banyak di pantai dengan mangrove paling rapat, dan makin jarang mangrovenya makin sedikit kepitingnya.",
+      "E": "Bibit mangrove yang ditanam berasal dari kebun pembibitan milik kelompok tani setempat di desa sekitar pesisir kabupaten itu."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperkuat Argumen",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-71-07",
+    "gambar": "",
+    "soal": "Pasangan perkalian berikut yang menghasilkan nilai sama adalah...",
+    "opsi": {
+      "A": "140 × 130 = 700 × 27",
+      "B": "720 × 65 = 350 × 130",
+      "C": "440 × 390 = 220 × 78",
+      "D": "240 × 200 = 600 × 80",
+      "E": "800 × 90 = 160 × 460"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-77-06",
+    "gambar": "",
+    "soal": "Manakah pasangan pembagian yang hasil kiri dan kanannya sama?",
+    "opsi": {
+      "A": "3.200 ÷ 280 dan 1.280 ÷ 112",
+      "B": "2.990 ÷ 1.050 dan 480 ÷ 168",
+      "C": "300 ÷ 540 dan 1.150 ÷ 207",
+      "D": "3.000 ÷ 1.350 dan 180 ÷ 78",
+      "E": "4.800 ÷ 560 dan 1.350 ÷ 154"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Pembagian",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-71-08",
+    "gambar": "",
+    "soal": "Persamaan perkalian yang bernilai benar adalah...",
+    "opsi": {
+      "A": "87 × 91 = 29 × 282",
+      "B": "72 × 40 = 18 × 156",
+      "C": "86 × 19 = 43 × 37",
+      "D": "75 × 28 = 25 × 82",
+      "E": "84 × 62 = 21 × 248"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-77-10",
+    "gambar": "",
+    "soal": "Pasangan pembagian berikut yang menghasilkan nilai sama adalah...",
+    "opsi": {
+      "A": "300 ÷ 320 dan 1.260 ÷ 1.440",
+      "B": "720 ÷ 420 dan 250 ÷ 150",
+      "C": "1.540 ÷ 1.760 dan 840 ÷ 960",
+      "D": "1.200 ÷ 1.050 dan 800 ÷ 710",
+      "E": "510 ÷ 320 dan 660 ÷ 440"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Pembagian",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-71-09",
+    "gambar": "",
+    "soal": "Manakah pasangan perkalian yang hasil kiri dan kanannya sama?",
+    "opsi": {
+      "A": "75 × 78 = 25 × 228",
+      "B": "89 × 48 = 22 × 192",
+      "C": "56 × 74 = 14 × 292",
+      "D": "57 × 65 = 19 × 195",
+      "E": "92 × 55 = 46 × 104"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-120-02",
+    "gambar": "baru/paket_3/img/120_02_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_3/img/120_02_A.png",
+      "B": "baru/paket_3/img/120_02_B.png",
+      "C": "baru/paket_3/img/120_02_C.png",
+      "D": "baru/paket_3/img/120_02_D.png",
+      "E": "baru/paket_3/img/120_02_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-121-02",
+    "gambar": "baru/paket_3/img/121_02_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_3/img/121_02_A.png",
+      "B": "baru/paket_3/img/121_02_B.png",
+      "C": "baru/paket_3/img/121_02_C.png",
+      "D": "baru/paket_3/img/121_02_D.png",
+      "E": "baru/paket_3/img/121_02_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-123-02",
+    "gambar": "baru/paket_3/img/123_02_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_3/img/123_02_A.png",
+      "B": "baru/paket_3/img/123_02_B.png",
+      "C": "baru/paket_3/img/123_02_C.png",
+      "D": "baru/paket_3/img/123_02_D.png",
+      "E": "baru/paket_3/img/123_02_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-124-02",
+    "gambar": "baru/paket_3/img/124_02_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_3/img/124_02_A.png",
+      "B": "baru/paket_3/img/124_02_B.png",
+      "C": "baru/paket_3/img/124_02_C.png",
+      "D": "baru/paket_3/img/124_02_D.png",
+      "E": "baru/paket_3/img/124_02_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-125-02",
+    "gambar": "baru/paket_3/img/125_02_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_3/img/125_02_A.png",
+      "B": "baru/paket_3/img/125_02_B.png",
+      "C": "baru/paket_3/img/125_02_C.png",
+      "D": "baru/paket_3/img/125_02_D.png",
+      "E": "baru/paket_3/img/125_02_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-103-02",
+    "gambar": "baru/paket_3/img/103_02_tabel.png",
+    "soal": "Perhatikan tabel berikut!<br><br>Nilai x yang tepat adalah ...",
+    "opsi": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "8"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Tabel",
+      "topik": "Deret Tabel",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-149-02",
+    "gambar": "baru/paket_3/img/149_02_tabel.png",
+    "soal": "Perhatikan tabel berikut!<br><br>Nilai suku ke-25 adalah ...",
+    "opsi": {
+      "A": "93",
+      "B": "98",
+      "C": "103",
+      "D": "108",
+      "E": "113"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Tabel",
+      "topik": "Tabel Urutan",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-150-02",
+    "gambar": "baru/paket_3/img/150_02_tabel.png",
+    "soal": "Perhatikan tabel berikut!<br><br>Nilai x yang tepat adalah ...",
+    "opsi": {
+      "A": "131",
+      "B": "133",
+      "C": "135",
+      "D": "137",
+      "E": "139"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Tabel",
+      "topik": "Deret Tabel",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-153-02",
+    "gambar": "baru/paket_3/img/153_02_tabel.png",
+    "soal": "Perhatikan pola kotak berikut!<br><br>Nilai x yang tepat adalah ...",
+    "opsi": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "18",
+      "E": "20"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Tabel",
+      "topik": "Deret Tabel",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-254-02",
+    "gambar": "baru/paket_3/img/254_02_tabel.png",
+    "soal": "Perhatikan tabel berikut!<br><br>Nilai x yang tepat untuk melengkapi pola pada tabel adalah ...",
+    "opsi": {
+      "A": "84",
+      "B": "89",
+      "C": "94",
+      "D": "99",
+      "E": "104"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Tabel",
+      "topik": "Tabel Urutan",
+      "jawaban_benar": "C"
+    }
+  }
+]
