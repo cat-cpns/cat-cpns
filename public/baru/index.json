@@ -1101,180 +1101,209 @@
       "file": "tkp.json",
       "no": 110
     },
+    "twk-adapt-01": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 1,
+      "adaptasi": true
+    },
+    "twk-adapt-02": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 2,
+      "adaptasi": true
+    },
+    "twk-adapt-03": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 3,
+      "adaptasi": true
+    },
+    "twk-adapt-04": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 4,
+      "adaptasi": true
+    },
+    "twk-adapt-05": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 5,
+      "adaptasi": true
+    },
+    "twk-adapt-06": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 6,
+      "adaptasi": true
+    },
+    "twk-adapt-07": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 7,
+      "adaptasi": true
+    },
+    "twk-adapt-08": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 8,
+      "adaptasi": true
+    },
+    "twk-adapt-09": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 9,
+      "adaptasi": true
+    },
+    "twk-adapt-10": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 10,
+      "adaptasi": true
+    },
+    "twk-adapt-11": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 11,
+      "adaptasi": true
+    },
+    "twk-adapt-12": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 12,
+      "adaptasi": true
+    },
+    "twk-adapt-13": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 13,
+      "adaptasi": true
+    },
+    "twk-adapt-14": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 14,
+      "adaptasi": true
+    },
+    "twk-adapt-15": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 15,
+      "adaptasi": true
+    },
+    "twk-adapt-16": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 16,
+      "adaptasi": true
+    },
+    "twk-adapt-17": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 17,
+      "adaptasi": true
+    },
+    "twk-adapt-18": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 18,
+      "adaptasi": true
+    },
+    "twk-adapt-19": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 19,
+      "adaptasi": true
+    },
+    "twk-adapt-20": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 20,
+      "adaptasi": true
+    },
+    "twk-adapt-21": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 21,
+      "adaptasi": true
+    },
+    "twk-adapt-22": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 22,
+      "adaptasi": true
+    },
+    "twk-adapt-23": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 23,
+      "adaptasi": true
+    },
+    "twk-adapt-24": {
+      "paket": "paket_3",
+      "file": "twk.json",
+      "no": 24,
+      "adaptasi": true
+    },
     "twk-63-13": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 1
-    },
-    "twk-63-14": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 2
-    },
-    "twk-63-15": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 3
-    },
-    "twk-67-01": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 4
-    },
-    "twk-67-02": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 5
-    },
-    "twk-67-03": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 6
-    },
-    "twk-96-13": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 7
-    },
-    "twk-96-14": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 8
-    },
-    "twk-96-15": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 9
-    },
-    "twk-207-01": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 10
-    },
-    "twk-207-02": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 11
-    },
-    "twk-207-03": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 12
-    },
-    "twk-100-08": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 13
-    },
-    "twk-100-09": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 14
-    },
-    "twk-189-04": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 15
-    },
-    "twk-189-05": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 16
-    },
-    "twk-189-06": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 17
-    },
-    "twk-189-07": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 18
-    },
-    "twk-90-12": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 19
-    },
-    "twk-90-14": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 20
-    },
-    "twk-211-01": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 21
-    },
-    "twk-211-03": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 22
-    },
-    "twk-211-04": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 23
-    },
-    "twk-211-06": {
-      "paket": "paket_3",
-      "file": "twk.json",
-      "no": 24
-    },
-    "twk-89-13": {
       "paket": "paket_3",
       "file": "twk.json",
       "no": 25
     },
-    "twk-89-14": {
+    "twk-63-14": {
       "paket": "paket_3",
       "file": "twk.json",
       "no": 26
     },
-    "twk-89-15": {
+    "twk-96-13": {
       "paket": "paket_3",
       "file": "twk.json",
       "no": 27
     },
-    "twk-224-01": {
+    "twk-100-08": {
       "paket": "paket_3",
       "file": "twk.json",
       "no": 28
     },
-    "twk-224-02": {
+    "twk-90-12": {
       "paket": "paket_3",
       "file": "twk.json",
       "no": 29
     },
-    "twk-224-03": {
+    "twk-89-13": {
       "paket": "paket_3",
       "file": "twk.json",
       "no": 30
     },
-    "tiu-114-11": {
+    "tiu-adapt-01": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 31
+      "no": 31,
+      "adaptasi": true
     },
-    "tiu-114-12": {
+    "tiu-adapt-02": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 32
+      "no": 32,
+      "adaptasi": true
     },
-    "tiu-114-13": {
+    "tiu-adapt-03": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 33
+      "no": 33,
+      "adaptasi": true
     },
-    "tiu-114-14": {
+    "tiu-adapt-04": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 34
+      "no": 34,
+      "adaptasi": true
     },
-    "tiu-114-15": {
+    "tiu-adapt-05": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 35
+      "no": 35,
+      "adaptasi": true
     },
     "tiu-55-22": {
       "paket": "paket_3",
@@ -1301,52 +1330,52 @@
       "file": "tiu.json",
       "no": 40
     },
-    "tiu-112-10": {
+    "tiu-55-17": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 41
     },
-    "tiu-112-11": {
+    "tiu-55-18": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 42
     },
-    "tiu-112-12": {
+    "tiu-55-19": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 43
     },
-    "tiu-101-24": {
+    "tiu-55-20": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 44
     },
-    "tiu-304-04": {
+    "tiu-55-21": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 45
     },
-    "tiu-55-17": {
+    "tiu-114-11": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 46
     },
-    "tiu-55-18": {
+    "tiu-114-12": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 47
     },
-    "tiu-55-19": {
+    "tiu-114-13": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 48
     },
-    "tiu-55-20": {
+    "tiu-114-14": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 49
     },
-    "tiu-55-21": {
+    "tiu-114-15": {
       "paket": "paket_3",
       "file": "tiu.json",
       "no": 50
@@ -1401,30 +1430,35 @@
       "file": "tiu.json",
       "no": 60
     },
-    "tiu-103-02": {
+    "tiu-adapt-06": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 61
+      "no": 61,
+      "adaptasi": true
     },
-    "tiu-149-02": {
+    "tiu-adapt-07": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 62
+      "no": 62,
+      "adaptasi": true
     },
-    "tiu-150-02": {
+    "tiu-adapt-08": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 63
+      "no": 63,
+      "adaptasi": true
     },
-    "tiu-153-02": {
+    "tiu-adapt-09": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 64
+      "no": 64,
+      "adaptasi": true
     },
-    "tiu-254-02": {
+    "tiu-adapt-10": {
       "paket": "paket_3",
       "file": "tiu.json",
-      "no": 65
+      "no": 65,
+      "adaptasi": true
     },
     "tkp-83-01": {
       "paket": "paket_3",

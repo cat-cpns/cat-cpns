@@ -1,93 +1,103 @@
 [
   {
-    "kode": "tiu-114-11",
+    "kode": "tiu-adapt-01",
     "gambar": "",
-    "soal": "Diketahui: Bilangan m dan n adalah bilangan bulat positif.<br><br>Ditanyakan: Apakah m > 5?<br><br>Pernyataan (1): m × n = 24<br>Pernyataan (2): n − m = 2<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "soal": "Semua peserta yang lulus seleksi administrasi mendapat kartu ujian. Sebagian peserta yang hadir hari ini tidak mendapat kartu ujian.<br><br>Kesimpulan yang tepat adalah ...",
     "opsi": {
-      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
-      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
-      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
-      "D": "Masing-masing pernyataan saja sudah cukup.",
-      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+      "A": "Semua peserta yang hadir hari ini lulus seleksi administrasi",
+      "B": "Sebagian peserta yang hadir hari ini tidak lulus seleksi administrasi",
+      "C": "Semua pemegang kartu ujian lulus seleksi administrasi",
+      "D": "Tidak ada peserta yang hadir hari ini yang lulus seleksi administrasi",
+      "E": "Sebagian peserta yang lulus seleksi tidak mendapat kartu ujian"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Kecukupan Data",
-      "topik": "Kecukupan Data",
-      "jawaban_benar": "C"
-    }
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_15:tiu.json#6"
   },
   {
-    "kode": "tiu-114-12",
+    "kode": "tiu-adapt-02",
     "gambar": "",
-    "soal": "Diketahui: Sebuah toko roti menjual roti tawar dan roti manis. Hari ini toko itu menjual 140 roti.<br><br>Ditanyakan: Berapa banyak roti manis yang terjual hari ini?<br><br>Pernyataan (1): Roti manis yang terjual lebih banyak daripada roti tawar.<br>Pernyataan (2): Banyak roti tawar yang terjual merupakan kelipatan 20.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "soal": "Jika gudang banjir, maka stok barang rusak. Stok barang tidak rusak.<br><br>Kesimpulan yang tepat adalah ...",
     "opsi": {
-      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
-      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
-      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
-      "D": "Masing-masing pernyataan saja sudah cukup.",
-      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+      "A": "Gudang banjir",
+      "B": "Gudang tidak banjir",
+      "C": "Gudang banjir tetapi sebentar",
+      "D": "Stok barang rusak sebagian",
+      "E": "Tidak dapat disimpulkan"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Kecukupan Data",
-      "topik": "Kecukupan Data",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_15:tiu.json#8"
+  },
+  {
+    "kode": "tiu-adapt-03",
+    "gambar": "",
+    "soal": "Semua pegawai loket wajib memakai seragam. Andi tidak memakai seragam.<br><br>Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Andi bukan pegawai loket atau Andi melanggar kewajiban",
+      "B": "Andi pasti bukan pegawai loket",
+      "C": "Andi pasti pegawai loket yang malas",
+      "D": "Semua yang memakai seragam adalah pegawai loket",
+      "E": "Tidak ada pegawai loket yang melanggar aturan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
       "jawaban_benar": "A"
-    }
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_15:tiu.json#9"
   },
   {
-    "kode": "tiu-114-13",
+    "kode": "tiu-adapt-04",
     "gambar": "",
-    "soal": "Diketahui: Sebuah komunitas lari merencanakan pengeluaran acara jalan sehat untuk dua keperluan, yaitu cetak spanduk dan sewa sound system.<br><br>Ditanyakan: Berapakah total biaya cetak spanduk dan sewa sound system?<br><br>Pernyataan (1): Biaya cetak spanduk lebih kecil daripada biaya sewa sound system.<br>Pernyataan (2): Biaya sewa sound system Rp2.100.000,00, dan jumlah itu 40% lebih besar daripada biaya cetak spanduk.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "soal": "Semua pelamar yang melampirkan ijazah terverifikasi lanjut ke tahap wawancara. Sebagian pelamar hari ini tidak lanjut ke tahap wawancara.<br><br>Kesimpulan yang tepat adalah ...",
     "opsi": {
-      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
-      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
-      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
-      "D": "Masing-masing pernyataan saja sudah cukup.",
-      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+      "A": "Semua pelamar hari ini melampirkan ijazah terverifikasi",
+      "B": "Sebagian pelamar hari ini tidak melampirkan ijazah terverifikasi",
+      "C": "Tidak ada pelamar hari ini yang lanjut wawancara",
+      "D": "Semua yang lanjut wawancara melampirkan ijazah terverifikasi",
+      "E": "Sebagian yang melampirkan ijazah terverifikasi tidak lanjut wawancara"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Kecukupan Data",
-      "topik": "Kecukupan Data",
-      "jawaban_benar": "D"
-    }
-  },
-  {
-    "kode": "tiu-114-14",
-    "gambar": "baru/paket_3/img/114_14_tabel.png",
-    "soal": "Diketahui: Dua tim petugas pertamanan memangkas pohon peneduh. Setiap petugas bekerja sama cepat, dan banyak pohon yang dipangkas kedua tim juga sama. Data kedua tim ada pada tabel berikut.<br><br>Ditanyakan: Apakah pemangkasan oleh Tim B selesai dalam waktu tidak lebih dari 12 hari?<br><br>Pernyataan (1): Tim B memiliki 15 petugas.<br>Pernyataan (2): Tim B memiliki paling sedikit 13 petugas.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
-    "opsi": {
-      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
-      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
-      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
-      "D": "Masing-masing pernyataan saja sudah cukup.",
-      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
     },
-    "info": {
-      "kategori": "TIU",
-      "sub_kategori": "Kecukupan Data",
-      "topik": "Kecukupan Data",
-      "jawaban_benar": "D"
-    }
+    "adaptasi": true,
+    "sumber": "lawas:paket_17:tiu.json#1"
   },
   {
-    "kode": "tiu-114-15",
+    "kode": "tiu-adapt-05",
     "gambar": "",
-    "soal": "Diketahui: Harga satu botol sampo m rupiah dan harga satu batang sabun n rupiah.<br><br>Ditanyakan: Berapakah harga 3 botol sampo dan 2 batang sabun?<br><br>Pernyataan (1): Harga 9 botol sampo dan 6 batang sabun Rp420.000,00.<br>Pernyataan (2): Harga satu botol sampo Rp30.000,00 lebih mahal daripada harga satu batang sabun.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "soal": "Tidak ada kendaraan operasional yang boleh dipakai untuk keperluan pribadi. Mobil yang dikendarai Pak Beni untuk berkemah adalah kendaraan operasional.<br><br>Kesimpulan yang tepat adalah ...",
     "opsi": {
-      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
-      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
-      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
-      "D": "Masing-masing pernyataan saja sudah cukup.",
-      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+      "A": "Pak Beni tidak melanggar aturan",
+      "B": "Pak Beni melanggar ketentuan penggunaan kendaraan operasional",
+      "C": "Berkemah termasuk kegiatan dinas",
+      "D": "Kendaraan operasional boleh dipakai saat hari libur",
+      "E": "Tidak dapat disimpulkan"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Kecukupan Data",
-      "topik": "Kecukupan Data",
-      "jawaban_benar": "A"
-    }
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_17:tiu.json#4"
   },
   {
     "kode": "tiu-55-22",
@@ -180,96 +190,6 @@
     }
   },
   {
-    "kode": "tiu-112-10",
-    "gambar": "",
-    "soal": "Penerbit mencetak buku dalam beberapa gelombang. Setiap gelombang mencetak buku dalam jumlah yang sama. Dua rencana cetak manakah yang menghasilkan jumlah buku sama?",
-    "opsi": {
-      "A": "35 × 342 dan 42 × 283",
-      "B": "28 × 185 dan 35 × 150",
-      "C": "36 × 343 dan 63 × 176",
-      "D": "24 × 136 dan 32 × 102",
-      "E": "12 × 320 dan 15 × 266"
-    },
-    "info": {
-      "kategori": "TIU",
-      "sub_kategori": "Kesetaraan Perkalian",
-      "topik": "Kesetaraan Perkalian",
-      "jawaban_benar": "D"
-    }
-  },
-  {
-    "kode": "tiu-112-11",
-    "gambar": "",
-    "soal": "(@ Perkalian mana yang hasilnya sama?",
-    "opsi": {
-      "A": "32 × 297 dan 72 × 132",
-      "B": "45 × 376 dan 72 × 236",
-      "C": "28 × 357 dan 49 × 224",
-      "D": "45 × 238 dan 63 × 169",
-      "E": "25 × 441 dan 35 × 305"
-    },
-    "info": {
-      "kategori": "TIU",
-      "sub_kategori": "Kesetaraan Perkalian",
-      "topik": "Kesetaraan Perkalian",
-      "jawaban_benar": "A"
-    }
-  },
-  {
-    "kode": "tiu-112-12",
-    "gambar": "",
-    "soal": "Pasangan bentuk perkalian berikut yang bernilai sama adalah...",
-    "opsi": {
-      "A": "305 × 26 dan 121 × 65",
-      "B": "342 × 28 dan 152 × 63",
-      "C": "414 × 44 dan 204 × 99",
-      "D": "351 × 24 dan 166 × 54",
-      "E": "272 × 72 dan 206 × 96"
-    },
-    "info": {
-      "kategori": "TIU",
-      "sub_kategori": "Kesetaraan Perkalian",
-      "topik": "Kesetaraan Perkalian",
-      "jawaban_benar": "B"
-    }
-  },
-  {
-    "kode": "tiu-101-24",
-    "gambar": "",
-    "soal": "Sebuah toko alat tulis membagi pensil sama rata ke beberapa etalase. Pembagian mana yang menghasilkan jumlah pensil per etalase sama besar?",
-    "opsi": {
-      "A": "592 ÷ 37 dan 435 ÷ 29",
-      "B": "572 ÷ 22 dan 864 ÷ 36",
-      "C": "868 ÷ 28 dan 992 ÷ 31",
-      "D": "1.443 ÷ 39 dan 585 ÷ 15",
-      "E": "493 ÷ 29 dan 646 ÷ 38"
-    },
-    "info": {
-      "kategori": "TIU",
-      "sub_kategori": "Kesetaraan Pembagian",
-      "topik": "Kesetaraan Pembagian",
-      "jawaban_benar": "E"
-    }
-  },
-  {
-    "kode": "tiu-304-04",
-    "gambar": "",
-    "soal": "Pasangan hitungan manakah yang nilainya sama?",
-    "opsi": {
-      "A": "882 ÷ 49 dan 1.113 ÷ 53",
-      "B": "1.638 ÷ 39 dan 2.184 ÷ 52",
-      "C": "2.254 ÷ 49 dan 816 ÷ 17",
-      "D": "702 ÷ 39 dan 1.092 ÷ 52",
-      "E": "969 ÷ 19 dan 2.444 ÷ 47"
-    },
-    "info": {
-      "kategori": "TIU",
-      "sub_kategori": "Kesetaraan Pembagian",
-      "topik": "Kesetaraan Pembagian",
-      "jawaban_benar": "B"
-    }
-  },
-  {
     "kode": "tiu-55-17",
     "gambar": "",
     "soal": "Pada awal tahun, pemerintah desa membuka balai latihan kerja di Desa P yang menyediakan pelatihan menjahit, perbengkelan, dan pengolahan makanan. Satu tahun setelah balai dibuka, data kependudukan desa menunjukkan tingkat pengangguran warga turun dari 14 persen menjadi 8 persen. Kepala desa menyimpulkan bahwa balai latihan kerja tersebut telah berhasil membantu warga yang menganggur memperoleh pekerjaan tetap.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan kepala desa tersebut?",
@@ -357,6 +277,96 @@
       "sub_kategori": "Memperkuat / Memperlemah Argumen",
       "topik": "Memperkuat Argumen",
       "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-114-11",
+    "gambar": "",
+    "soal": "Diketahui: Bilangan m dan n adalah bilangan bulat positif.<br><br>Ditanyakan: Apakah m > 5?<br><br>Pernyataan (1): m × n = 24<br>Pernyataan (2): n − m = 2<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-114-12",
+    "gambar": "",
+    "soal": "Diketahui: Sebuah toko roti menjual roti tawar dan roti manis. Hari ini toko itu menjual 140 roti.<br><br>Ditanyakan: Berapa banyak roti manis yang terjual hari ini?<br><br>Pernyataan (1): Roti manis yang terjual lebih banyak daripada roti tawar.<br>Pernyataan (2): Banyak roti tawar yang terjual merupakan kelipatan 20.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-114-13",
+    "gambar": "",
+    "soal": "Diketahui: Sebuah komunitas lari merencanakan pengeluaran acara jalan sehat untuk dua keperluan, yaitu cetak spanduk dan sewa sound system.<br><br>Ditanyakan: Berapakah total biaya cetak spanduk dan sewa sound system?<br><br>Pernyataan (1): Biaya cetak spanduk lebih kecil daripada biaya sewa sound system.<br>Pernyataan (2): Biaya sewa sound system Rp2.100.000,00, dan jumlah itu 40% lebih besar daripada biaya cetak spanduk.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-114-14",
+    "gambar": "baru/paket_3/img/114_14_tabel.png",
+    "soal": "Diketahui: Dua tim petugas pertamanan memangkas pohon peneduh. Setiap petugas bekerja sama cepat, dan banyak pohon yang dipangkas kedua tim juga sama. Data kedua tim ada pada tabel berikut.<br><br>Ditanyakan: Apakah pemangkasan oleh Tim B selesai dalam waktu tidak lebih dari 12 hari?<br><br>Pernyataan (1): Tim B memiliki 15 petugas.<br>Pernyataan (2): Tim B memiliki paling sedikit 13 petugas.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-114-15",
+    "gambar": "",
+    "soal": "Diketahui: Harga satu botol sampo m rupiah dan harga satu batang sabun n rupiah.<br><br>Ditanyakan: Berapakah harga 3 botol sampo dan 2 batang sabun?<br><br>Pernyataan (1): Harga 9 botol sampo dan 6 batang sabun Rp420.000,00.<br>Pernyataan (2): Harga satu botol sampo Rp30.000,00 lebih mahal daripada harga satu batang sabun.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "A"
     }
   },
   {
@@ -540,93 +550,103 @@
     }
   },
   {
-    "kode": "tiu-103-02",
-    "gambar": "baru/paket_3/img/103_02_tabel.png",
-    "soal": "Perhatikan tabel berikut!<br><br>Nilai x yang tepat adalah ...",
+    "kode": "tiu-adapt-06",
+    "gambar": "baru/paket_3/img/adapt_analogi_01.png",
+    "soal": "Perhatikan pasangan gambar pada kotak soal. Pilih gambar yang memiliki hubungan setara dengan pasangan gambar tersebut.",
     "opsi": {
-      "A": "2",
-      "B": "3",
-      "C": "4",
-      "D": "5",
-      "E": "8"
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Tabel",
-      "topik": "Deret Tabel",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
       "jawaban_benar": "D"
-    }
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:tiu.json#26"
   },
   {
-    "kode": "tiu-149-02",
-    "gambar": "baru/paket_3/img/149_02_tabel.png",
-    "soal": "Perhatikan tabel berikut!<br><br>Nilai suku ke-25 adalah ...",
+    "kode": "tiu-adapt-07",
+    "gambar": "baru/paket_3/img/adapt_analogi_02.png",
+    "soal": "Perhatikan hubungan gambar pada kotak soal, lalu tentukan gambar yang tepat untuk melengkapi analogi tersebut.",
     "opsi": {
-      "A": "93",
-      "B": "98",
-      "C": "103",
-      "D": "108",
-      "E": "113"
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Tabel",
-      "topik": "Tabel Urutan",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
       "jawaban_benar": "E"
-    }
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:tiu.json#27"
   },
   {
-    "kode": "tiu-150-02",
-    "gambar": "baru/paket_3/img/150_02_tabel.png",
-    "soal": "Perhatikan tabel berikut!<br><br>Nilai x yang tepat adalah ...",
+    "kode": "tiu-adapt-08",
+    "gambar": "baru/paket_3/img/adapt_analogi_03.png",
+    "soal": "Carilah gambar yang memiliki hubungan sama dengan pasangan gambar di dalam kotak soal.",
     "opsi": {
-      "A": "131",
-      "B": "133",
-      "C": "135",
-      "D": "137",
-      "E": "139"
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Tabel",
-      "topik": "Deret Tabel",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
       "jawaban_benar": "B"
-    }
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_8:tiu.json#33"
   },
   {
-    "kode": "tiu-153-02",
-    "gambar": "baru/paket_3/img/153_02_tabel.png",
-    "soal": "Perhatikan pola kotak berikut!<br><br>Nilai x yang tepat adalah ...",
+    "kode": "tiu-adapt-09",
+    "gambar": "baru/paket_3/img/adapt_matriks_01_soal.png",
+    "soal": "Perhatikan matriks gambar berikut. Gambar yang tepat untuk mengisi sel bertanda tanya adalah ...",
     "opsi": {
-      "A": "12",
-      "B": "14",
-      "C": "16",
-      "D": "18",
-      "E": "20"
+      "A": "baru/paket_3/img/adapt_matriks_01_A.png",
+      "B": "baru/paket_3/img/adapt_matriks_01_B.png",
+      "C": "baru/paket_3/img/adapt_matriks_01_C.png",
+      "D": "baru/paket_3/img/adapt_matriks_01_D.png",
+      "E": "baru/paket_3/img/adapt_matriks_01_E.png"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Tabel",
-      "topik": "Deret Tabel",
-      "jawaban_benar": "C"
-    }
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Penalaran Matriks",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "internet:https://www.misipns.com/latihan-soal/tiu/figural-penalaran-matriks#cdda3301-a040-55e6-8b6f-1b10d9d00bb6"
   },
   {
-    "kode": "tiu-254-02",
-    "gambar": "baru/paket_3/img/254_02_tabel.png",
-    "soal": "Perhatikan tabel berikut!<br><br>Nilai x yang tepat untuk melengkapi pola pada tabel adalah ...",
+    "kode": "tiu-adapt-10",
+    "gambar": "baru/paket_3/img/adapt_matriks_02_soal.png",
+    "soal": "Perhatikan pola gambar pada matriks berikut. Pilih gambar yang tepat untuk menggantikan tanda tanya.",
     "opsi": {
-      "A": "84",
-      "B": "89",
-      "C": "94",
-      "D": "99",
-      "E": "104"
+      "A": "baru/paket_3/img/adapt_matriks_02_A.png",
+      "B": "baru/paket_3/img/adapt_matriks_02_B.png",
+      "C": "baru/paket_3/img/adapt_matriks_02_C.png",
+      "D": "baru/paket_3/img/adapt_matriks_02_D.png",
+      "E": "baru/paket_3/img/adapt_matriks_02_E.png"
     },
     "info": {
       "kategori": "TIU",
-      "sub_kategori": "Tabel",
-      "topik": "Tabel Urutan",
-      "jawaban_benar": "C"
-    }
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Penalaran Matriks",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "internet:https://www.misipns.com/latihan-soal/tiu/figural-penalaran-matriks#a4d2c01a-12f1-54e7-ab52-d81a7508f541"
   }
 ]
