@@ -10,6 +10,7 @@ initPackageDropdown();
 
 window.toggleDarkMode  = toggleDarkMode;
 window.startSimulation = startSimulation;
+window.clearAppCache   = clearAppCache;
 window.endTest         = endTest;
 window.toggleNavGrid   = toggleNavGrid;
 
@@ -56,7 +57,7 @@ async function startSimulation() {
 async function loadRules() {
     try {
         const url = new URL('ambang_batas.json', window.location.href).href;
-        const res = await fetch(url);
+        const res = await fetch(url, { cache: 'no-store' });
         if (!res.ok) return;
         const rules = await res.json();
 
@@ -74,6 +75,34 @@ async function loadRules() {
     } catch (err) {
         console.warn('Gagal memuat ambang_batas.json, memakai nilai default.', err);
     }
+}
+
+async function clearAppCache() {
+    const btn = document.getElementById('btn-clear-cache');
+    if (btn) {
+        btn.disabled    = true;
+        btn.textContent = 'Menghapus cache...';
+    }
+
+    try { localStorage.clear(); } catch (e) {}
+    try { sessionStorage.clear(); } catch (e) {}
+
+    if ('caches' in window) {
+        try {
+            const keys = await caches.keys();
+            await Promise.all(keys.map(key => caches.delete(key)));
+        } catch (e) {}
+    }
+
+    if ('serviceWorker' in navigator) {
+        try {
+            const regs = await navigator.serviceWorker.getRegistrations();
+            await Promise.all(regs.map(reg => reg.unregister()));
+        } catch (e) {}
+    }
+
+    // Muat ulang dengan alamat baru agar browser mengambil file terbaru.
+    window.location.replace(window.location.pathname + '?v=' + Date.now());
 }
 
 function showError(msg) {
@@ -99,7 +128,7 @@ async function fetchQuestions(packageFolder) {
             const filePath = `${packageFolder}/${file}`;
             const url      = new URL(filePath, currentUrl).href;
 
-            const res = await fetch(url);
+            const res = await fetch(url, { cache: 'no-store' });
             if (!res.ok) throw new Error(`Gagal memuat ${filePath}`);
 
             return res.json();
