@@ -1,0 +1,14 @@
+*.zip
+__pycache__/
+
+# Hanya isi public/ yang dilacak Git.
+# Semua file lain (di folder ini atau di dalam public/) diabaikan.
+*
+!*/
+!public/
+!public/**
+!public/**/img/
+!public/**/*.png
+!public/**/*.jpg
+!public/**/*.jpeg
+!public/**/*.webp
