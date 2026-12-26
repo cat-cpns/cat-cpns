@@ -37,8 +37,8 @@
   },
   {
     "kode": "tiu-114-08",
-    "gambar": "",
-    "soal": "Diketahui: Dua tim teknisi memeriksa AC di dua gedung yang jumlah unit AC-nya sama. Lama kerja per hari kedua tim sama. Perhatikan data pada tabel berikut. Jumlah Teknisi | Waktu Selesai Ditanyakan: Apakah pemeriksaan oleh Tim Timur selesai dalam 8 hari atau kurang? Pernyataan (1): Tim Timur terdiri atas 10 teknisi. Pernyataan (2): Setiap teknisi Tim Timur memeriksa lebih banyak unit AC per hari daripada teknisi Tim Barat.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "gambar": "baru/paket_2/img/114_08_tabel.png",
+    "soal": "Diketahui: Dua tim teknisi memeriksa AC di dua gedung yang jumlah unit AC-nya sama. Lama kerja per hari kedua tim sama. Perhatikan data pada tabel berikut.<br><br>Ditanyakan: Apakah pemeriksaan oleh Tim Timur selesai dalam 8 hari atau kurang?<br><br>Pernyataan (1): Tim Timur terdiri atas 10 teknisi.<br><br>Pernyataan (2): Setiap teknisi Tim Timur memeriksa lebih banyak unit AC per hari daripada teknisi Tim Barat.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
     "opsi": {
       "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
       "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
@@ -55,8 +55,8 @@
   },
   {
     "kode": "tiu-114-09",
-    "gambar": "",
-    "soal": "Diketahui: Sebuah toko bunga hanya menjual dua macam buket, yaitu buket mawar dan buket lili, dengan harga tetap seperti pada tabel berikut. Ditanyakan: Berapa rupiah uang hasil penjualan buket toko itu pada hari Sabtu? Pernyataan (1): Hari Sabtu, toko itu menjual 90 buket. Pernyataan (2): Hari Sabtu, buket mawar yang laku dua kali lipat buket lili.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "gambar": "baru/paket_2/img/114_09_tabel.png",
+    "soal": "Diketahui: Sebuah toko bunga hanya menjual dua macam buket, yaitu buket mawar dan buket lili, dengan harga tetap seperti pada tabel berikut.<br><br>Ditanyakan: Berapa rupiah uang hasil penjualan buket toko itu pada hari Sabtu?<br><br>Pernyataan (1): Hari Sabtu, toko itu menjual 90 buket.<br><br>Pernyataan (2): Hari Sabtu, buket mawar yang laku dua kali lipat buket lili.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
     "opsi": {
       "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
       "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
