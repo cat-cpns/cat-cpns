@@ -1,0 +1,1382 @@
+[
+  {
+    "gambar": "",
+    "soal": "Pemerintah secara resmi membentuk Badan Ekspor PT Danantara Sumberdaya Indonesia (DSI) untuk mengonsolidasikan komoditas strategis nasional ke pasar global. Sebagai manajer operasional DSI yang baru ditunjuk, Anda menghadapi resistensi dari asosiasi eksportir swasta lama yang merasa ruang geraknya dipersempit oleh negara. Langkah taktis yang Anda ambil adalah...",
+    "opsi": {
+      "A": "Mengabaikan protes asosiasi swasta tersebut karena pembentukan DSI merupakan mandat regulasi tertinggi negara yang wajib dijalankan tanpa kompromi.",
+      "B": "Mengadakan forum kemitraan terbuka, memaparkan skema kolaborasi DSI sebagai agregator global yang akan membantu pendanaan dan logistik swasta, serta menyusun komitmen tertulis kerja sama inklusif.",
+      "C": "Melaporkan asosiasi eksportir swasta yang resisten kepada kementerian hukum atas dugaan tindakan menghambat kebijakan strategis ekonomi nasional.",
+      "D": "Mengubah sebagian regulasi internal DSI agar komoditas swasta tertentu dibebaskan dari kewajiban konsolidasi demi meredakan gejolak pasar.",
+      "E": "Menunggu instruksi lanjutan dari jajaran direksi tertinggi dan menghentikan sementara operasional DSI hingga situasi kondusif."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Pembentukan Badan Ekspor PT Danantara Sumberdaya Indonesia (DSI)",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam rangka mewujudkan Kemandirian dan Ketahanan Pangan Nasional, instansi Anda meluncurkan program perluasan lahan pertanian modern. Namun, sekelompok petani lokal menolak menggunakan benih unggul bersertifikat dari pemerintah karena lebih mempercayai benih tradisional, meskipun produktivitasnya rendah. Sikap Anda sebagai penyuluh lapangan...",
+    "opsi": {
+      "A": "Memaksa para petani menanam benih pemerintah dengan ancaman pemutusan bantuan subsidi pupuk jika mereka tetap menggunakan benih tradisional.",
+      "B": "Membasmi benih tradisional milik petani secara sepihak pada malam hari agar mereka terpaksa beralih menggunakan benih unggul pemerintah.",
+      "C": "Menghormati pilihan petani, lalu mengalihkan seluruh alokasi benih unggul modern ke desa lain yang masyarakatnya lebih terbuka dan modern.",
+      "D": "Membuat lahan percontohan pararel (demplot) di desa tersebut, mengundang petani melihat langsung hasil panen benih unggul, and mendampingi asimilasi penanamannya tanpa membuang adat.",
+      "E": "Melaporkan ketegangan tersebut kepada kepala dinas pangan dan meminta bantuan aparat pamong praja untuk menertivkan petani."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Kemandirian dan Ketahanan Pangan Nasional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penerapan Kebijakan Zero Growth ASN membuat unit kerja Anda tidak mendapatkan penambahan pegawai baru selama dua tahun, padahal volume dokumen yang harus diverifikasi meningkat tiga kali lipat. Beberapa staf mulai mengeluh kelelahan dan mengancam akan bekerja asal-asalan. Selaku kepala sub-bagian, tindakan Anda...",
+    "opsi": {
+      "A": "Menyusun draf peta restrukturisasi alur kerja, membangun makro otomatisasi data sederhana untuk memotong proses manual, dan membagi beban kerja secara adil berbasis kompetensi staf.",
+      "B": "Membuat surat nota protes keras kepada Badan Kepegawaian Negara agar mengecualikan unit kerja Anda dari kebijakan Zero Growth.",
+      "C": "Membiarkan staf bekerja asal-asalan demi memperlihatkan kepada pusat bahwa kebijakan Zero Growth berdampak buruk pada kualitas layanan.",
+      "D": "Menggunakan dana pribadi Anda untuk menyewa tenaga tenaga lepas (freelance) luar tanpa melaporkannya ke sistem birokrasi resmi kantor.",
+      "E": "Membatalkan sebagian agenda pelayanan publik yang dinilai membutuhkan banyak tenaga, agar staf Anda tidak mengalami stres kerja."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Penerapan Kebijakan Zero Growth ASN",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda sedang melakukan Transformasi Ekonomi Digital dan AI dengan menerapkan sistem verifikasi dokumen otomatis. Rekan kerja senior Anda yang gagap teknologi merasa terancam posisinya dan sengaja menyebarkan rumor bahwa sistem AI ini cacat hukum dan rawan kebocoran data. Sikap Anda menghadapi senior tersebut...",
+    "opsi": {
+      "A": "Melaporkannya langsung ke komite kode etik atas tindakan sabotase transformasi digital dan pencemaran nama baik sistem baru.",
+      "B": "Ikut menyetujui pendapat senior tersebut demi menjaga keakraban hubungan interpersonal sesama pegawai lama di ruangan.",
+      "C": "Mengajaknya berdiskusi santai, menunjukkan transparansi sistem keamanan enkripsi AI, and menawarkan diri memandu beliau mengoperasikannya pasca-jam kerja.",
+      "D": "Mengabaikan rumor tersebut dan menyerahkan penanganannya sepenuhnya kepada tim IT pusat yang merancang aplikasi.",
+      "E": "Meminta kepala divisi untuk segera memutasi senior tersebut ke bagian umum yang tidak bersentuhan dengan perangkat komputer."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Transformasi Ekonomi Digital dan AI",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kebijakan Fiskal APBN 2026 menuntut penghematan anggaran belanja perjalanan dinas dan konsumsi rapat hingga 40% demi dialokasikan ke pembangunan sektor produktif. Divisi Anda terbiasa melakukan rapat evaluasi di hotel luar kota. Tanggapan profesional Anda terhadap efisiensi ini adalah...",
+    "opsi": {
+      "A": "Tetap melaksanakan rapat di hotel dengan cara memanipulasi nota katering belanja lain agar total anggaran terlihat sesuai aturan fiskal baru.",
+      "B": "Menghentikan seluruh agenda rapat evaluasi triwulan karena menganggap efisiensi anggaran 40% membuat rapat tidak valid dilakukan.",
+      "C": "Memindahkan seluruh agenda rapat evaluasi ke platform konferensi video daring, mengoptimalkan ruang aula kantor, and menyusun draf laporan efisiensi tanpa mengurangi kualitas output data.",
+      "D": "Memprotes kebijakan fiskal tersebut di media sosial pribadi dengan narasi bahwa penghematan APBN mengorbankan kesejahteraan pegawai bawah.",
+      "E": "Melaksanakan rapat di kantor namun meminta staf membawa bekal makanan masing-masing tanpa ada kompensasi apa pun dari negara."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kebijakan Fiskal APBN 2026",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai koordinator lapangan Program Makan Bergizi Gratis (SPPI) di wilayah sekolah dasar, Anda menemukan vendor lokal menyuplai susu yang kemasannya sedikit rusak demi mengejar margin keuntungan finansial. Jika Anda menolak vendor tersebut hari ini, ratusan siswa gagal makan siang. Tindakan Anda...",
+    "opsi": {
+      "A": "Menerima saja susu tersebut demi kelancaran program hari ini, dan meminta vendor tidak mengulanginya lagi di masa depan secara lisan.",
+      "B": "Menolak tegas pasokan susu yang rusak, melakukan pengadaan darurat dari swalayan terdekat menggunakan dana jaminan vendor, memproses makanan aman, and menerbitkan surat sanksi pemutusan kemitraan.",
+      "C": "Membatalkan seluruh program makan gratis hari itu dan menyuruh para siswa pulang ke rumah masing-masing untuk makan siang.",
+      "D": "Meminta guru sekolah untuk menyortir mandiri mana susu yang paling aman agar beban risiko hukum tidak berada di tangan Anda selaku koordinator.",
+      "E": "Menerima pasokan tersebut, namun meminta vendor memberikan kompensasi sejumlah uang tunai kepada panitia sebagai denda informal di tempat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Program Makan Bergizi Gratis (SPPI)",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Indonesia konsisten menjalankan Diplomasi Bebas Aktif di Timur Tengah dengan mengirimkan delegasi kemanusiaan. Saat Anda bertugas di KBRI wilayah konflik, seorang tokoh faksi militer lokal meminta Indonesia memberikan dukungan pernyataan politik bersenjata sebagai syarat kelancaran evakuasi WNI. Sikap diplomasi Anda...",
+    "opsi": {
+      "A": "Menyetujui permintaan tersebut secara tertulis demi keselamatan nyawa WNI yang terancam di wilayah konflik, tanpa memedulikan dampak geopolitik luar negeri.",
+      "B": "Menolak secara kaku dan menghentikan proses komunikasi evakuasi, lalu membiarkan WNI mencari jalan keluar mandiri dari wilayah konflik.",
+      "C": "Menegaskan posisi konstitusional Indonesia yang bebas aktif dan fokus pada aspek kemanusiaan universal, seraya menawarkan mediasi logistik non-militer sebagai kompromi damai evakuasi.",
+      "D": "Menyuap tokoh faksi militer tersebut dengan menggunakan anggaran taktis KBRI agar izin evakuasi WNI segera dikeluarkan tanpa syarat politik.",
+      "E": "Melarikan diri dari kantor KBRI menuju pangkalan militer PBB terdekat untuk menyelamatkan diri Anda pribadi terlebih dahulu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Diplomasi Bebas Aktif di Timur Tengah",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam upaya Penguatan Pertahanan Nasional, kementerian terkait merancang integrasi data radar sipil dan militer. Komunitas penerbangan sipil khawatir data rute komersial mereka akan diintervensi oleh otoritas pertahanan secara berlebihan. Selaku analis kebijakan pertahanan, langkah kolaboratif yang Anda rumuskan...",
+    "opsi": {
+      "A": "Memaksa otoritas penerbangan sipil menyerahkan kendali total radar tanpa syarat demi kepentingan absolut pertahanan negara.",
+      "B": "Menyusun draf protokol pemisahan data (data segregation), di mana militer hanya mengakses data anomali ruang udara tak teridentifikasi, and menyelenggarakan forum sinkronisasi berkala lintas sektoral.",
+      "C": "Membatalkan rencana integrasi radar tersebut demi menghindari konflik regulasi antar-kementerian yang berkepanjangan.",
+      "D": "Menyarankan militer untuk membeli sistem radar baru sendiri yang terpisah, meskipun membutuhkan anggaran APBN puluhan triliun rupiah tambahan.",
+      "E": "Membocorkan draf pertentangan radar tersebut ke media massa agar opini publik menekan pihak sipil untuk mengalah."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Penguatan Pertahanan Nasional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Prinsip Keterbukaan Informasi publik saat ini terganggu oleh maraknya Hoaks AI berupa video deepfake wajah kepala instansi Anda yang seolah-olah menyatakan menerima suap. Video ini viral dan memicu kemarahan publik di kolom komentar. Langkah taktis Anda sebagai staf humas digital adalah...",
+    "opsi": {
+      "A": "Mendiamkan video tersebut sampai viralnya mereda dengan sendirinya, karena menganggap masyarakat akan tahu bahwa itu buatan AI.",
+      "B": "Menghapus akun media sosial resmi instansi secara permanen agar masyarakat tidak bisa menuliskan komentar hujatan lebih lanjut.",
+      "C": "Melakukan analisis forensik digital cepat, merilis video konfirmasi pembanding yang memaparkan letak anomali siber deepfake tersebut, and melaporkannya ke tim siber Polri.",
+      "D": "Membalas komentar warga dengan emosi dan menuduh setiap netizen penanya sebagai musuh politik negara yang anti-pemerintah.",
+      "E": "Membuat video deepfake balasan yang menyerang balik pihak-pihak yang dicurigai sebagai pembuat video hoaks pertama."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Keterbukaan Informasi dan Hoaks AI",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pembangunan Infrastruktur IKN memasuki tahap krusial, namun terjadi kendala suplai material semen akibat cuaca ekstrem di pelabuhan pengirim. Target peresmian gedung kementerian tersisa waktu dua bulan. Sebagai pengawas lapangan proyek IKN, tindakan taktis inovatif Anda...",
+    "opsi": {
+      "A": "Menyarankan pimpinan proyek untuk menunda peresmian gedung hingga tahun depan dan menghentikan seluruh aktivitas buruh di lapangan.",
+      "B": "Menginstruksikan kontraktor menggunakan campuran pasir lokal yang tidak memenuhi standar SNI konstruksi agar bangunan cepat terlihat selesai fisik.",
+      "C": "Memetakan jalur logistik darat alternatif, berkoordinasi dengan produsen semen wilayah terdekat IKN, and menerapkan sistem shift kerja pararel 24 jam bagi pekerja teruji.",
+      "D": "Meminta jajaran kementerian untuk melakukan ritual pawang hujan secara masif di sekitar area pelabuhan pengirim agar cuaca cepat membaik.",
+      "E": "Membebankan seluruh tanggung jawab keterlambatan semen kepada buruh bangunan dengan cara memotong upah harian mereka."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pembangunan Infrastruktur IKN",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kebijakan Hilirisasi Industri Komoditas nikel dan tembaga dalam negeri ditentang keras oleh organisasi dagang internasional melalui gugatan hukum. Anda ditugaskan menyusun argumen teknis perlindungan hilirisasi untuk delegasi dagang Indonesia. Langkah profesional yang Anda tunjukkan...",
+    "opsi": {
+      "A": "Menyusun draf analisis komprehensif berbasis data keberlanjutan lingkungan lokal, nilai tambah ekonomi domestik, and kesesuaian hukum artikel pengecualian WTO pasal ekologi.",
+      "B": "Menyarankan pemerintah untuk keluar dari keanggotaan organisasi dagang dunia agar bebas dari segala tuntutan hukum internasional.",
+      "C": "Membuat dokumen draf analisis yang asal-asalan karena menganggap hasil persidangan internasional sudah diatur oleh kepentingan negara barat.",
+      "D": "Membocorkan dokumen rahasia dagang negara lain yang Anda miliki ke publik siber untuk mengalihkan isu sengketa hukum hilirisasi.",
+      "E": "Menyarankan kompromi berupa pembatalan total kebijakan hilirisasi nikel agar hubungan diplomatik dagang Indonesia dengan luar negeri aman."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Hilirisasi Industri Komoditas",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam proses Transisi Energi Hijau, pemerintah daerah mewajibkan pabrik manufaktur beralih menggunakan panel surya. Pemilik pabrik menolak karena biaya investasi awal sangat mahal dan mengancam akan melakukan PHK massal terhadap ribuan buruh lokal. Sikap Anda sebagai pejabat dinas energi daerah...",
+    "opsi": {
+      "A": "Membatalkan perda transisi energi hijau tersebut demi menyelamatkan buruh dari ancaman PHK massal manufaktur swasta.",
+      "B": "Mencabut izin usaha pabrik secara instan hari itu juga tanpa memberikan ruang dialog atau masa transisi penyesuaian sistem.",
+      "C": "Memfasilitasi pertemuan antara pemilik pabrik, perbankan syariah/hijau untuk skema cicilan lunak panel surya, and menyusun insentif pengurangan pajak daerah berkala.",
+      "D": "Mengabaikan ancaman PHK tersebut and meminta serikat buruh untuk melakukan demonstrasi melawan pemilik pabrik manufaktur.",
+      "E": "Memberikan kelonggaran bagi pabrik tersebut untuk menggunakan batu bara selamanya asalkan pemilik pabrik memberikan sumbangan sosial ke dinas Anda."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Transisi Energi Hijau",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Proses Keanggotaan Indonesia di OECD menuntut standardisasi regulasi anti-suap yang ketat pada sistem perizinan investasi. Beberapa dinas daerah merasa aturan standar OECD terlalu kaku dan menghambat kecepatan investasi lokal yang biasa menggunakan diskresi longgar. Tindakan Anda selaku tim sinkronisasi pusat...",
+    "opsi": {
+      "A": "Menolak standar OECD tersebut and mengusulkan pembatalan rencana keanggotaan Indonesia karena dinilai merusak kedaulatan aturan diskresi daerah.",
+      "B": "Membuat panduan regulasi ganda, di mana standar OECD hanya diperlihatkan saat tim tim penilai internasional datang berkunjung ke Jakarta.",
+      "C": "Menyelenggarakan asistensi teknis, memetakan celah korosif perizinan daerah, and mengintegrasikan sistem pencegahan korupsi otomatis ke dalam aplikasi perizinan pemda.",
+      "D": "Membiarkan pemda berjalan dengan sistem lamanya tanpa intervensi, sembari membuat laporan fiktif kepatuhan standar OECD ke kementerian pusat.",
+      "E": "Meminta komisi pemberantasan korupsi untuk menangkap seluruh kepala dinas perizinan daerah yang menolak standar regulasi anti-suap OECD."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Keanggotaan Indonesia di OECD",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pemerintah menjalankan Revitalisasi Sistem Kesehatan Nasional melalui pemerataan dokter spesialis ke puskesmas daerah tertinggal. Anda adalah dokter spesialis yang ditugaskan ke pulau terluar, namun dinas kesehatan setempat belum menyediakan fasilitas ruang operasi standar dan rumah dinas layak. Sikap profesional Anda...",
+    "opsi": {
+      "A": "Menolak berangkat ke lokasi penempatan sebelum seluruh fasilitas ruang operasi standar selesai dibangun fisik oleh pemda.",
+      "B": "Berangkat ke lokasi, melakukan pemetaan alat medis darurat, mengoptimalkan prosedur tindakan klinis non-bedah terukur, and berkoordinasi aktif dengan kepala daerah terkait anggaran logistik.",
+      "C": "Datang ke lokasi penempatan hanya untuk mengisi daftar absensi kehadiran, lalu terbang kembali ke kota asal setiap akhir pekan menggunakan izin sakit fiktif.",
+      "D": "Mengajukan surat pengunduran diri dari status kepegawaian negara karena merasa fasilitas daerah tertinggal tidak manusiawi bagi profesi Anda.",
+      "E": "Membuka praktik pengobatan komersial pribadi yang mahal di rumah penduduk tanpa melakukan tugas pelayanan wajib di puskesmas negara."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Revitalisasi Sistem Kesehatan Nasional",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam program Perlindungan Pekerja Migran Indonesia (PMI), KBRI tempat Anda bertugas mendeteksi adanya sindikat perdagangan orang yang menyekap puluhan PMI ilegal di sebuah apartemen tertutup. Otoritas kepolisian lokal setempat menolak digerakkan tanpa adanya prosedur diplomatik formal yang memakan waktu 1 minggu. Langkah darurat Anda...",
+    "opsi": {
+      "A": "Menunggu proses administrasi diplomatik formal selesai selama 1 minggu, terlepas dari risiko keselamatan nyawa puluhan PMI yang disekap sindikat.",
+      "B": "Menyewa tentara bayaran swasta lokal untuk menjebol apartemen tersebut secara ilegal tanpa koordinasi hukum dengan negara setempat.",
+      "C": "Menghubungi duta besar untuk komunikasi tingkat tinggi darurat ke menteri luar negeri setempat, menyajikan koordinat bukti intelijen siber KBRI, and mendampingi sidik kepolisian kilat.",
+      "D": "Mengabaikan temuan tersebut karena para PMI tersebut berangkat secara ilegal sehingga dinilai bukan menjadi tanggung jawab resmi perlindungan KBRI.",
+      "E": "Membocorkan lokasi penyekapan PMI tersebut ke media sosial pribadi Anda agar netizen melakukan aksi boikot digital terhadap negara setempat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Perlindungan Pekerja Migran Indonesia (PMI)",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pemerintah mendorong Penguatan Sektor UMKM Digital melalui kewajiban sertifikasi halal dan pendaftaran merek digital terpadu. Ribuan pedagang kecil mengeluhkan rumitnya pengisian berkas sistem daring dan mahalnya biaya uji lab komoditas tertentu. Tindakan Anda selaku fasilitator UMKM kementerian...",
+    "opsi": {
+      "A": "Meminta pedagang kecil menghentikan usahanya terlebih dahulu sampai mereka mampu membayar mandiri biaya sertifikasi digital tersebut.",
+      "B": "Membuka posko asistensi luring jemput bola di pasar tradisional, memandu pengisian aplikasi, and menyalurkan kuota kupon program sertifikasi gratis dari anggaran kementerian.",
+      "C": "Membuatkan sertifikat halal fiktif menggunakan aplikasi edit foto untuk para pedagang kecil agar kuota capaian digital instansi Anda terlihat terpenuhi.",
+      "D": "Menyarankan pedagang kecil berdemo ke kantor gubernur agar kewajiban sertifikasi halal digital dihapus secara permanen dari regulasi perdagangan.",
+      "E": "Menerima berkas manual pedagang, menumpuknya di gudang kantor, and membiarkan proses verifikasi digital berjalan lambat tanpa tindak lanjut."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penguatan Sektor UMKM Digital",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sengketa Wilayah Laut Natuna Utara kembali memanas akibat kapal patroli asing yang mengawal armada nelayan mereka masuk ke Zona Ekonomi Eksklusif (ZEE) Indonesia. Anda adalah komandan kapal perang TNI Angkatan Laut yang berhadapan langsung di laut dengan kapal patroli asing yang berukuran lebih besar. Tindakan taktis Anda...",
+    "opsi": {
+      "A": "Langsung menembakkan meriam utama kapal ke arah kapal patroli asing untuk menunjukkan supremasi militer kedaulatan tanpa koordinasi komando pusat.",
+      "B": "Memutar balik kapal perang Anda dan mundur ke pangkalan angkatan laut terdekat karena ukuran kapal asing lebih besar dan bersenjata lengkap.",
+      "C": "Melakukan manuver pembayangan (shadowing) secara ketat, menegakkan hukum navigasi internasional via radio komunikasi, merekam bukti video pelanggaran, and berkoordinasi real-time dengan markas besar.",
+      "D": "Mengajak komandan kapal patroli asing tersebut untuk berlabuh bersama di pulau terdekat guna melakukan perundingan damai informal bisnis perikanan.",
+      "E": "Mematikan radar kapal perang Anda agar keberadaan armada Indonesia tidak terdeteksi oleh satelit pemantau sengketa wilayah laut internasional."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Sengketa Wilayah Laut Natuna Utara",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Reformasi Hukum dan Pemberantasan Korupsi menuntut transparansi LHKPN bagi seluruh lini pegawai instansi. Anda menemukan rekan kerja sejawat yang merupakan operator keuangan kantor memiliki aset kripto senilai miliaran rupiah yang tidak dilaporkan di draf LHKPN miliknya. Sikap integritas profesional Anda...",
+    "opsi": {
+      "A": "Meminta rekan tersebut membagi sebagian keuntungan aset kriptonya kepada Anda sebagai biaya tutup mulut agar rahasia keuangannya aman.",
+      "B": "Menghapus draf data temuan tersebut dari memori Anda karena urusan kekayaan pribadi rekan kerja bukan menjadi porsi tanggung jawab kedinasan Anda.",
+      "C": "Mengingatkan rekan tersebut secara asertif untuk memperbaiki laporan keuangannya, jika diabaikan, Anda menyusun dokumen bukti pendukung untuk dikirim ke kanal pengaduan internal inspektorat.",
+      "D": "Menuduh rekan tersebut melakukan korupsi uang kantor secara terbuka di hadapan forum rapat pleno dinas tanpa menyertakan bukti audit keuangan digital.",
+      "E": "Menyebarkan draf temuan kekayaan kripto rekan tersebut ke akun gosip media sosial regional agar ybs dirundung siber oleh masyarakat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Reformasi Hukum dan Pemberantasan Korupsi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menghadapi Bonus Demografi Menuju Indonesia Emas 2045, instansi dinas tenaga kerja tempat Anda bertugas menerima lonjakan ribuan berkas lamaran dari lulusan baru (fresh graduates). Mayoritas dari mereka memiliki keahlian teori tinggi namun nihil keterampilan praktis industri digital modern. Langkah strategis inovatif Anda...",
+    "opsi": {
+      "A": "Menolak memproses seluruh berkas lamaran tersebut dan menyarankan para lulusan baru untuk kembali kuliah mengambil jurusan yang berbeda.",
+      "B": "Merancang program kemitraan kilat (bootcamp) bersertifikasi industri teknologi bersama korporasi global, mengintegrasikan kurikulum praktis digital, and membuka bursa kerja berbasis proyek nyata.",
+      "C": "Meminta staf dinas menginput data pelamar secara manual ke buku besar kantor sembari membiarkan berkas tersebut menumpuk tanpa ada solusi penyerapan kerja.",
+      "D": "Menyarankan kementerian pendidikan untuk menutup seluruh universitas yang meluluskan mahasiswa tanpa keterampilan praktis digital industri.",
+      "E": "Menerima sebagian kecil pelamar yang memiliki hubungan kekerabatan atau rekomendasi personal dari pejabat internal dinas tenaga kerja."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Bonus Demografi Menuju Indonesia Emas 2045",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda menerapkan Mitigasi Bencana Berbasis Teknologi dengan memasang sensor peringatan dini longsor otomatis di perbukitan rawan. Penduduk desa adat setempat sering merusak sensor tersebut karena menganggap tiang besi sensor mengganggu kesucian tanah makam leluhur mereka. Sikap adaptasi sosial Anda...",
+    "opsi": {
+      "A": "Membawa pasukan pengamanan bersenjata untuk memagari besi sensor sensor dan melarang penduduk desa adat mendekati area bukit tersebut.",
+      "B": "Membatalkan program mitigasi teknologi bencana longsor di desa tersebut and membiarkan wilayah perbukitan tanpa sensor peringatan dini otomatis.",
+      "C": "Tinggal di desa, mendengarkan kosmologi tetua adat, mengusulkan modifikasi bentuk fisik sensor menyerupai ornamen batu alam lokal, and melibatkan pemuda adat sebagai penjaga sensor.",
+      "D": "Menuntut tetua adat ke pengadilan negeri atas tuduhan tindakan perusakan aset fasilitas keselamatan umum milik negara.",
+      "E": "Memindahkan sensor otomatis tersebut ke wilayah kota yang jauh dari bukit longsor agar fisik sensor aman dari tindakan vandalisme warga adat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Mitigasi Bencana Berbasis Teknologi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Program Revitalisasi Koperasi Unit Desa (KUD) mewajibkan seluruh transaksi simpan pinjam desa bermigrasi ke aplikasi finansial berbasis cloud. Pengurus KUD yang merupakan tokoh sepuh desa menolak bermigrasi karena menganggap sistem digital rawan manipulasi gaib dan tidak berkah. Pendekatan persuasif Anda...",
+    "opsi": {
+      "A": "Memaksa pengurus sepuh mundur dari jabatannya secara sepihak dan menggantinya dengan pemuda kota yang paham aplikasi cloud finansial.",
+      "B": "Mengikuti kemauan pengurus sepuh untuk tetap menggunakan buku tulis konvensional selamanya, terlepas dari risiko salah hitung keuangan KUD.",
+      "C": "Mengadakan syukuran desa, melakukan demonstrasi transparansi audit digital secara sederhana, menunjukkan cetak fisik pembukuan digital otomatis, and menunjuk pendamping teknologi lokal.",
+      "D": "Melaporkan KUD tersebut ke kementerian koperasi agar status badan hukum koperasi unit desa mereka dicabut karena anti-teknologi finansial.",
+      "E": "Membiarkan KUD berjalan manual sembari Anda membuat aplikasi tiruan fiktif di komputer kantor pusat agar terlihat seolah-olah program digitalisasi sukses."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Revitalisasi Koperasi Unit Desa (KUD)",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Terjadi benturan regulasi dalam Sinergi Koperasi Desa dan BUMDes terkait hak pengelolaan pasar desa adat. Koperasi desa merasa pasar adalah hak sejarah mereka, sedangkan BUMDes mengklaim memiliki hak kelola berbasis aturan perda baru, menyebabkan aktivitas dagang warga terganggu. Peran Anda sebagai mediator kecamatan...",
+    "opsi": {
+      "A": "Menutup pasar desa adat tersebut secara permanen sampai kedua lembaga menyelesaikan konflik hak kelola mereka di pengadilan perdata.",
+      "B": "Membuat nota kesepakatan pembagian peran (joint-venture), di mana BUMDes mengelola infrastruktur fisik pasar digital sedangkan Koperasi mengelola permodalan retail pedagang.",
+      "C": "Memihak penuh kepada BUMDes karena kedudukannya secara struktural berada di bawah naungan langsung pemerintah desa resmi.",
+      "D": "Membiarkan kedua lembaga bertikai di lapangan dan menyarankan pedagang pasar untuk mencari lokasi jualan baru di luar wilayah kecamatan.",
+      "E": "Meminta bupati mengeluarkan dekrit pembubaran koperasi desa agar hak pengelolaan pasar tunggal mutlak jatuh ke tangan BUMDes."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Sinergi Koperasi Desa dan BUMDes",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pemerintah merumuskan Strategi Menghadapi Pelemahan Rupiah terhadap dolar AS. Sebagai pegawai di biro makroekonomi, Anda ditugaskan menyusun draf rekomendasi kebijakan ekspor-impor instansi secara cepat di tengah fluktuasi pasar yang sangat liar. Langkah analisis data TIK yang Anda ambil...",
+    "opsi": {
+      "A": "Menggunakan data rata-rata fluktuasi mata uang rupiah dari lima tahun lalu tanpa melakukan pembaruan data real-time kondisi pasar minggu ini.",
+      "B": "Menunggu kondisi pergerakan nilai tukar rupiah stabil total baru mulai mengetik draf rekomendasi kebijakan makroekonomi pimpinan.",
+      "C": "Mengintegrasikan data feed API keuangan global real-time ke sistem analisis instansi, menyusun draf simulasi dampak fiskal, and merumuskan insentif eksportir lokal komoditas.",
+      "D": "Menyalin draf rekomendasi kebijakan moneter negara lain yang beredar di internet dan menerjemahkannya langsung menggunakan aplikasi translasi otomatis.",
+      "E": "Menyarankan pimpinan untuk melakukan intervensi pasar secara ilegal dengan cara membeli dolar AS dalam jumlah besar menggunakan akun pribadi dinas."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Strategi Menghadapi Pelemahan Rupiah",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dampak Pelemahan Rupiah terhadap Impor bahan baku obat memicu lonjakan harga obat generik di apotek pelayanan publik instansi Anda. Masyarakat miskin mulai memprotes kelangkaan obat murah di loket farmasi. Sebagai kepala bagian pengadaan obat rumah sakit daerah, tindakan darurat Anda...",
+    "opsi": {
+      "A": "Menaikkan harga obat generik setinggi-tingginya mengikuti kurs dolar AS tanpa memedulikan kemampuan finansial masyarakat miskin.",
+      "B": "Berkoordinasi dengan produsen farmasi domestik penyedia bahan baku substitusi lokal, menyusun draf realokasi anggaran taktis operasional, and memprioritaskan kuota obat pasien kritis.",
+      "C": "Menutup loket farmasi rumah sakit daerah sementara waktu sampai nilai tukar rupiah kembali menguat terhadap dolar AS.",
+      "D": "Menyarankan pasien miskin untuk membeli obat herbal alternatif di pasar tradisional karena stok obat rumah sakit habis total.",
+      "E": "Menerima pasokan obat impor selundupan ilegal yang harganya murah tanpa memeriksa sertifikasi keamanan BPOM demi efisiensi biaya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Dampak Pelemahan Rupiah terhadap Impor",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam Pidato Presiden tentang Arah Kebijakan 2026, ditegaskan kewajiban digitalisasi birokrasi total dan pemotongan anggaran seremonial kementerian. Namun, kepala lembaga Anda tetap menginstruksikan pelaksanaan acara gathering dinas mewah di Bali dengan dalih mempererat kekeluargaan staf. Sikap profesional Anda...",
+    "opsi": {
+      "A": "Mengikuti instruksi kepala lembaga dengan loyalitas buta, memproses anggaran gathering mewah, and mengabaikan poin pidato presiden resmi.",
+      "B": "Menolak memproses administrasi acara secara kasar di forum umum kantor, and meneriaki kepala lembaga sebagai pengkhianat arah kebijakan presiden.",
+      "C": "Menyusun nota analisis pembiayaan alternatif yang memindahkan esensi materi gathering ke aula kantor berbasis sistem hybrid digital, and menyerahkannya secara santun kepada atasan.",
+      "D": "Mengajukan izin cuti kerja pada hari pelaksanaan acara gathering agar Anda bersih dari tanggung jawab pengelolaan administrasi keuangan kegiatan.",
+      "E": "Membocorkan rencana kegiatan gathering mewah lembaga tersebut ke media massa nasional secara anonim agar dibatalkan oleh tekanan netizen."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pidato Presiden tentang Arah Kebijakan 2026",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pidato Presiden di Forum Internasional mengumumkan komitmen Indonesia menurunkan emisi karbon global sebesar 30% pada tahun 2026. Esok harinya, divisi Anda menerima draf usulan investasi pabrik tekstil asing berskala raksasa yang ramah lapangan kerja namun memiliki emisi karbon tinggi. Langkah analisis kebijakan Anda...",
+    "opsi": {
+      "A": "Langsung menyetujui investasi pabrik tekstil tersebut demi mengejar statistik penyerapan tenaga kerja wilayah, tanpa menghitung emisi karbon.",
+      "B": "Menolak investasi asing tersebut secara instan tanpa melakukan kajian teknis kelayakan teknologi pengelolaan limbah udara industri mereka.",
+      "C": "Menyusun kajian regulasi ketat, mewajibkan investor menerapkan teknologi carbon-capture, menggunakan bauran energi hijau pabrik, and menyelaraskannya dengan target pidato presiden.",
+      "D": "Meminta pihak asing tersebut memberikan kompensasi sejumlah dana karbon ilegal secara pribadi ke divisi Anda agar berkas investasinya diloloskan.",
+      "E": "Meneruskan draf investasi tersebut kepada kementerian lain agar divisi Anda terbebas dari dilema pilihan antara ekonomi and lingkungan karbon."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pidato Presiden di Forum Internasional",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saat Manajemen Tanggap Darurat Bencana Alam banjir bandang sedang berlangsung, sistem server pusat data logistik bantuan pengungsi milik dinas mengalami crash akibat korsleting listrik posko darurat. Pendistribusian makanan terancam mandek. Langkah taktis darurat TIK yang Anda lakukan segera...",
+    "opsi": {
+      "A": "Menghentikan seluruh pembagian bantuan makanan pengungsi sampai tim IT kementerian pusat selesai memperbaiki server database luring.",
+      "B": "Mengaktifkan draf pencatatan darurat berbasis aplikasi spreadsheet luring pada gawai portabel, mengoordinasikan verifikasi fisik manual loket, and melakukan sinkronisasi data pararel pasca-listrik normal.",
+      "C": "Menyuruh para pengungsi banjir mencari makanan mandiri ke kota terdekat karena sistem komputer logistik posko dinas sedang rusak.",
+      "D": "Membagikan seluruh stok logistik bantuan makanan secara acak tanpa pencatatan administratif demi kecepatan pelayanan pengungsi bencana.",
+      "E": "Melarikan diri keluar dari posko tanggap darurat bencana alam karena panik melihat kekacauan sistem komputer and antrean warga."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Manajemen Tanggap Darurat Bencana Alam",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Program Mitigasi Bencana Berbasis Komunitas Desa mewajibkan pembentukan satgas tanggap darurat lokal. Namun, kelompok pemuda desa adat menolak bergabung karena ketua satgas yang ditunjuk kementerian adalah seorang perempuan dari luar suku mereka. Langkah pendekatan sosiologis adaptif Anda...",
+    "opsi": {
+      "A": "Membubarkan satgas komunitas desa tersebut and membiarkan desa adat terisolasi tanpa ada rencana mitigasi perlindungan bencana alam.",
+      "B": "Memaksa kelompok pemuda mengikuti aturan kementerian dengan mengancam akan mempidanakan mereka atas tindakan diskriminasi jender korps.",
+      "C": "Mengadakan musyawarah adat, memaparkan rekam jejak keahlian teknis kebencanaan ketua perempuan tersebut, and mengusulkan posisi pemuda adat sebagai komandan taktis lapangan pararel.",
+      "D": "Mengganti ketua satgas perempuan tersebut dengan laki-laki lokal yang tidak memiliki kompetensi kebencanaan demi meredakan gejolak ego suku warga.",
+      "E": "Menggunakan anggaran satgas untuk memberikan bantuan bansos tunai berkala kepada pemuda desa adat agar mereka mau patuh tanpa syarat aturan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Mitigasi Bencana Berbasis Komunitas Desa",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pertumbuhan Ekonomi Indonesia ditargetkan mencapai 6% pada triwulan ini melalui penguatan sektor konsumsi domestik. Instansi Anda ditugaskan meluncurkan pasar murah digital terintegrasi dalam waktu 5 hari kerja, namun infrastruktur server lokal belum siap menampung traffic jutaan pengguna. Sikap solutif TIK Anda...",
+    "opsi": {
+      "A": "Melaporkan kepada kementerian bahwa target pasar murah digital mustahil dilaksanakan dalam 5 hari kerja and meminta pembatalan agenda ekonomi.",
+      "B": "Meluncurkan aplikasi pasar murah digital apa adanya meskipun sistem terus-menerus mengalami error and crash saat diakses masyarakat umum.",
+      "C": "Menyewa arsitektur server cloud sementara skala elastis (autoscaling), menerapkan sistem antrean virtual token (waiting room) digital, and berkoordinasi lintas divisi IT kementerian.",
+      "D": "Mengembalikan metode pasar murah digital menjadi pasar fisik manual konvensional di lapangan luas, terlepas dari pembengkakan anggaran biaya.",
+      "E": "Mengunggah database kode sistem pasar murah digital ke forum publik internet agar diretas oleh sukarelawan siber luar negeri demi perbaikan sistem."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Pertumbuhan Ekonomi Indonesia",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menteri Bahlil menjadi sasaran kritik publik di media sosial terkait gaya bicaranya yang santai saat memaparkan regulasi investasi makro. Rekan-rekan kerja di divisi Anda ikut mengolok-olok potongan video menteri tersebut di grup komunikasi kantor and mulai bersikap apatis terhadap draf instruksi beliau. Sikap profesional Anda...",
+    "opsi": {
+      "A": "Ikut bergabung mengolok-olok and memperluas penyebaran video kritikan menteri tersebut ke akun media sosial publik pribadi Anda.",
+      "B": "Menjaga netralitas korps ASN, mengingatkan rekan kerja fokus pada subtansi substansi target data investasi kementerian, and tetap mengekskutif tugas draf regulasi secara disiplin.",
+      "C": "Melaporkan seluruh anggota grup chat kantor tersebut ke aparat penegak hukum atas tuduhan tindakan makar penghinaan pejabat negara.",
+      "D": "Menghentikan seluruh proses pengerjaan draf investasi kementerian sebagai bentuk solidaritas kultural olok-olok menteri bersama rekan kerja.",
+      "E": "Menantang debat fisik setiap rekan kerja yang mengkritik gaya bicara menteri di ruang kerja demi menunjukkan loyalitas individu pegawai."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Menteri Bahlil yang Diolok-olok",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "PT Danantara Sumberdaya Indonesia (DSI) berencana mengintegrasikan pelabuhan ekspor tradisional daerah dengan sistem logistik maritim modern. Nelayan lokal khawatir kapal-kapal raksasa agregator DSI akan merusak wilayah tangkapan ikan pinggiran mereka. Langkah penataan jejaring kerja sosial Anda...",
+    "opsi": {
+      "A": "Mengusir nelayan tradisional dari pelabuhan menggunakan kekuatan armada satpam maritim demi kelancaran proyek ekspor negara DSI.",
+      "B": "Membatalkan seluruh rencana integrasi pelabuhan maritim ekspor daerah demi menghindari konflik horizontal dengan kelompok nelayan lokal.",
+      "C": "Menyusun peta zonasi ruang laut (marine zoning), mengalokasikan slot jalur kapal ekspor DSI secara aman, and mendirikan posko pemberdayaan sarana alat nelayan modern.",
+      "D": "Meminta jajaran direksi DSI memberikan suap uang tunai berkala kepada ketua serikat nelayan lokal agar protes pelabuhan diredam secara sepihak.",
+      "E": "Mendiamkan benturan tersebut and membiarkan kapal besar DSI bersitegang secara fisik di laut dengan perahu nelayan tradisional tradisional."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Pembentukan Badan Ekspor PT Danantara Sumberdaya Indonesia (DSI)",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam menjaga Kemandirian dan Ketahanan Pangan Nasional, kementerian pertanian merilis aplikasi pemantau stok lumbung pangan desa terintegrasi. Namun, jaringan internet di wilayah lumbung pangan utama terputus total akibat cuaca buruk, sehingga data pasokan pangan nasional terancam tidak valid. Langkah taktis TIK Anda...",
+    "opsi": {
+      "A": "Membuat draf angka pasokan pangan fiktif berbasis tebakan acak agar aplikasi kementerian pusat terlihat terus terupdate data stok lumbungnya.",
+      "B": "Menginstruksikan petugas lumbung desa merekam ringkasan data stok fisik via format SMS teks seluler terenkripsi, and menugaskan operator pusat menginputnya manual.",
+      "C": "Menutup total operasional lumbung pangan desa sampai jaringan internet kabel bawah tanah selesai diperbaiki oleh penyedia layanan provider.",
+      "D": "Terbang langsung ke lokasi lumbung pangan desa membawa komputer server cadangan menggunakan moda transportasi helikopter komersial mahal.",
+      "E": "Menyalahkan cuaca buruk di media massa and menyatakan bahwa ketahanan pangan nasional gagal akibat faktor kendala eksternal alam."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Kemandirian dan Ketahanan Pangan Nasional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penerapan Kebijakan Zero Growth ASN berdampak pada minimnya petugas loket pelayanan publik imigrasi di perbatasan, menyebabkan antrean warga asing and lokal menumpuk hingga selasar luar. Staf Anda mulai kelelahan and emosional. Sebagai supervisor loket, tindakan penyelesaian masalah pelayanan Anda...",
+    "opsi": {
+      "A": "Menutup sebagian gerbang masuk perbatasan negara agar jumlah warga yang mengantre di loket imigrasi berkurang secara signifikan.",
+      "B": "Meminta warga yang mengantre untuk memahami kondisi Zero Growth ASN and menyuruh mereka bersabar menunggu antrean manual meskipun berjam-jam.",
+      "C": "Memasang kios mesin verifikasi paspor mandiri (e-gate) otomatis, mengubah alur antrean menjadi sistem klaster digital, and menerapkan shift rotasi istirahat staf secara presisi.",
+      "D": "Meminta bantuan pasukan tentara penjaga perbatasan untuk mengambil alih tugas verifikasi dokumen paspor warga secara manual di loket.",
+      "E": "Mengizinkan staf loket pelayanan untuk libur massal demi menjaga kesehatan mental mereka dari beban kerja kebijakan Zero Growth."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penerapan Kebijakan Zero Growth ASN",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Transformasi Ekonomi Digital dan AI memicu kekhawatiran maraknya infiltrasi paham radikalisme transnasional yang memanfaatkan algoritma rekomendasi media sosial untuk indoktrinasi pemuda. Sebagai analis intelijen siber anti-radikalisme, draf langkah mitigasi siber yang Anda rumuskan adalah...",
+    "opsi": {
+      "A": "Memblokir total seluruh platform media sosial yang beroperasi di wilayah kedaulatan digital Indonesia tanpa terkecuali.",
+      "B": "Membangun sistem AI crawler pendeteksi kata kunci makar/ekstremisme, berkoordinasi dengan penyedia platform untuk takedown konten siber secara instan, and membanjiri ruang digital dengan narasi moderasi beragama.",
+      "C": "Mendiamkan hal tersebut karena menganggap kebebasan penyebaran konten ideologi radikal di media sosial dilindungi aturan internasional.",
+      "D": "Membuat akun-akun robot (bots) palsu untuk mendebat secara kasar setiap akun pemuda yang terindikasi menyukai konten radikal di internet.",
+      "E": "Menyerahkan tanggung jawab pengawasan ruang digital sepenuhnya kepada kementerian pendidikan tanpa keterlibatan tim siber pertahanan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Transformasi Ekonomi Digital dan AI",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kebijakan Fiskal APBN 2026 mengalokasikan dana hibah riset yang besar untuk universitas, namun dengan syarat ketat luaran riset harus berhasil dikomersialisasikan oleh industri. Beberapa dosen senior memprotes aturan tersebut karena menganggap riset murni tidak boleh tunduk pada kepentingan bisnis swasta. Langkah kolaborasi Anda...",
+    "opsi": {
+      "A": "Membatalkan syarat komersialisasi tersebut and membiarkan dana APBN mengalir tanpa ada indikator pertanggungjawaban dampak ekonomi nyata.",
+      "B": "Menghentikan pemberian dana hibah riset universitas secara total and mengalihkan anggarannya ke pengadaan proyek fisik infrastruktur kementerian.",
+      "C": "Memfasilitasi forum inkubator bisnis kampus, memetakan paten riset murni senior yang berpotensi hilirisasi industri, and menyusun skema royalti aman bagi dosen peneliti.",
+      "D": "Menuduh para dosen senior berpikiran kuno and mengancam akan mencabut status kepegawaian akademik mereka dari universitas negara.",
+      "E": "Membiarkan konflik berkepanjangan and menyarankan pihak industri swasta membeli lisensi teknologi riset dari luar negeri saja."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Kebijakan Fiskal APBN 2026",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi dinas sosial Anda mengelola pendaftaran Program Makan Bergizi Gratis (SPPI) bagi balita. Beredar aplikasi palsu (scam) di internet yang meniru logo instansi Anda and mencuri data nomor KTP serta KK warga dengan modus pendaftaran SPPI. Langkah darurat literasi digital yang Anda eksekusi...",
+    "opsi": {
+      "A": "Menutup sementara program Makan Bergizi Gratis secara regional sampai pembuat aplikasi palsu tersebut berhasil ditangkap kepolisian.",
+      "B": "Mengabaikan aplikasi palsu tersebut karena hal itu merupakan kelalaian warga net yang kurang berhati-hati dalam mengunduh file internet.",
+      "C": "Merilis infografis konfirmasi resmi kanal pendaftaran tunggal, mengajukan pemblokiran massal domain scam ke Kominfo, and berkoordinasi aktif dengan komunitas relawan desa.",
+      "D": "Membayar peretas siber (hacker) untuk merusak and menghapus server aplikasi palsu tersebut secara ilegal tanpa laporan koridor hukum resmi.",
+      "E": "Meminta warga yang menjadi korban pencurian data untuk mengurus mandiri masalah kebocoran KTP mereka ke dinas kependudukan pusat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Program Makan Bergizi Gratis (SPPI)",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai diplomat muda Indonesia dalam agenda Diplomasi Bebas Aktif di Timur Tengah, Anda menemukan dokumen rahasia bahwa sebuah lembaga kemanusiaan internasional mitra KBRI terindikasi menyalurkan dana bantuan dari Indonesia ke jaringan organisasi ekstremisme terorisme luar negeri. Langkah integritas anti-radikalisme Anda...",
+    "opsi": {
+      "A": "Mendiamkan temuan tersebut demi menjaga kelancaran hubungan diplomatik internasional Indonesia dengan lembaga kemanusiaan kemanusaian asing tersebut.",
+      "B": "Ikut mendukung penyaluran dana tersebut secara pasif karena menganggap urusan politik internal Timur Tengah bukan urusan kedaulatan Indonesia.",
+      "C": "Mengamankan salinan dokumen aliran dana keuangan siber, menyusun laporan kronologi rahasia tingkat tinggi ke Kementerian Luar Negeri, and mengusulkan pemutusan kemitraan instan.",
+      "D": "Membocorkan dokumen rahasia tersebut ke media massa internasional secara langsung sebelum melaporkannya ke hierarki pimpinan KBRI Anda.",
+      "E": "Menghubungi pimpinan organisasi ekstremisme tersebut secara langsung via telepon pribadi untuk meminta mereka tidak menggunakan dana Indonesia untuk pengeboman."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Diplomasi Bebas Aktif di Timur Tengah",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Program Penguatan Pertahanan Nasional menuntut penempatan satuan pangkalan militer radar baru di wilayah ulayat masyarakat adat Papua. Warga adat menolak karena bukit penempatan radar merupakan kawasan sakral perburuan adat leluhur mereka. Pendekatan sosial budaya yang Anda lakukan selaku komandan wilayah...",
+    "opsi": {
+      "A": "Menggunakan kekuatan senjata militer untuk mengosongkan bukit adat tersebut demi kepentingan mutlak pertahanan kedaulatan negara NKRI.",
+      "B": "Membatalkan rencana pembangunan pangkalan radar pertahanan nasional di wilayah tersebut and membiarkan celah udara perbatasan tanpa pengawasan radar militer.",
+      "C": "Mengadakan prosesi bakar batu adat, mendengarkan batas bukit sakral, mengusulkan pergeseran koordinat pangkalan radar ke area non-sakral, and merekrut pemuda lokal sebagai bagian staf sipil.",
+      "D": "Memberikan sejumlah uang suap tunai ilegal kepada kepala suku adat agar dia menandatangani surat penyerahan hak tanah bukit sakral secara sepihak.",
+      "E": "Menyatakan kepada media massa bahwa masyarakat adat wilayah tersebut terindikasi terpapar gerakan separatis radikal karena menolak radar pertahanan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Penguatan Pertahanan Nasional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Keterbukaan Informasi publik menuntut kementerian merilis draf regulasi sengketa agraria secara online. Namun, draf tersebut dimanipulasi oleh oknum menggunakan Hoaks AI teks generator sehingga seolah-olah pemerintah akan menyita seluruh tanah rakyat tanpa ganti rugi, memicu kepanikan demonstrasi petani massal. Sikap taktis Anda...",
+    "opsi": {
+      "A": "Menarik kembali draf regulasi agraria yang asli and membatalkan rencana reformasi hukum pertanahan nasional akibat kepanikan hoaks publik.",
+      "B": "Membiarkan demonstrasi terjadi and mengerahkan aparat keamanan kepolisian untuk membubarkan para petani secara kekerasan fisik di lapangan.",
+      "C": "Membuka posko klarifikasi data, menyajikan draf asli pembanding berbasis dokumen bertanda tangan digital (digital signature) resmi, and mengundang perwakilan petani dialog terbuka.",
+      "D": "Membuat draf regulasi baru yang isinya menuruti seluruh tuntutan hoaks AI tersebut agar situasi demonstrasi massa segera mereda tanpa perdebatan.",
+      "E": "Menutup total akses internet regional wilayah tempat para petani berdemo agar penyebaran teks hoaks AI terhenti secara paksa."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Keterbukaan Informasi dan Hoaks AI",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pembangunan Infrastruktur IKN mewajibkan seluruh manajemen perkantoran menggunakan sistem suplai air daur ulang digital. Staf divisi Anda terbiasa membuang sampah sisa makanan ke saluran air wastafel kantor, menyebabkan sensor digital pengolahan air IKN mengalami malfungsi penyumbatan berulang kali. Langkah disiplin Anda...",
+    "opsi": {
+      "A": "Mematikan sistem sensor digital daur ulang air tersebut and mengembalikan pembuangan limbah kantor langsung ke sungai alam IKN secara manual.",
+      "B": "Menghukum seluruh staf divisi dengan memotong tunjangan kinerja bulanan mereka tanpa memberikan edukasi atau panduan tertulis protokol lingkungan.",
+      "C": "Memasang tempat pemisahan limbah organik di ruang pantry, menyelenggarakan sesi penjelasan kerja mekanik sensor air daur ulang, and menerbitkan aturan sanksi administratif berkala.",
+      "D": "Membiarkan penyumbatan terjadi and menyewa teknisi luar setiap hari menggunakan anggaran pemeliharaan darurat kantor kementerian.",
+      "E": "Menuduh vendor penyedia sensor digital air daur ulang IKN melakukan korupsi alat karena sistem sensor dinilai terlalu sensitif terhadap sampah."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pembangunan Infrastruktur IKN",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kebijakan Hilirisasi Industri Komoditas kelapa sawit dalam negeri mewajibkan pabrik memprioritaskan suplai minyak mentah (CPO) untuk biodisel domestik. Pemilik pabrik swasta menolak karena harga ekspor luar negeri jauh lebih mahal, and mengancam akan melakukan penghentian operasi massal. Langkah jejaring kerja koordinasi Anda...",
+    "opsi": {
+      "A": "Menyerah pada ancaman swasta and menghapus kewajiban suplai biodisel domestik demi menjaga stabilitas operasional pabrik kelapa sawit.",
+      "B": "Menasionalisasi paksa seluruh aset pabrik kelapa sawit swasta tersebut menjadi milik BUMN tanpa koridor hukum perdata yang sah.",
+      "C": "Menyelenggarakan rapat sinkronisasi bersama kementerian keuangan untuk formula insentif selisih harga ekspor darurat, menetapkan kuota minimum adil, and menegakkan hukum kepatuhan.",
+      "D": "Meminta masyarakat melakukan gerakan boikot produk kosmetik and makanan yang diproduksi oleh perusahaan kelapa sawit swasta tersebut.",
+      "E": "Mendiamkan masalah kelangkaan pasokan biodisel domestik sembari menyusun draf laporan fiktif pencapaian target hilirisasi sawit ke menteri."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Hilirisasi Industri Komoditas",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam implementasi Transisi Energi Hijau, kementerian ESDM memasang jaringan pembangkit listrik tenaga angin di kawasan pesisir nelayan. Nelayan merasa tiang kipas angin raksasa di laut menakuti kawanan ikan and merusak jalur perahu layar tradisional mereka. Pendekatan adaptasi kultural and pelayanan publik Anda...",
+    "opsi": {
+      "A": "Membongkar kembali seluruh tiang pembangkit listrik tenaga angin tersebut and membatalkan program transisi energi hijau nasional regional pesisir.",
+      "B": "Melakukan studi navigasi pararel bersama perwakilan nelayan, menggeser koordinat jangkar tiang angin ke wilayah laut dalam non-jalur ikan, and memberikan bantuan GPS pencari ikan bagi nelayan.",
+      "C": "Mengabaikan keluhan nelayan karena proyek energi hijau kementerian berada di atas wilayah perairan laut publik kedaulatan negara resmi.",
+      "D": "Menuduh nelayan pesisir bersikap anti-pembangunan and mendesak aparat hukum untuk menahan ketua kelompok nelayan adat tradisional.",
+      "E": "Membayar kompensasi uang tunai bulanan secara langsung kepada nelayan agar mereka berhenti melaut and tidak mengganggu tiang energi hijau."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Transisi Energi Hijau",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Keanggotaan Indonesia di OECD mengharuskan restrukturisasi sistem peradilan pajak terintegrasi digital untuk mencegah pelarian modal (capital flight). Tim IT dinas pajak daerah menyatakan sistem komputer lokal belum siap sinkronisasi enkripsi database internasional OECD dalam tempo 3 hari. Sikap tanggung jawab profesional TIK Anda...",
+    "opsi": {
+      "A": "Membuat tautan koneksi database manual terbuka tanpa pengamanan enkripsi siber agar sinkronisasi data internasional OECD cepat selesai dalam 3 hari.",
+      "B": "Mengajukan penundaan proses restrukturisasi sistem pajak kepada sekretariat OECD di Paris selama 1 tahun anggaran kedepan secara sepihak.",
+      "C": "Menugaskan tim satgas siber pusat melakukan kloning database lokal daerah ke server secure sandbox pusat, mengeksekusi enkripsi pararel, and melaporkan status interkoneksi OECD.",
+      "D": "Menyuruh petugas pajak daerah mengetik ulang cetak fisik ribuan dokumen data pajak ke dalam format email teks biasa satu per satu ke pusat.",
+      "E": "Menghapus seluruh data wajib pajak daerah yang dirasa sulit disinkronisasikan agar draf laporan keanggotaan OECD terlihat bersih and cepat selesai."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Keanggotaan Indonesia di OECD",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai bagian dari Revitalisasi Sistem Kesehatan Nasional, rumah sakit umum kementerian tempat Anda bekerja menerapkan rekam medis elektronik (RME) wajib. Seorang dokter spesialis senior yang sangat dihormati menolak mengisi RME and tetap menulis resep manual di kertas folio, menghambat kecepatan antrean obat pasien obat di loket farmasi. Tindakan Anda...",
+    "opsi": {
+      "A": "Membiarkan tindakan dokter spesialis senior tersebut karena menghormati status sosial and keahlian medis klinis senioritasnya di rumah sakit.",
+      "B": "Menolak memproses seluruh resep kertas manual milik pasien dokter senior tersebut, sehingga pasien gagal mendapatkan obat hari itu juga.",
+      "C": "Menyediakan asisten operator digital khusus di ruangan beliau untuk mendampingi transisi input data RME sementara waktu, sembari mengadakan forum diskusi kode etik rumah sakit.",
+      "D": "Melaporkan pelanggaran administratif dokter senior tersebut langsung ke media massa agar reputasi klinis beliau jatuh di mata publik publik.",
+      "E": "Memalsukan tanda tangan digital dokter senior tersebut pada aplikasi RME kantor agar sistem akreditasi rumah sakit kementerian tetap bernilai sempurna."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Revitalisasi Sistem Kesehatan Nasional",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi dinas tenaga kerja Anda menerima laporan adanya sindikat penipuan online internasional yang menjebak ratusan pemuda berpendidikan tinggi melalui modus lowongan kerja fiktif (job scam) sebagai PMI di Kamboja. Para korban disekap and dipaksa menjadi operator judi online siber. Langkah perlindungan taktis Anda...",
+    "opsi": {
+      "A": "Mengabaikan laporan tersebut karena para pemuda pelamar kerja tersebut dinilai kurang teliti and bodoh dalam memilah lowongan kerja internet.",
+      "B": "Berkoordinasi dengan Kementerian Luar Negeri, melampirkan log siber koordinat lokasi penyekapan, menyusun konten edukasi anti-jobscam massal, and mendampingi proses repatriasi satgas.",
+      "C": "Menyarankan pihak keluarga korban untuk terbang mandiri ke Kamboja membawa uang tebusan tunai guna membebaskan anak mereka dari sekapan sindikat teror.",
+      "D": "Menutup total seluruh akses pengurusan dokumen paspor pekerja migran (PMI) keluar negeri secara nasional tanpa batas waktu tertentu.",
+      "E": "Membuat petisi online di platform publik internet menuntut pemerintah Kamboja membubarkan seluruh area komplek perjudian digital di wilayah mereka."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Perlindungan Pekerja Migran Indonesia (PMI)",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam program Penguatan Sektor UMKM Digital, dinas koperasi menyelenggarakan pameran e-commerce produk kriya daerah. Terjadi insiden siber di mana sistem payment gateway pameran digital teretas, menyebabkan saldo tabungan beberapa pelaku UMKM daerah terpotong otomatis tanpa transaksi nyata. Langkah mitigasi and tanggung jawab pelayanan Anda...",
+    "opsi": {
+      "A": "Menutup stan pameran digital secara sepihak, menyalahkan kegagalan sistem pada peretas luar, and menolak mengganti rugi finansial UMKM daerah.",
+      "B": "Menginstruksikan tim IT mengisolasi sistem transaksi gateway, berkoordinasi dengan bank daerah untuk jaminan pemulihan saldo nominal UMKM dalam 24 jam, and merilis pernyataan mitigasi.",
+      "C": "Meminta para pelaku UMKM daerah untuk mengikhlaskan saldo tabungan mereka yang hilang sebagai bentuk kontribusi risiko biaya edukasi teknologi siber.",
+      "D": "Menghapus seluruh database log transaksi pameran digital kriya agar tim auditor badan pengawas tidak mendeteksi adanya insiden kebocoran peretasan siber.",
+      "E": "Menyarankan pelaku UMKM daerah untuk berdemo ke kantor Otoritas Jasa Keuangan (OJK) pusat menuntut pertanggungjawaban keamanan siber perbankan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penguatan Sektor UMKM Digital",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sengketa Wilayah Laut Natuna Utara memicu gelombang sentimen negatif masyarakat komunal lokal terhadap para pekerja asing (TKA) asal negara penuntut sengketa laut yang bekerja di proyek strategis nasional (PSN) smelter dekat pemukiman perumahan warga. Massa mulai berkerumun melakukan intimidasi pembakaran pagar mess TKA. Sikap peran perekat bangsa Anda...",
+    "opsi": {
+      "A": "Ikut bergabung dengan massa komunal lokal melakukan demonstrasi pengusiran fisik TKA dari wilayah proyek smelter nasional atas nama solidaritas maritim Natuna.",
+      "B": "Berkoordinasi dengan aparat kepolisian untuk pengamanan fisik area mess, mengundang tokoh pemuda perumahan warga forum dialog wawasan kebangsaan, and meluruskan batas sengketa hukum laut internasional vs hukum sipil.",
+      "C": "Menyarankan jajaran manajemen perusahaan smelter nasional untuk mempersenjatai para TKA asing dengan senjata api ilegal guna melakukan pembelaan diri fisik.",
+      "D": "Mengungsikan seluruh TKA asing tersebut keluar wilayah pulau secara diam-diam pada malam hari and menghentikan total operasional proyek smelter strategis nasional.",
+      "E": "Mendiamkan aksi intimidasi massa komunal lokal karena merasa urusan keamanan TKA asing swasta merupakan tanggung jawab penuh manajemen keamanan internal perusahaan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sengketa Wilayah Laut Natuna Utara",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai ketua satgas Reformasi Hukum dan Pemberantasan Korupsi di kementerian, Anda menerima draf laporan audit investigasi eksternal yang menunjukkan adanya indikasi kerugian finansial negara senilai miliaran rupiah yang melibatkan mantan mentor kedinasan yang dahulu berjasa mempromosikan karir jabatan Anda. Langkah etis profesional Anda...",
+    "opsi": {
+      "A": "Merubah lembar angka kerugian finansial negara dalam draf laporan audit tersebut menjadi nol rupiah demi membalas jasa kebaikan mantan mentor Anda.",
+      "B": "Menyimpan draf laporan audit investigasi korupsi tersebut di brankas pribadi Anda untuk dijadikan alat pemerasan politik posisi karir masa depan.",
+      "C": "Menandatangani berkas laporan audit investigasi secara otentik, meneruskannya ke platform Whistleblowing System (WBS) internal kementerian and aparat penegak hukum secara prosedural resmi.",
+      "D": "Mengundurkan diri dari jabatan ketua satgas reformasi hukum agar terbebas dari dilema moral psikologis pilihan antara integritas tugas negara vs balas jasa personal.",
+      "E": "Membocorkan draf laporan audit investigasi korupsi tersebut kepada mantan mentor Anda agar ybs memiliki waktu memusnahkan dokumen bukti fisik keuangan keuangan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Reformasi Hukum dan Pemberantasan Korupsi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menghadapi tantangan Bonus Demografi Menuju Indonesia Emas 2045, biro kepegawaian kementerian Anda menerapkan platform ruang kerja digital (e-office) berbasis transparansi performa indeks. Mayoritas pegawai generasi milenial awal and gen-X mengeluhkan sistem interaksi siber ini and menilai sistem menghilangkan keakraban sosial luring ruang kerja tradisional. Sikap adaptasi koordinasi Anda...",
+    "opsi": {
+      "A": "Membatalkan implementasi platform e-office digital kementerian and mengembalikan seluruh sistem administrasi persuratan kerja ke format kertas manual.",
+      "B": "Menyelenggarakan sesi workshop literasi digital interaktif, menyusun draf jadwal rapat koordinasi mingguan bersistem hybrid (luring-daring), and mengedukasi metrik transparansi e-office.",
+      "C": "Mengabaikan keluhan pegawai senior and membiarkan mereka mengalami demotivasi kerja hingga nilai performa indeks pegawai mereka turun drastis.",
+      "D": "Menyarankan kepada kepala biro kepegawaian untuk memensiunkan dini seluruh pegawai berusia di atas 40 tahun karena dinilai menghambat akselerasi Indonesia Emas 2045.",
+      "E": "Membuat sistem e-office tiruan ganda ganda yang tampilannya mirip dengan metode pencatatan manual kertas lama agar para pegawai senior tidak protes."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Bonus Demografi Menuju Indonesia Emas 2045",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Divisi dinas komunikasi kementerian Anda meluncurkan program Mitigasi Bencana Berbasis Teknologi melalui pengiriman pesan peringatan dini SMS gateway geolokasi wilayah tsunami nasional. Namun, sistem komputer gateway pusat mendeteksi adanya serangan siber pembajakan jaringan (man-in-the-middle) yang mencoba mengirimkan teks palsu alarm tsunami udara ke gawai jutaan warga. Langkah penanganan siber Anda...",
+    "opsi": {
+      "A": "Mendiamkan serangan siber pembajakan tersebut terjadi and membiarkan jutaan warga panik menerima teks palsu alarm tsunami udara di gawai mereka.",
+      "B": "Mematikan total seluruh jaringan infrastruktur pemancar sinyal telekomunikasi regional seluler secara nasional tanpa batas waktu koordinasi darurat.",
+      "C": "Memutuskan koneksi link gateway terdampak, beralih ke jalur enkripsi cadangan VPN militer, merilis notifikasi siber klarifikasi hoaks via akun medsos resmi, and koordinasi CSIRT.",
+      "D": "Menyerahkan tanggung jawab penanganan peretasan siber infrastruktur tersebut sepenuhnya kepada penyedia operator kartu seluler swasta komersial luar.",
+      "E": "Membalas serangan peretas siber tersebut dengan cara mencoba meretas kembali situs web server asal negara peretas secara mandiri tanpa izin komando pimpinan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Mitigasi Bencana Berbasis Teknologi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Program Revitalisasi Koperasi Unit Desa (KUD) dialokasikan anggaran dana hibah mesin pengering gabah padi otomatis berbasis TIK. Ketua KUD desa adat setempat bersikeras menempatkan mesin otomatis tersebut di dalam area hutan larangan adat karena dinilai dekat dengan wilayah jalur angin berkah roh bumi. Sikap pendekatan sosiologis kultural Anda...",
+    "opsi": {
+      "A": "Membatalkan alokasi pemberian bantuan mesin pengering gabah padi otomatis tersebut bagi desa adat tersebut and membiarkan hasil panen KUD membusuk manual.",
+      "B": "Membawa aparat pamong praja untuk menyita paksa area hutan larangan adat guna mendirikan bangunan beton pelindung mesin pengering otomatis negara.",
+      "C": "Mengadakan dialog asertif bersama tetua adat KUD, menjelaskan risiko kelembaban udara hutan larangan yang dapat merusak sirkuit komputer mesin TIK, and menyepakati lokasi pinggiran luar batas hutan larangan.",
+      "D": "Menyetujui penempatan mesin pengering otomatis di dalam hutan larangan adat terlepas dari risiko kerusakan mesin akibat basah air hujan and kelembaban tinggi.",
+      "E": "Menyuap pengurus KUD desa adat tersebut dengan sejumlah uang kas dinas kementerian agar mau memindahkan lokasi mesin pengering ke area halaman kantor camat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Revitalisasi Koperasi Unit Desa (KUD)",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Terjadi konflik pembagian area wilayah operasional logistik pangan digital dalam Sinergi Koperasi Desa dan BUMDes kementerian. Kedua lembaga desa tersebut memprotes sistem integrasi aplikasi pengantaran lumbung terpadu karena dinilai tumpang tindih memicu persaingan komersial tidak sehat kurir lokal desa. Langkah koordinasi jejaring kerja Anda...",
+    "opsi": {
+      "A": "Menghapus aplikasi pengantaran lumbung terpadu digital tersebut and mengembalikan seluruh sistem logistik desa ke format konvensional perahu manual.",
+      "B": "Menyusun draf pembagian klaster area distribusi digital aplikasi, menetapkan Koperasi desa fokus pada rantai suplai produsen petani sedangkan BUMDes fokus pada klaster pasar retail logistik konsumen.",
+      "C": "Memihak kepada koperasi desa karena keanggotaannya mencakup masyarakat adat petani lokal sepuh yang wajib dilindungi dari ekspansi BUMDes baru.",
+      "D": "Membiarkan kedua kurir lokal desa bertikai memperebutkan rute pengantaran pangan digital di lapangan lapangan tanpa ada regulasi penataan dari kecamatan.",
+      "E": "Meminta kementerian desa untuk membekukan total anggaran keuangan operasional milik BUMDes maupun Koperasi Desa sampai konflik siber aplikasi selesai."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Sinergi Koperasi Desa dan BUMDes",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai analis data makro keuangan instansi, Anda mendeteksi draf Strategi Menghadapi Pelemahan Rupiah terhadap dolar AS terancam gagal total akibat adanya kebocoran draf rilis indikator suku bunga intervensi pasar internal kementerian ke grup perdagangan saham komersial swasta luar sebelum pengumuman resmi. Langkah profesional Anda...",
+    "opsi": {
+      "A": "Ikut memanfaatkan kebocoran draf data suku bunga tersebut untuk membeli instrumen dolar AS menggunakan akun komersial pribadi Anda demi keuntungan finansial.",
+      "B": "Mengisolasi log akses sistem database jaringan informasi internal kementerian, memetakan kredensial operator digital pengirim, menyusun laporan insiden siber ke biro hukum, and koordinasi pengawas.",
+      "C": "Mendiamkan kebocoran data nilai tukar rupiah tersebut karena merasa urusan kebocoran draf informasi publik bukan merupakan porsi deskripsi tugas pokok Anda.",
+      "D": "Merilis draf pengumuman suku bunga palsu yang isinya menyesatkan ke publik siber untuk menutupi kesalahan kebocoran data internal kementerian pertama.",
+      "E": "Menuduh pihak Bank Indonesia melakukan sabotase kebocoran data informasi makro ekonomi kementerian tanpa melakukan audit forensik siber internal terlebih dahulu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Strategi Menghadapi Pelemahan Rupiah",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dampak Pelemahan Rupiah terhadap Impor alat kesehatan (alkes) canggih menyebabkan tertundanya pengadaan mesin radioterapi kanker rumah sakit pusat kementerian kementerian tempat Anda bekerja. Pasien kanker stadium lanjut mulai melakukan aksi unjuk rasa di selasar loket direksi rumah sakit menuntut kepastian pelayanan. Tindakan pelayanan publik Anda...",
+    "opsi": {
+      "A": "Mengerahkan petugas satpam rumah sakit untuk membubarkan and mengusir para pasien kanker yang berunjuk rasa keluar dari area selasar loket birokrasi.",
+      "B": "Menjelaskan secara santun kendala kurs makro pelemahan rupiah terhadap impor alkes, memfasilitasi jalur rujukan pengobatan pararel ke RS jejaring nasional, and membuka transparansi jadwal mitigasi pengadaan.",
+      "C": "Membatalkan seluruh rencana pengadaan mesin radioterapi secara permanen and menyarankan pasien kanker untuk berobat ke rumah sakit luar negeri saja.",
+      "D": "Membuat janji palsu tertulis kepada pasien kanker bahwa mesin radioterapi akan datang besok pagi demi meredakan situasi unjuk rasa loket hari itu.",
+      "E": "Menggunakan dana operasional kas obat darurat rumah sakit untuk membeli mesin radioterapi bekas pakai yang tidak memiliki izin kelayakan radiasi nuklir BPOM."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Dampak Pelemahan Rupiah terhadap Impor",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pidato Presiden tentang Arah Kebijakan 2026 menegaskan pelarangan total keterlibatan aparatur sipil negara (ASN) dalam aktivitas kampanye politik praktis digital pemilu daerah. Anda menemukan kepala divisi unit kerja Anda mengunggah foto baliho calon bupati regional di status WhatsApp dinas miliknya dengan narasi dukungan implisit. Langkah integritas profesional Anda...",
+    "opsi": {
+      "A": "Ikut memberikan komentar dukungan and menyukai status WhatsApp kepala divisi tersebut demi menjaga kelancaran posisi karir jabatan Anda di kantor.",
+      "B": "Mengambil tangkapan layar (screenshot) bukti digital status WhatsApp tersebut, menyusun nota laporan pelanggaran netralitas ASN berbasis draf pidato presiden, and mengirimkannya ke BKD via sistem WBS rahasia.",
+      "C": "Menghapus nomor kontak WhatsApp kepala divisi tersebut dari gawai pribadi Anda and memilih bersikap apatis tidak memedulikan aturan netralitas pidato presiden.",
+      "D": "Mencetak foto status WhatsApp tersebut dalam ukuran baliho besar and menempelkannya di gerbang pintu masuk kantor dinas agar ybs dirundung massal rekan kerja.",
+      "E": "Menghadap kepala divisi secara langsung di ruangannya and meminta sejumlah uang kas operasional tambahan sebagai biaya jaminan tutup mulut Anda."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pidato Presiden tentang Arah Kebijakan 2026",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam Pidato Presiden di Forum Internasional lingkungan, diumumkan komitmen Indonesia menutup seluruh pembangkit listrik tenaga uap (PLTU) batu bara domestik komersial swasta secara bertahap pada tahun 2026. Serikat buruh batubara lokal berencana melakukan aksi mogok kerja massal regional karena khawatir kehilangan pekerjaan industri tambang. Pendekatan sosiologis adaptif Anda...",
+    "opsi": {
+      "A": "Meminta presiden menarik kembali isi pidato internasionalnya di forum lingkungan dunia demi menuruti keinginan aksi tuntutan serikat buruh tambang batu bara.",
+      "B": "Mengarahkan satgas dinas tenaga kerja membuka posko pendaftaran vokasi transisi industri energi hijau, menyusun program sertifikasi teknisi panel surya gratis, and menggandeng korporasi BUMN penyerapan kerja.",
+      "C": "Membiarkan aksi mogok kerja tambang batubara terjadi secara destruktif and menyerahkan penanganan penertiban keamanan sepenuhnya kepada pasukan militer anti-huru hara.",
+      "D": "Membuat dokumen draf laporan fiktif ke presiden yang menyatakan bahwa seluruh buruh tambang batu bara sudah menyetujui penutupan PLTU tanpa ada aksi protes lapangan.",
+      "E": "Menyarankan pengusaha tambang batu bara swasta lokal untuk mendanai gerakan aksi demonstrasi buruh melawan kebijakan transisi energi hijau kementerian."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Pidato Presiden di Forum Internasional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai komandan regu Manajemen Tanggap Darurat Bencana Alam erupsi gunung api, Anda mendeteksi adanya sekelompok pengungsi lansia adat yang menolak dievakuasi keluar dari radius bahaya 5 kilometer. Mereka mempercayai doktrin tokoh mistis lokal bahwa awan panas erupsi tidak akan menyentuh warga adat yang berdiam di rumah. Langkah taktis sosiologis pelayanan Anda...",
+    "opsi": {
+      "A": "Menggunakan tali tambat fisik untuk mengikat and menyeret para lansia adat keluar rumah secara paksa tanpa memberikan penjelasan kemanusiaan bernilai hormat.",
+      "B": "Meninggalkan kelompok pengungsi lansia adat tersebut di dalam radius bahaya erupsi gunung api and fokus mengevakuasi barang logistik material kantor posko.",
+      "C": "Mengajak tokoh adat utama yang rasional/deradikalisasi moderat, mendatangi rumah warga lansia, memadukan draf sains data radar seismik kementerian dengan narasi penyelamatan jiwa titipan leluhur, and mendampingi evakuasi inklusif.",
+      "D": "Ikut berdiam bersama para lansia adat di dalam rumah radius bahaya erupsi gunung api tersebut demi menunjukkan solidaritas empiris sosial budaya petugas lapangan.",
+      "E": "Menyatakan kepada media massa nasional via link wawancara siber bahwa kelompok pengungsi lansia adat tersebut adalah warga keras kepala yang menolak diselamatkan negara."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Manajemen Tanggap Darurat Bencana Alam",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Program Mitigasi Bencana Berbasis Komunitas Desa mewajibkan integrasi aplikasi peta digital evakuasi mandiri siber (e-evacuation) bagi warga kampung pesisir rawan tsunami. Komunitas nelayan tradisional lokal mengeluhkan antarmuka (UI) aplikasi kementerian terlalu rumit, menggunakan istilah navigasi asing, and membuat gawai jadul mereka hang. Langkah inovasi TIK solutif Anda...",
+    "opsi": {
+      "A": "Membatalkan implementasi aplikasi e-evacuation digital kementerian and membiarkan komunitas desa pesisir tanpa sistem mitigasi pemetaan siber terpadu.",
+      "B": "Membuat modifikasi skrip aplikasi versi ringan (lite version), merubah menu navigasi menggunakan bahasa daerah lokal/piktogram gambar jalur evakuasi ikonik, and menyelenggarakan simulasi siber.",
+      "C": "Menyuruh para nelayan tradisional pesisir membeli gawai tipe smartphone premium baru berspesifikasi tinggi agar mampu menjalankan aplikasi kementerian tanpa hambatan teknis.",
+      "D": "Mengunggah file draf kode aplikasi yang rusak tersebut ke server publik internet sembari membiarkan sistem peringatan dini tsunami desa tidak berfungsi operasional.",
+      "E": "Menyarankan komandan komunitas desa pesisir untuk menggunakan metode kentongan bambu konvensional saja selamanya and menghapus program mitigasi TIK kementerian."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Mitigasi Bencana Berbasis Komunitas Desa",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dinas ekonomi kementerian tempat Anda bekerja ditugaskan memantau pergerakan data sektor konsumsi domestik guna mendukung Pertumbuhan Ekonomi Indonesia. Anda menemukan data statistik volume penjualan retail digital UMKM kementerian yang diinput operator lapangan daerah mengalami deviasi manipulasi markup nilai nominal agar terlihat sukses mencapai target pertumbuhan. Sikap tanggung jawab profesional Anda...",
+    "opsi": {
+      "A": "Meneruskan data statistik konsumsi domestik hasil manipulasi markup tersebut langsung ke meja menteri agar instansi Anda mendapatkan pujian nilai pertumbuhan ekonomi ekonomi.",
+      "B": "Mengisolasi draf data deviasi ekonomi, mengeksekusi fungsi audit rekonsiliasi ulang berbasis log server invoice transaksi e-commerce digital asli, and menerbitkan laporan validasi substantif.",
+      "C": "Menghapus seluruh file database statistik pertumbuhan ekonomi konsumsi domestik dari server kementerian agar tidak ada lini pengawas yang mendeteksi kesalahan data input.",
+      "D": "Menasihati operator lapangan daerah tersebut via pesan pribadi untuk lebih rapi dalam melakukan manipulasi data markup ekonomi di masa depan agar tidak terdeteksi sistem pusat.",
+      "E": "Mengundurkan diri dari tim analisis data pertumbuhan ekonomi nasional karena merasa beban moral pencatatan statistik konsumsi domestik terlalu berisiko hukum."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pertumbuhan Ekonomi Indonesia",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Grup percakapan digital siber internal dinas kebudayaan kementerian Anda ramai oleh unggahan meme and stiker siber buatan oknum pegawai yang berisi narasi Menteri Bahlil Diolok-olok terkait perolehan gelar akademik doktoral kilat beliau dari universitas nasional terkemuka. Iklim kerja dinas menjadi penuh sindiran sinis sinis. Tindakan kepemimpinan jejaring kerja Anda...",
+    "opsi": {
+      "A": "Ikut membuat meme siber olok-olok menteri versi baru yang lebih lucu and menyebarkannya ke grup percakapan digital divisi kementerian lain.",
+      "B": "Merespons asertif di grup digital untuk menghentikan penyebaran konten meme non-kedinasan, menyelenggarakan rapat evaluasi disiplin kode etik pegawai, and menegakkan netralitas birokrasi profesional.",
+      "C": "Melakukan penutupan (banned) akun profil digital siber milik seluruh pegawai anggota grup chat kantor secara permanen dari jaringan intranet kementerian.",
+      "D": "Mendiamkan iklim sindiran sinis siber tersebut terjadi di ruang kerja karena menganggap olok-olok jabatan menteri merupakan bagian dari ekspresi hiburan politik pegawai sipil.",
+      "E": "Menghubungi menteri Bahlil secara langsung via akun media sosial pribadi beliau untuk melaporkan nama-nama pegawai staf bawah yang melakukan aksi olok-olok digital."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Menteri Bahlil yang Diolok-olok",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    }
+  }
+]

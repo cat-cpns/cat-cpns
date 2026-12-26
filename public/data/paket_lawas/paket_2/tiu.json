@@ -1,0 +1,482 @@
+[
+  {
+    "soal": "Dalam laporan audit, ditemukan istilah 'KUKUH' untuk mendeskripsikan pondasi bangunan tua yang masih berdiri tegak. Sinonim yang paling tepat untuk kata tersebut adalah...",
+    "opsi": {
+      "A": "Rapuh",
+      "B": "Lemah",
+      "C": "Kokoh",
+      "D": "Lentur",
+      "E": "Lunak"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Seorang diplomat menggunakan kata 'REKONSILIASI' dalam pidatonya untuk menggambarkan upaya perdamaian antara dua kelompok yang berseteru. Padanan kata yang paling tepat adalah...",
+    "opsi": {
+      "A": "Pertikaian",
+      "B": "Perdamaian kembali",
+      "C": "Perundingan",
+      "D": "Perpisahan",
+      "E": "Perselisihan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Dalam bidang ekonomi, istilah 'INFLASI' merujuk pada kenaikan harga secara umum. Kata yang paling mendekati makna fenomena tersebut adalah...",
+    "opsi": {
+      "A": "Deflasi",
+      "B": "Depresiasi",
+      "C": "Kemerosotan",
+      "D": "Kenaikan harga",
+      "E": "Penurunan nilai"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Sebuah kawasan hutan yang 'LESTARI' dijaga keanekaragaman hayatinya oleh pemerintah. Lawan kata yang paling tepat untuk kondisi tersebut dalam konteks lingkungan hidup adalah...",
+    "opsi": {
+      "A": "Terpelihara",
+      "B": "Terjaga",
+      "C": "Rusak",
+      "D": "Subur",
+      "E": "Hijau"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Kepala daerah yang 'AMANAH' selalu menjalankan tugasnya dengan penuh tanggung jawab. Antonim yang paling tepat untuk sifat tersebut adalah...",
+    "opsi": {
+      "A": "Jujur",
+      "B": "Khianat",
+      "C": "Terpercaya",
+      "D": "Setia",
+      "E": "Teguh"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Seorang ilmuwan yang 'EMPIRIS' selalu mendasarkan teorinya pada bukti nyata. Lawan kata yang paling tepat untuk pendekatan tersebut dalam metodologi ilmu pengetahuan adalah...",
+    "opsi": {
+      "A": "Faktual",
+      "B": "Spekulatif",
+      "C": "Realistis",
+      "D": "Logis",
+      "E": "Analitis"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "DOKTER : STETOSKOP setara dengan hubungan...",
+    "opsi": {
+      "A": "Pelukis : Kanvas",
+      "B": "Seniman : Museum",
+      "C": "Fotografer : Kamera",
+      "D": "Arsitek : Gedung",
+      "E": "Penulis : Buku"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "MAWAR : DURI setara dengan hubungan...",
+    "opsi": {
+      "A": "Pohon : Buah",
+      "B": "Lebah : Sengat",
+      "C": "Bunga : Taman",
+      "D": "Pohon : Daun",
+      "E": "Hutan : Pohon"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "PILOT : KOKPIT setara dengan hubungan...",
+    "opsi": {
+      "A": "Masinis : Rel",
+      "B": "Pelaut : Samudra",
+      "C": "Sopir : Kemudi",
+      "D": "Masinis : Kabin",
+      "E": "Nahkoda : Anjungan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "AIR : ES setara dengan hubungan...",
+    "opsi": {
+      "A": "Api : Asap",
+      "B": "Uap : Air",
+      "C": "Besi : Karat",
+      "D": "Kayu : Arang",
+      "E": "Tanah : Lumpur"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Toko A menjual barang seharga Rp 240.000 dengan keuntungan 20%. Berapa harga beli barang tersebut?",
+    "opsi": {
+      "A": "Rp 180.000",
+      "B": "Rp 190.000",
+      "C": "Rp 200.000",
+      "D": "Rp 210.000",
+      "E": "Rp 220.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aritmetika Sosial",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Hasil dari 125 × 8 + 375 ÷ 5 adalah...",
+    "opsi": {
+      "A": "1.050",
+      "B": "1.075",
+      "C": "1.100",
+      "D": "1.125",
+      "E": "1.150"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Sebuah proyek dijadwalkan selesai dalam 45 hari. Jika hari ini adalah tanggal 10 Maret, maka proyek tersebut akan selesai pada tanggal...",
+    "opsi": {
+      "A": "22 April",
+      "B": "23 April",
+      "C": "24 April",
+      "D": "25 April",
+      "E": "26 April"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pengukuran Waktu",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Sebuah balok memiliki panjang 10 cm, lebar 6 cm, dan tinggi 4 cm. Berapakah luas permukaan balok tersebut?",
+    "opsi": {
+      "A": "208 cm²",
+      "B": "240 cm²",
+      "C": "248 cm²",
+      "D": "260 cm²",
+      "E": "288 cm²"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Geometri/Bangun Ruang",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Jika 3x + 7 = 22, maka nilai 2x – 3 adalah...",
+    "opsi": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8",
+      "E": "9"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aljabar",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Dua kolam renang A dan B. Kolam A berisi 3.600 liter dan kolam B berisi 2.400 liter. Jika kolam A dikuras dengan kecepatan 150 liter/menit dan kolam B dikuras dengan kecepatan 80 liter/menit, kolam manakah yang lebih dulu kosong?",
+    "opsi": {
+      "A": "Kolam A lebih cepat kosong",
+      "B": "Kolam B lebih cepat kosong",
+      "C": "Keduanya kosong bersamaan",
+      "D": "Tidak dapat ditentukan",
+      "E": "Kolam A dan B sama waktu"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Ani, Budi, dan Cita masing-masing menyelesaikan suatu pekerjaan dalam 6, 9, dan 18 hari. Jika mereka bekerja bersama, berapa hari pekerjaan itu dapat diselesaikan?",
+    "opsi": {
+      "A": "2 hari",
+      "B": "3 hari",
+      "C": "4 hari",
+      "D": "5 hari",
+      "E": "6 hari"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita Kompleks",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Jika 5 orang dapat menyelesaikan pekerjaan dalam 12 hari, berapa hari yang dibutuhkan 15 orang untuk menyelesaikan pekerjaan yang sama?",
+    "opsi": {
+      "A": "2 hari",
+      "B": "3 hari",
+      "C": "4 hari",
+      "D": "5 hari",
+      "E": "6 hari"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Senilai",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Sebuah peta berskala 1:500.000. Jarak dua kota pada peta adalah 4,6 cm. Berapakah jarak sesungguhnya kedua kota tersebut?",
+    "opsi": {
+      "A": "18 km",
+      "B": "20 km",
+      "C": "23 km",
+      "D": "25 km",
+      "E": "28 km"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pengukuran Jarak",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Kereta berangkat dari kota P pukul 07.30 dengan kecepatan 90 km/jam. Kereta lain berangkat dari kota Q (berjarak 270 km dari P) pukul 08.00 dengan kecepatan 60 km/jam menuju P. Pukul berapa keduanya berpapasan?",
+    "opsi": {
+      "A": "09.00",
+      "B": "09.15",
+      "C": "09.30",
+      "D": "09.45",
+      "E": "10.00"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Kecepatan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Rata-rata nilai ujian 20 siswa kelas A adalah 75. Rata-rata nilai 30 siswa kelas B adalah 80. Berapakah rata-rata gabungan kedua kelas?",
+    "opsi": {
+      "A": "76",
+      "B": "77",
+      "C": "78",
+      "D": "79",
+      "E": "80"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Statistika/Rata-rata Gabungan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Hasil dari 2/3 + 3/4 – 1/6 adalah...",
+    "opsi": {
+      "A": "5/6",
+      "B": "11/12",
+      "C": "1 1/4",
+      "D": "1 3/12",
+      "E": "1 2/3"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pecahan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Tentukan huruf berikutnya dalam pola: B, D, F, H, J, ...",
+    "opsi": {
+      "A": "K",
+      "B": "L",
+      "C": "M",
+      "D": "N",
+      "E": "O"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Huruf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Tentukan pola berikutnya: AZ, BY, CX, DW, ...",
+    "opsi": {
+      "A": "EV",
+      "B": "EU",
+      "C": "FV",
+      "D": "EW",
+      "E": "FU"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Huruf Bertingkat",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Tentukan angka berikutnya dalam pola: 3, 6, 12, 24, 48, ...",
+    "opsi": {
+      "A": "72",
+      "B": "84",
+      "C": "96",
+      "D": "100",
+      "E": "108"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Premis 1: Semua pegawai negeri wajib menaati peraturan. Premis 2: Andi adalah pegawai negeri. Kesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Andi tidak perlu menaati peraturan",
+      "B": "Andi wajib menaati peraturan",
+      "C": "Hanya Andi yang wajib menaati peraturan",
+      "D": "Semua orang wajib menaati peraturan",
+      "E": "Andi mungkin tidak menaati peraturan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Premis 1: Jika hujan, maka jalanan basah. Premis 2: Jika jalanan basah, maka rawan kecelakaan. Kesimpulan yang paling logis adalah...",
+    "opsi": {
+      "A": "Jika hujan maka terjadi kecelakaan",
+      "B": "Jika rawan kecelakaan maka hujan",
+      "C": "Jika hujan maka rawan kecelakaan",
+      "D": "Jika tidak hujan maka tidak rawan kecelakaan",
+      "E": "Jalanan basah menyebabkan hujan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme Kompleks",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Tidak semua pegawai berprestasi mendapat kenaikan gaji. Beberapa pegawai yang rajin tidak berprestasi. Kesimpulan yang paling tepat adalah...",
+    "opsi": {
+      "A": "Semua pegawai rajin pasti mendapat kenaikan gaji",
+      "B": "Pegawai yang berprestasi selalu rajin",
+      "C": "Ada kemungkinan pegawai rajin tidak mendapat kenaikan gaji",
+      "D": "Pegawai yang tidak rajin pasti tidak berprestasi",
+      "E": "Semua pegawai berprestasi adalah pegawai rajin"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penarikan Kesimpulan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Peribahasa 'Tong kosong nyaring bunyinya' paling tepat menggambarkan seseorang yang...",
+    "opsi": {
+      "A": "Suka menolong tanpa pamrih",
+      "B": "Banyak bicara tetapi minim ilmu",
+      "C": "Pendiam namun berwawasan luas",
+      "D": "Rajin bekerja namun tidak diakui",
+      "E": "Suka pamer harta kekayaan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Peribahasa",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Makna peribahasa 'Bagai punguk merindukan bulan' adalah...",
+    "opsi": {
+      "A": "Seseorang yang selalu berhasil meraih impiannya",
+      "B": "Merindukan sesuatu yang mustahil untuk dicapai",
+      "C": "Seseorang yang rajin bekerja keras",
+      "D": "Usaha yang tidak pernah membuahkan hasil",
+      "E": "Harapan yang pasti akan terwujud suatu saat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Peribahasa",
+      "jawaban_benar": "B"
+    }
+  }
+]

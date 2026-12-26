@@ -1,0 +1,562 @@
+[
+  {
+    "soal": "Pembukaan UUD 1945 mengandung pokok-pokok pikiran yang menjiwai seluruh pasal dalam batang tubuh UUD 1945. Manakah di bawah ini yang merupakan pokok pikiran pertama dari Pembukaan UUD 1945?",
+    "opsi": {
+      "A": "Negara melindungi segenap bangsa Indonesia",
+      "B": "Negara berdasarkan atas Ketuhanan Yang Maha Esa",
+      "C": "Negara menjamin kemerdekaan tiap-tiap penduduk",
+      "D": "Negara yang berdaulat adil dan makmur",
+      "E": "Negara yang berdasarkan hukum"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hubungan Pembukaan UUD 1945 dengan HAM",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Dalam teori kausalitas, Pancasila memiliki asal mula yang bersifat 'causal materialis', yaitu yang dimaksud dengan materi atau bahan pembentukan Pancasila. Apakah yang dimaksud dengan causal materialis Pancasila?",
+    "opsi": {
+      "A": "BPUPKI sebagai lembaga pembentuk Pancasila",
+      "B": "Nilai-nilai adat, budaya, dan agama yang ada dalam kehidupan masyarakat Indonesia",
+      "C": "Pidato Soekarno tanggal 1 Juni 1945",
+      "D": "Piagam Jakarta yang merumuskan sila pertama",
+      "E": "PPKI yang mengesahkan Pancasila sebagai dasar negara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Asal Mula Pancasila (Kausalitas)",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Dalam sidang BPUPKI, Mr. Mohammad Yamin mengusulkan lima dasar negara pada tanggal 29 Mei 1945. Manakah dari berikut ini yang merupakan rumusan dari Mr. Mohammad Yamin yang kemudian diadopsi dalam Pancasila final?",
+    "opsi": {
+      "A": "Kebangsaan Indonesia",
+      "B": "Peri Ketuhanan",
+      "C": "Kesejahteraan rakyat",
+      "D": "Perikemanusiaan",
+      "E": "Musyawarah mufakat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Rumusan Dasar Negara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Pancasila sebagai pandangan hidup bangsa mengandung makna bahwa Pancasila berfungsi sebagai...",
+    "opsi": {
+      "A": "Sumber segala sumber hukum positif di Indonesia",
+      "B": "Pedoman dan pegangan dalam sikap, tingkah laku, dan perbuatan dalam kehidupan sehari-hari",
+      "C": "Landasan operasional penyelenggaraan negara",
+      "D": "Dasar perhitungan dalam menyusun kebijakan pemerintah",
+      "E": "Instrumen pemersatu semua suku dan golongan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kedudukan Pancasila dalam Hukum",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Dalam konstitusi modern, dikenal dua jenis konstitusi berdasarkan bentuknya. Konstitusi yang tidak tertulis dalam satu naskah formal disebut...",
+    "opsi": {
+      "A": "Konstitusi kaku",
+      "B": "Konstitusi fleksibel",
+      "C": "Konstitusi tertulis",
+      "D": "Konvensi ketatanegaraan",
+      "E": "Konstitusi materiil"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Fungsi Konstitusi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Salah satu konsekuensi dari Dekrit Presiden 5 Juli 1959 adalah berlakunya kembali UUD 1945. Lembaga manakah yang kemudian dibentuk sebagai pengganti DPR yang dibubarkan dalam masa Demokrasi Terpimpin?",
+    "opsi": {
+      "A": "DPR-GR (Dewan Perwakilan Rakyat Gotong Royong)",
+      "B": "Konstituante Sementara",
+      "C": "DPRS (Dewan Perwakilan Rakyat Sementara)",
+      "D": "MPR Sementara",
+      "E": "Dewan Nasional"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Ketatanegaraan - Dekrit Presiden",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Berdasarkan UUD 1945 setelah amandemen, MPR memiliki kewenangan untuk mengubah dan menetapkan UUD. Berapakah kuorum minimal anggota MPR yang harus hadir untuk sidang perubahan UUD?",
+    "opsi": {
+      "A": "1/2 dari seluruh anggota MPR",
+      "B": "2/3 dari seluruh anggota MPR",
+      "C": "3/4 dari seluruh anggota MPR",
+      "D": "1/3 dari seluruh anggota MPR",
+      "E": "Seluruh anggota MPR"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lembaga Negara - MPR",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Berdasarkan UUD 1945 Pasal 17, Menteri Negara diangkat dan diberhentikan oleh Presiden. Dalam hubungan tata pemerintahan, kedudukan menteri terhadap presiden adalah...",
+    "opsi": {
+      "A": "Menteri adalah pembantu presiden dan bertanggung jawab kepada presiden",
+      "B": "Menteri memiliki kekuasaan independen dari presiden dalam bidangnya",
+      "C": "Menteri bertanggung jawab kepada DPR bukan kepada presiden",
+      "D": "Menteri dan presiden memiliki kedudukan yang setara",
+      "E": "Menteri dapat membuat kebijakan tanpa persetujuan presiden"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lembaga Negara - Presiden dan Menteri",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Amandemen UUD 1945 dilakukan sebanyak empat kali antara tahun 1999-2002. Manakah di bawah ini yang merupakan perubahan yang terjadi pada Amandemen Ketiga UUD 1945?",
+    "opsi": {
+      "A": "Penghapusan DPA (Dewan Pertimbangan Agung)",
+      "B": "Pembentukan Mahkamah Konstitusi",
+      "C": "Penetapan batas masa jabatan presiden",
+      "D": "Pengaturan Pemilu langsung oleh rakyat",
+      "E": "Dibentuknya Komisi Yudisial"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Mekanisme Perubahan Konstitusi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Proklamasi kemerdekaan Indonesia tanggal 17 Agustus 1945 memiliki makna historis yang sangat penting. Naskah proklamasi dirumuskan di rumah Laksamana Maeda karena...",
+    "opsi": {
+      "A": "Rumah Maeda adalah tempat paling aman dari ancaman tentara Jepang dan Sekutu",
+      "B": "Maeda adalah perwira Jepang yang mendukung kemerdekaan Indonesia",
+      "C": "Hanya di rumah Maeda tersedia mesin tik yang bisa digunakan",
+      "D": "Maeda adalah orang kepercayaan Soekarno dan Hatta",
+      "E": "Rumah Maeda memiliki akses komunikasi radio yang lengkap"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kemerdekaan Indonesia",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Sidang PPKI pertama pada 18 Agustus 1945 menghasilkan beberapa keputusan penting. Manakah yang BUKAN keputusan sidang PPKI pertama tersebut?",
+    "opsi": {
+      "A": "Mengesahkan UUD 1945",
+      "B": "Memilih Soekarno sebagai Presiden dan Hatta sebagai Wakil Presiden",
+      "C": "Membentuk Komite Nasional Indonesia Pusat (KNIP)",
+      "D": "Menetapkan Pancasila sebagai dasar negara secara resmi",
+      "E": "Membentuk BKR (Badan Keamanan Rakyat)"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Pembentukan Pemerintahan",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Sumpah Pemuda tanggal 28 Oktober 1928 merupakan tonggak penting pergerakan nasional. Kongres Pemuda II yang menghasilkan Sumpah Pemuda diketuai oleh...",
+    "opsi": {
+      "A": "Soekarno",
+      "B": "Moh. Yamin",
+      "C": "Soegondo Djojopoespito",
+      "D": "Wage Rudolf Supratman",
+      "E": "Ki Hajar Dewantara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Pergerakan Nasional",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Indonesia memproklamasikan Zona Ekonomi Eksklusif (ZEE) pada tahun 1980. Berapa jauh jarak ZEE Indonesia diukur dari garis pangkal kepulauan?",
+    "opsi": {
+      "A": "100 mil laut",
+      "B": "150 mil laut",
+      "C": "200 mil laut",
+      "D": "250 mil laut",
+      "E": "300 mil laut"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Wawasan Nusantara dan Wilayah Negara",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Mahkamah Konstitusi (MK) memiliki kewenangan yang diatur dalam UUD 1945. Manakah yang TIDAK termasuk kewenangan Mahkamah Konstitusi?",
+    "opsi": {
+      "A": "Menguji undang-undang terhadap UUD 1945",
+      "B": "Memutus sengketa kewenangan lembaga negara",
+      "C": "Memutus pembubaran partai politik",
+      "D": "Memutus perselisihan hasil pemilu",
+      "E": "Menguji peraturan pemerintah terhadap undang-undang"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kekuasaan Kehakiman",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Mahkamah Agung dalam sistem peradilan Indonesia memiliki kewenangan yudisial tertentu. Manakah yang merupakan kewenangan eksklusif Mahkamah Agung yang tidak dimiliki Mahkamah Konstitusi?",
+    "opsi": {
+      "A": "Menguji undang-undang terhadap UUD 1945",
+      "B": "Mengadili pada tingkat kasasi",
+      "C": "Memutus sengketa pilkada",
+      "D": "Memutus pembubaran partai politik",
+      "E": "Memutus perselisihan hasil pemilu legislatif"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Wewenang Lembaga Yudikatif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Reformasi 1998 membawa perubahan mendasar dalam sistem politik Indonesia. Salah satu perubahan signifikan adalah dihapuskannya dwifungsi ABRI. Apa yang dimaksud dengan dwifungsi ABRI?",
+    "opsi": {
+      "A": "ABRI berperan sebagai kekuatan pertahanan dan kekuatan sosial-politik",
+      "B": "ABRI memiliki dua angkatan yaitu darat dan laut",
+      "C": "ABRI bertanggung jawab kepada dua lembaga sekaligus",
+      "D": "ABRI menjalankan dua misi yaitu dalam negeri dan luar negeri",
+      "E": "ABRI memiliki dua markas besar yang berbeda fungsinya"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Dinamika Ketatanegaraan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Indonesia menganut sistem pemerintahan presidensial. Salah satu ciri utama sistem presidensial dibandingkan sistem parlementer adalah...",
+    "opsi": {
+      "A": "Presiden bertanggung jawab kepada parlemen",
+      "B": "Masa jabatan eksekutif bergantung pada kepercayaan parlemen",
+      "C": "Presiden tidak dapat dijatuhkan oleh parlemen melalui mosi tidak percaya",
+      "D": "Kabinet dibentuk oleh partai yang menguasai parlemen",
+      "E": "Perdana Menteri adalah kepala pemerintahan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemerintahan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Demokrasi Pancasila yang dianut Indonesia memiliki ciri khas tersendiri dibandingkan demokrasi liberal. Ciri pembeda utama demokrasi Pancasila adalah...",
+    "opsi": {
+      "A": "Kebebasan individu dijunjung lebih tinggi dari kepentingan kolektif",
+      "B": "Pengambilan keputusan dilakukan melalui musyawarah untuk mufakat",
+      "C": "Partai tunggal memegang kendali penuh atas pemerintahan",
+      "D": "Hak suara warga negara dibatasi berdasarkan status sosial",
+      "E": "Lembaga legislatif tidak memiliki kewenangan pengawasan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Macam-macam Demokrasi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Asas-asas umum pemerintahan yang baik (AUPB) merupakan landasan dalam hukum administrasi negara Indonesia. Manakah yang termasuk dalam asas-asas tersebut?",
+    "opsi": {
+      "A": "Asas keuntungan dan asas kerugian",
+      "B": "Asas kepastian hukum, asas kemanfaatan, dan asas ketidakberpihakan",
+      "C": "Asas kebebasan dan asas kepatutan individual",
+      "D": "Asas kesewenangan dan asas oposisi",
+      "E": "Asas kemutlakan dan asas penguatan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hukum Administrasi Negara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "MPR dalam menjalankan tugas dan fungsinya dibantu oleh beberapa alat perlengkapan. Manakah yang merupakan alat perlengkapan resmi MPR?",
+    "opsi": {
+      "A": "Pimpinan, panitia kerja, badan kehormatan",
+      "B": "Pimpinan, badan musyawarah, komisi",
+      "C": "Pimpinan, panitia ad hoc, badan akuntabilitas",
+      "D": "Ketua, wakil ketua, dan sekretariat",
+      "E": "Ketua umum, dewan penasehat, dan komisi khusus"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Prosedur Kelembagaan MPR",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Kerajaan Sriwijaya merupakan salah satu kerajaan maritim terbesar di Nusantara. Apa yang menjadi faktor utama kemajuan Kerajaan Sriwijaya pada masa kejayaannya?",
+    "opsi": {
+      "A": "Kekuatan militer darat yang sangat besar",
+      "B": "Perdagangan internasional dan penguasaan jalur laut strategis",
+      "C": "Teknologi pertanian yang maju dan subur",
+      "D": "Hubungan diplomatik dengan kerajaan-kerajaan di Eropa",
+      "E": "Sistem irigasi yang sangat canggih"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Nusantara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Candi Borobudur merupakan salah satu warisan budaya terbesar Indonesia. Candi ini dibangun pada masa kerajaan Mataram Kuno dan merupakan peninggalan agama...",
+    "opsi": {
+      "A": "Hindu Siwa",
+      "B": "Hindu Wisnu",
+      "C": "Buddha Mahayana",
+      "D": "Buddha Hinayana",
+      "E": "Animisme-Dinamisme"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kebudayaan Indonesia",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Konferensi Meja Bundar (KMB) di Den Haag pada 1949 merupakan hasil perjuangan diplomasi Indonesia. Salah satu keputusan KMB adalah...",
+    "opsi": {
+      "A": "Belanda mengakui kemerdekaan Indonesia secara de jure",
+      "B": "Dibentuknya negara Republik Indonesia Serikat (RIS)",
+      "C": "Penyerahan seluruh wilayah Hindia Belanda kepada Indonesia",
+      "D": "Indonesia bergabung dengan Persemakmuran Belanda",
+      "E": "Belanda mendapat hak atas Papua Barat selamanya"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Diplomasi Kemerdekaan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Fenomena globalisasi membawa dampak pada identitas budaya bangsa. Dalam konteks ketahanan budaya nasional, sikap yang paling tepat menghadapi arus globalisasi adalah...",
+    "opsi": {
+      "A": "Menolak semua pengaruh budaya asing secara mutlak",
+      "B": "Menerima semua budaya asing tanpa filter apapun",
+      "C": "Menyaring budaya asing dengan tetap menjaga nilai-nilai budaya lokal",
+      "D": "Menganggap budaya asing lebih superior dari budaya sendiri",
+      "E": "Mengadopsi budaya asing selama menguntungkan secara ekonomi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Wawasan Global dan Budaya Dunia",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "ASEAN (Association of Southeast Asian Nations) didirikan pada 8 Agustus 1967. Indonesia merupakan salah satu negara pendiri ASEAN. Manakah yang BUKAN merupakan negara pendiri ASEAN?",
+    "opsi": {
+      "A": "Malaysia",
+      "B": "Filipina",
+      "C": "Thailand",
+      "D": "Vietnam",
+      "E": "Singapura"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pengetahuan Geopolitik Internasional",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Batik telah diakui UNESCO sebagai Warisan Budaya Tak Benda Kemanusiaan dari Indonesia. Pengakuan tersebut diberikan pada tahun...",
+    "opsi": {
+      "A": "2007",
+      "B": "2008",
+      "C": "2009",
+      "D": "2010",
+      "E": "2011"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Identitas Budaya Daerah",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Perang Dunia II berakhir setelah Jepang menyerah kepada Sekutu pada Agustus 1945. Alasan utama Jepang menyerah adalah...",
+    "opsi": {
+      "A": "Kekalahan di Perang Laut Coral melawan Amerika Serikat",
+      "B": "Pengeboman atom di Hiroshima dan Nagasaki oleh Amerika Serikat",
+      "C": "Invasi darat Sekutu ke pulau utama Jepang",
+      "D": "Embargo ekonomi total dari negara-negara Barat",
+      "E": "Pemberontakan internal militer Jepang sendiri"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Dunia",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Budi Utomo yang didirikan pada 20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional. Siapakah pendiri organisasi Budi Utomo?",
+    "opsi": {
+      "A": "Soekarno",
+      "B": "Ki Hajar Dewantara",
+      "C": "Dr. Wahidin Sudirohusodo dan dr. Soetomo",
+      "D": "HOS Tjokroaminoto",
+      "E": "Mr. Syafruddin Prawiranegara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Organisasi Nasional",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Kerajaan Majapahit mencapai puncak kejayaannya pada masa pemerintahan Raja Hayam Wuruk dengan Patih Gajah Mada. Sumpah Palapa yang diucapkan Gajah Mada berisi tekad untuk...",
+    "opsi": {
+      "A": "Menaklukkan seluruh kerajaan Asia Tenggara",
+      "B": "Tidak akan menikmati makanan enak sebelum menyatukan Nusantara",
+      "C": "Membangun armada laut terkuat di Asia",
+      "D": "Mengusir semua pengaruh asing dari Nusantara",
+      "E": "Menjadikan Majapahit pusat perdagangan dunia"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kejayaan Nusantara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Gerakan Non-Blok (GNB) didirikan salah satunya atas prakarsa Indonesia. Konferensi Asia-Afrika tahun 1955 yang menjadi cikal bakal GNB diselenggarakan di...",
+    "opsi": {
+      "A": "Jakarta",
+      "B": "Bandung",
+      "C": "Beograd",
+      "D": "Kairo",
+      "E": "New Delhi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kerjasama Internasional",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Perang Dingin antara Amerika Serikat dan Uni Soviet berlangsung dari akhir Perang Dunia II hingga awal 1990-an. Manakah peristiwa berikut yang menandai berakhirnya Perang Dingin?",
+    "opsi": {
+      "A": "Jatuhnya Tembok Berlin pada 1989",
+      "B": "Pemilu bebas pertama di Uni Soviet",
+      "C": "Pembubaran Uni Soviet pada 1991",
+      "D": "Perjanjian START antara AS dan Rusia",
+      "E": "Unifikasi Jerman Barat dan Timur"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Geopolitik Perang Dingin",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Bacalah teks berikut: 'Pengelolaan lingkungan hidup yang berkelanjutan merupakan tanggung jawab bersama antara pemerintah, swasta, dan masyarakat. Tanpa sinergi ketiganya, upaya pelestarian alam akan menemui hambatan besar.' Pernyataan manakah yang paling sesuai dengan isi teks tersebut?",
+    "opsi": {
+      "A": "Pemerintah adalah pihak yang paling bertanggung jawab terhadap lingkungan",
+      "B": "Swasta tidak perlu terlibat dalam pengelolaan lingkungan",
+      "C": "Pelestarian lingkungan memerlukan kerja sama semua pihak",
+      "D": "Masyarakat adalah aktor utama dalam pelestarian alam",
+      "E": "Hambatan pelestarian alam hanya dapat diselesaikan pemerintah"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Analisis Informasi Teks",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Manakah kalimat di bawah ini yang merupakan kalimat baku dalam bahasa Indonesia?",
+    "opsi": {
+      "A": "Para siswa-siswa harus mengumpulkan tugas sebelum hari Jumat.",
+      "B": "Seluruh warga diminta untuk hadir tepat waktu dalam rapat tersebut.",
+      "C": "Dikarenakan hujan, maka acara tersebut di cancel.",
+      "D": "Kami mengucapkan banyak-banyak terima kasih atas perhatiannya.",
+      "E": "Dalam acara itu banyak peserta yang sangat antusias sekali."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kalimat Baku",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Kata ulang 'sayur-mayur' dalam kalimat 'Pasar itu menjual berbagai sayur-mayur segar' memiliki makna...",
+    "opsi": {
+      "A": "Dua jenis sayuran berbeda",
+      "B": "Sayuran yang sangat banyak jumlahnya",
+      "C": "Bermacam-macam sayuran",
+      "D": "Sayuran yang saling berhubungan",
+      "E": "Sayuran yang dimasak bersama"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Makna Kata Reduplikasi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Penulisan gelar yang benar menurut Ejaan Bahasa Indonesia (EBI) adalah...",
+    "opsi": {
+      "A": "Dr. Budi Santoso, M.Pd",
+      "B": "DR. Budi Santoso, M.pd",
+      "C": "Dr. Budi Santoso, M.Pd.",
+      "D": "dr. Budi Santoso M.Pd.",
+      "E": "Dr Budi Santoso M.Pd."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Ejaan dan Tata Tulis Gelar",
+      "jawaban_benar": "C"
+    }
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "gambar": "",
+    "soal": "Norma yang dianggap sebagai suara hati manusia, mengatur perilaku baik dan buruk berdasarkan kebenaran dan keadilan disebut ...",
+    "opsi": {
+      "A": "Norma Agama",
+      "B": "Norma Kesusilaan",
+      "C": "Norma Kesopanan",
+      "D": "Norma Keadilan",
+      "E": "Norma Hukum"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Norma dan Nilai Kebangsaan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semangat kebangsaan Indonesia yang menekankan persatuan di atas perbedaan suku, agama, ras, dan antargolongan (SARA) tercermin dalam semboyan ...",
+    "opsi": {
+      "A": "Tan Hana Dharma Mangrwa",
+      "B": "Bhinneka Tunggal Ika",
+      "C": "Gemah Ripah Loh Jinawi",
+      "D": "Ing Ngarso Sung Tulodho",
+      "E": "Rawe-rawe Rantas Malang-malang Putung"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Persatuan dan Semboyan Bangsa",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Konferensi Asia-Afrika pertama yang melahirkan Dasasila Bandung diselenggarakan pada tahun ...",
+    "opsi": {
+      "A": "1945",
+      "B": "1949",
+      "C": "1955",
+      "D": "1961",
+      "E": "1966"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Sejarah Diplomasi Indonesia",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Gerakan Tri Tuntutan Rakyat (Tritura) yang disampaikan oleh KAMI pada tahun 1966 salah satunya menuntut ...",
+    "opsi": {
+      "A": "Pemilihan umum langsung",
+      "B": "Pembubaran PKI beserta ormas-ormasnya",
+      "C": "Kembali ke UUD 1945",
+      "D": "Pembentukan Kabinet Gotong Royong",
+      "E": "Penghapusan dwifungsi ABRI"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Sejarah Pergerakan Nasional",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perjanjian yang menandai penyerahan kedaulatan Indonesia dari Belanda secara resmi pada 27 Desember 1949 adalah ...",
+    "opsi": {
+      "A": "Perjanjian Renville",
+      "B": "Perjanjian Linggarjati",
+      "C": "Hasil Konferensi Meja Bundar",
+      "D": "Perjanjian Roem-Royen",
+      "E": "Deklarasi Djuanda"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Sejarah Kemerdekaan Indonesia",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam konteks nasionalisme modern Indonesia, radikalisme berbasis SARA menjadi ancaman karena ...",
+    "opsi": {
+      "A": "Menggeser kedudukan Pancasila sebagai ideologi negara",
+      "B": "Mengurangi pertumbuhan ekonomi nasional",
+      "C": "Melemahkan posisi tawar Indonesia di forum internasional",
+      "D": "Menghambat investasi asing masuk ke Indonesia",
+      "E": "Membuat kurs rupiah melemah terhadap dolar"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Ancaman terhadap Nasionalisme",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dasar hukum penyelenggaraan Bela Negara di Indonesia secara eksplisit diatur dalam UUD 1945 pasal ...",
+    "opsi": {
+      "A": "Pasal 27 ayat (3)",
+      "B": "Pasal 28A",
+      "C": "Pasal 30 ayat (1)",
+      "D": "Pasal 29 ayat (1)",
+      "E": "Pasal 31 ayat (1)"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Dasar Hukum Bela Negara",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima nilai dasar Bela Negara yang ditetapkan oleh Kementerian Pertahanan RI antara lain mencakup ...",
+    "opsi": {
+      "A": "Cinta tanah air, sadar berbangsa dan bernegara, yakin pada Pancasila, rela berkorban, kemampuan awal bela negara",
+      "B": "Nasionalisme, patriotisme, disiplin, kerja keras, dan gotong royong",
+      "C": "Cinta tanah air, jiwa korsa, solidaritas, integritas, dan profesionalisme",
+      "D": "Semangat juang, wawasan nusantara, ketahanan nasional, persatuan, dan keadilan",
+      "E": "Kemandirian, keberanian, kecerdasan, ketangguhan, dan loyalitas"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Nilai Dasar Bela Negara",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Wujud bela negara bagi seorang ASN yang paling tepat dalam menghadapi ancaman di era digital adalah ...",
+    "opsi": {
+      "A": "Mengikuti pelatihan militer secara rutin",
+      "B": "Menyebarkan informasi kontra-narasi terhadap hoaks yang mengancam keutuhan NKRI",
+      "C": "Melaporkan seluruh teman yang dianggap tidak nasionalis",
+      "D": "Memboikot produk asing sebagai bentuk protes",
+      "E": "Hanya bertugas sesuai job description tanpa peduli isu kebangsaan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara di Era Digital",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Konsep Ketahanan Nasional Indonesia yang dikembangkan berdasarkan nilai-nilai Pancasila menggunakan pendekatan ...",
+    "opsi": {
+      "A": "Militerisme",
+      "B": "Asta Gatra",
+      "C": "Dwi Gatra",
+      "D": "Geo-politik murni",
+      "E": "Balance of power"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Ketahanan Nasional",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ancaman non-militer yang paling relevan terhadap kedaulatan Indonesia saat ini adalah ...",
+    "opsi": {
+      "A": "Invasi militer negara tetangga",
+      "B": "Perang nuklir",
+      "C": "Serangan siber terhadap infrastruktur kritis nasional",
+      "D": "Blokade laut di Selat Malaka",
+      "E": "Pemberontakan bersenjata skala besar"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Ancaman Non-Militer",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pasal 30 UUD 1945 mengatur tentang pertahanan dan keamanan negara. Sistem pertahanan keamanan rakyat semesta (Sishankamrata) menempatkan TNI dan Polri sebagai ...",
+    "opsi": {
+      "A": "Kekuatan utama dan rakyat sebagai kekuatan pendukung",
+      "B": "Kekuatan tunggal yang tidak membutuhkan peran rakyat",
+      "C": "Kekuatan cadangan yang diaktifkan saat perang",
+      "D": "Kekuatan inti yang sepenuhnya mandiri",
+      "E": "Kekuatan simbolis representasi negara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Sistem Pertahanan Negara",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Gratifikasi menurut UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi adalah pemberian dalam arti luas, meliputi ...",
+    "opsi": {
+      "A": "Uang, barang, rabat (diskon), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, perjalanan wisata, pengobatan cuma-cuma, dan fasilitas lainnya",
+      "B": "Hanya uang tunai yang diterima oleh penyelenggara negara",
+      "C": "Hanya barang berwujud yang nilainya di atas Rp 1.000.000",
+      "D": "Hadiah yang diterima berkaitan dengan jabatan dari pihak yang berhubungan dengan jabatan",
+      "E": "Suap yang diberikan secara langsung kepada pejabat negara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Gratifikasi dan Anti Korupsi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang ASN menerima hadiah dari rekanan senilai Rp 400.000 sebagai ucapan terima kasih atas pelayanan yang baik. Berdasarkan aturan gratifikasi, ASN tersebut harus ...",
+    "opsi": {
+      "A": "Menerima karena nilainya di bawah batas wajar",
+      "B": "Melaporkan kepada KPK paling lambat 30 hari kerja sejak diterima",
+      "C": "Menyumbangkan kepada lembaga sosial agar tidak dianggap korupsi",
+      "D": "Mengembalikan secara langsung kepada pemberi",
+      "E": "Menyimpan karena pemberi adalah rekanan yang sudah dikenal lama"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Pelaporan Gratifikasi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai integritas yang paling mencerminkan konsistensi antara ucapan dan perbuatan seorang ASN adalah ...",
+    "opsi": {
+      "A": "Loyalitas kepada atasan di atas segalanya",
+      "B": "Akuntabilitas, yaitu bertanggung jawab atas setiap tindakan dan keputusan",
+      "C": "Kemampuan beradaptasi dengan berbagai situasi politik",
+      "D": "Kecakapan teknis dalam menjalankan tugas kedinasan",
+      "E": "Kepatuhan prosedural tanpa mempertimbangkan etika"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Nilai Integritas ASN",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Conflict of interest (konflik kepentingan) dalam jabatan publik terjadi ketika ...",
+    "opsi": {
+      "A": "Seorang pejabat berselisih paham dengan atasannya",
+      "B": "Kepentingan pribadi atau keluarga pejabat berpotensi mempengaruhi keputusan publik",
+      "C": "Dua instansi pemerintah memperebutkan kewenangan yang sama",
+      "D": "ASN menolak perintah atasan yang bertentangan dengan hati nuraninya",
+      "E": "Terjadi persaingan tidak sehat antar pegawai dalam satu kantor"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Konflik Kepentingan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Whistle-blowing system dalam konteks pemberantasan korupsi berfungsi sebagai ...",
+    "opsi": {
+      "A": "Sistem pengawasan militer terhadap korupsi di kalangan sipil",
+      "B": "Mekanisme pelaporan pelanggaran oleh pihak internal dengan perlindungan identitas pelapor",
+      "C": "Program reward bagi masyarakat yang melaporkan kasus korupsi",
+      "D": "Alat deteksi kecurangan berbasis kecerdasan buatan",
+      "E": "Sistem pemantauan media sosial terhadap pejabat publik"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Sistem Pelaporan Korupsi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam UU ASN No. 20 Tahun 2023, nilai dasar ASN yang menjadi landasan perilaku disebut ...",
+    "opsi": {
+      "A": "PRIMA",
+      "B": "BerAKHLAK",
+      "C": "PASTI",
+      "D": "CERMAT",
+      "E": "INTEGRASI"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Nilai Dasar ASN",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pancasila sebagai dasar negara Indonesia secara yuridis formal ditetapkan pada tanggal ...",
+    "opsi": {
+      "A": "1 Juni 1945",
+      "B": "17 Agustus 1945",
+      "C": "18 Agustus 1945",
+      "D": "22 Juni 1945",
+      "E": "29 Mei 1945"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Penetapan Pancasila",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hak warga negara untuk mendapatkan pekerjaan dan penghidupan yang layak bagi kemanusiaan tercantum dalam UUD 1945 pasal ...",
+    "opsi": {
+      "A": "Pasal 27 ayat (1)",
+      "B": "Pasal 27 ayat (2)",
+      "C": "Pasal 28D ayat (1)",
+      "D": "Pasal 28H ayat (1)",
+      "E": "Pasal 34 ayat (1)"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hak dan Kewajiban Warga Negara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Amendemen UUD 1945 yang ke-4 (terakhir) disahkan pada tahun 2002. Salah satu perubahan signifikan yang dihasilkan adalah ...",
+    "opsi": {
+      "A": "Penghapusan MPR sebagai lembaga negara",
+      "B": "Pembentukan Mahkamah Konstitusi sebagai lembaga baru",
+      "C": "Penghapusan utusan golongan dalam MPR",
+      "D": "Penghapusan Dewan Pertimbangan Agung",
+      "E": "Pemilihan presiden langsung oleh rakyat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Amendemen UUD 1945",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Mahkamah Konstitusi memiliki kewenangan untuk menguji undang-undang terhadap UUD 1945. Putusan MK yang menyatakan suatu pasal bertentangan dengan UUD bersifat ...",
+    "opsi": {
+      "A": "Bersyarat dan dapat ditinjau ulang oleh DPR",
+      "B": "Final dan mengikat (final and binding) sejak diucapkan",
+      "C": "Sementara hingga ada keputusan MA yang menguatkan",
+      "D": "Berlaku setelah diratifikasi oleh Presiden",
+      "E": "Berlaku 30 hari sejak putusan diumumkan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kewenangan Mahkamah Konstitusi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bhinneka Tunggal Ika sebagai semboyan negara Indonesia bersumber dari kitab ...",
+    "opsi": {
+      "A": "Negarakertagama karya Mpu Prapanca",
+      "B": "Arjunawiwaha karya Mpu Kanwa",
+      "C": "Sutasoma karya Mpu Tantular",
+      "D": "Ramayana karya Mpu Yogiswara",
+      "E": "Bharatayuddha karya Mpu Sedah"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Bhinneka Tunggal Ika",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sistem ketatanegaraan Indonesia, lembaga negara yang berwenang memberhentikan presiden dan/atau wakil presiden dalam masa jabatannya adalah ...",
+    "opsi": {
+      "A": "Mahkamah Agung",
+      "B": "Mahkamah Konstitusi",
+      "C": "DPR melalui sidang paripurna",
+      "D": "MPR setelah adanya putusan MK atas usul DPR",
+      "E": "BPK atas dasar temuan audit keuangan negara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Impeachment dan Sistem Ketatanegaraan",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kalimat yang menggunakan kata baku sesuai KBBI dengan benar adalah ...",
+    "opsi": {
+      "A": "Ijazah tersebut perlu di-legalisir terlebih dahulu",
+      "B": "Ijasah tersebut perlu dilegalisasi terlebih dahulu",
+      "C": "Ijazah tersebut perlu dilegalisasi terlebih dahulu",
+      "D": "Ijazah tersebut perlu di-legalisasi terlebih dahulu",
+      "E": "Ijasah tersebut perlu di-legalisir terlebih dahulu"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kata Baku dan Penulisan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penggunaan tanda koma yang tepat terdapat pada kalimat ...",
+    "opsi": {
+      "A": "Dia mengatakan bahwa, ia tidak akan datang ke pertemuan itu",
+      "B": "Meskipun hujan deras kami tetap berangkat ke kantor",
+      "C": "Oleh karena itu, kami memutuskan untuk menunda kegiatan tersebut",
+      "D": "Ibu membeli beras, gula, dan, minyak goreng di pasar",
+      "E": "Mereka datang terlambat karena itu mereka dikenai sanksi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Tanda Baca",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan paragraf berikut: 'Pemerintah berencana merevisi regulasi pengadaan barang dan jasa. Langkah ini diambil untuk meningkatkan transparansi dan efisiensi. Selain itu, proses digitalisasi sistem pengadaan akan dipercepat. Dengan demikian, peluang terjadinya korupsi dapat diminimalkan.' Paragraf tersebut berpola ...",
+    "opsi": {
+      "A": "Deduktif",
+      "B": "Induktif",
+      "C": "Campuran (deduktif-induktif)",
+      "D": "Deskriptif",
+      "E": "Naratif"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Pola Pengembangan Paragraf",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penulisan kata serapan asing yang benar berdasarkan kaidah PUEBI/EYD adalah ...",
+    "opsi": {
+      "A": "Standarisasi, sistim, tehnik, analisa",
+      "B": "Standardisasi, sistem, teknik, analisis",
+      "C": "Standarisasi, sistem, teknik, analisis",
+      "D": "Standardisasi, sistim, tehnik, analisa",
+      "E": "Standarisasi, sistem, tehnik, analisa"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kata Serapan dan EYD",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Makna imbuhan 'me-' pada kata 'memukul', 'menggambar', dan 'menyanyi' secara berturut-turut adalah ...",
+    "opsi": {
+      "A": "Melakukan, membuat, dan melakukan",
+      "B": "Menyebabkan, melakukan, dan menjadi",
+      "C": "Melakukan, melakukan, dan melakukan",
+      "D": "Membuat, melakukan, dan melakukan",
+      "E": "Melakukan, menjadi, dan membuat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Morfologi dan Imbuhan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bacaan: 'Era transformasi digital menuntut ASN untuk meningkatkan literasi digital. Tidak cukup hanya mampu menggunakan perangkat teknologi, ASN juga dituntut memiliki kemampuan berpikir kritis dalam memilah informasi, menjaga keamanan data, dan memanfaatkan teknologi untuk meningkatkan kualitas layanan publik.' Simpulan yang paling tepat dari bacaan di atas adalah ...",
+    "opsi": {
+      "A": "ASN harus menguasai seluruh teknologi informasi terbaru",
+      "B": "Literasi digital ASN mencakup kemampuan teknis sekaligus kritis dan etis dalam penggunaan teknologi",
+      "C": "Teknologi digital dapat menggantikan peran ASN dalam pelayanan publik",
+      "D": "Keamanan data adalah prioritas utama literasi digital ASN",
+      "E": "ASN perlu mengikuti kursus teknologi informasi secara berkelanjutan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Membaca dan Menyimpulkan Teks",
+      "jawaban_benar": "B"
+    }
+  }
+]

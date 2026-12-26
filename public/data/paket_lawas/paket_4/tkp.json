@@ -1,0 +1,1037 @@
+[
+  {
+    "gambar": "",
+    "soal": "Anda sedang mengerjakan laporan penting dengan deadline 2 jam lagi. Tiba-tiba perut Anda sangat lapar dan sulit berkonsentrasi. Sementara itu pantry kantor tutup dan warung terdekat berjarak 15 menit. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Tetap memaksakan diri bekerja meski tidak fokus karena takut tidak selesai",
+      "B": "Izin sebentar ke atasan, beli makanan dengan cepat, lalu kembali menyelesaikan laporan",
+      "C": "Minta rekan mengambilkan makanan agar Anda tidak perlu meninggalkan meja",
+      "D": "Minum air putih sebanyak-banyaknya untuk menahan rasa lapar sampai selesai",
+      "E": "Menghentikan pekerjaan dan pergi makan dulu karena tubuh yang prima lebih penting"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda sedang presentasi penting kepada klien strategis. Di tengah presentasi, Anda menerima notifikasi bahwa server utama kantor mengalami gangguan kritis yang mengancam data klien tersebut. Hanya Anda yang tahu cara penanganan awal. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Langsung meninggalkan ruangan tanpa penjelasan untuk segera menangani server",
+      "B": "Meminta maaf kepada klien, menjelaskan situasi darurat secara singkat, minta izin jeda singkat, tangani server, lalu lanjutkan presentasi",
+      "C": "Pura-pura tidak tahu tentang notifikasi dan melanjutkan presentasi sampai selesai",
+      "D": "Menelepon tim IT dari dalam ruangan presentasi sambil terus berbicara",
+      "E": "Mengakhiri presentasi secara tiba-tiba dan pergi menangani server"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Krisis Profesional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Selama sebulan penuh Anda bekerja rata-rata 12 jam sehari termasuk akhir pekan untuk menyelesaikan proyek besar. Proyek akhirnya selesai tepat waktu, namun kondisi fisik dan mental Anda sangat terkuras. Keesokan harinya ada rapat tim untuk proyek baru. Sikap Anda?",
+    "opsi": {
+      "A": "Hadir rapat dengan kondisi seadanya dan berusaha tetap fokus",
+      "B": "Meminta izin tidak hadir rapat dan istirahat total karena sudah sangat kelelahan",
+      "C": "Hadir rapat, menyampaikan kondisi Anda kepada pimpinan, dan meminta pengaturan beban kerja yang lebih seimbang ke depannya",
+      "D": "Hadir rapat dan tidak mengungkapkan kondisi Anda karena tidak ingin dianggap lemah",
+      "E": "Tidak hadir dan meminta rekan mewakili tanpa memberitahu alasan kepada pimpinan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menjadi panitia pengadaan barang kantor senilai ratusan juta rupiah. Salah satu vendor secara diam-diam menawarkan 'komisi' 3% dari nilai kontrak jika perusahaannya yang dipilih, dengan alasan hal ini adalah 'praktik umum di industri'. Tindakan Anda?",
+    "opsi": {
+      "A": "Menolak tegas dan melaporkan tawaran ini kepada atasan atau unit pengawasan internal",
+      "B": "Menolak tetapi tidak melaporkan karena tidak ingin menciptakan masalah",
+      "C": "Mempertimbangkan karena jumlahnya signifikan namun memastikan kualitas tetap dijaga",
+      "D": "Menerima karena memang praktik umum dan tidak akan ketahuan",
+      "E": "Menolak vendor tersebut dari proses seleksi sebagai hukuman"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Integritas Finansial",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diberi target KPI yang sangat ambisius oleh manajemen, jauh di atas rata-rata pencapaian tahun lalu. Setelah dianalisis, Anda yakin target ini tidak realistis meski dengan kerja keras maksimal. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Menerima target tanpa komentar dan bekerja sebaik mungkin meski tahu tidak akan tercapai",
+      "B": "Menolak target dan meminta manajemen merevisi sesuai kapasitas tim",
+      "C": "Menyusun analisis berbasis data tentang kesenjangan target vs kapasitas, lalu mengusulkan target yang challenging namun realistis kepada manajemen",
+      "D": "Menerima target namun secara diam-diam menetapkan target internal yang lebih rendah",
+      "E": "Mengumpulkan tanda tangan rekan setim untuk protes kolektif kepada manajemen"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda telah tiga kali mengajukan inovasi program kerja yang menurut Anda berpotensi besar meningkatkan kinerja unit, namun selalu ditolak pimpinan dengan alasan 'belum saatnya' tanpa penjelasan substansif. Respons Anda?",
+    "opsi": {
+      "A": "Berhenti mengajukan ide karena terus-menerus ditolak membuang energi",
+      "B": "Mengajukan keluhan kepada HRD tentang pimpinan yang tidak terbuka",
+      "C": "Mengevaluasi mengapa ide selalu ditolak, memperkuat usulan dengan data dan simulasi, mencari waktu yang tepat untuk dialog langsung dengan pimpinan",
+      "D": "Tetap mengajukan ide yang sama berulang kali sampai diterima",
+      "E": "Mencari institusi lain yang lebih menghargai inovasi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Ketahanan Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Proyek strategis yang Anda pimpin gagal mencapai target dan mengakibatkan kerugian signifikan bagi organisasi. Setelah investigasi, diketahui kegagalan disebabkan kombinasi faktor eksternal tak terduga dan beberapa keputusan tim yang kurang tepat. Langkah Anda?",
+    "opsi": {
+      "A": "Segera mengundurkan diri sebagai bentuk tanggung jawab moral",
+      "B": "Menyusun laporan post-mortem yang jujur, mengidentifikasi faktor kegagalan, mengakui kesalahan, mengusulkan langkah perbaikan, dan memimpin pemulihan",
+      "C": "Menonjolkan faktor eksternal dalam laporan untuk meminimalkan kesalahan tim",
+      "D": "Meminta maaf kepada seluruh pemangku kepentingan dan menerima sanksi apapun",
+      "E": "Mendistribusikan tanggung jawab kepada seluruh anggota tim secara merata"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Kegagalan",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda berhasil menyelesaikan sertifikasi kompetensi internasional secara mandiri di luar jam kerja. Sertifikasi ini meningkatkan nilai Anda secara signifikan. Beberapa bulan kemudian, ada posisi senior yang cocok di organisasi lain dengan gaji jauh lebih tinggi. Sikap Anda?",
+    "opsi": {
+      "A": "Langsung melamar posisi tersebut karena itu hak Anda dan hasil kerja keras Anda",
+      "B": "Mendiskusikan dulu perkembangan kompetensi dan aspirasi karir Anda dengan atasan di tempat kerja saat ini sebelum membuat keputusan",
+      "C": "Merahasiakan tawaran dan tetap bekerja seperti biasa",
+      "D": "Menolak karena loyalitas kepada organisasi saat ini lebih penting",
+      "E": "Minta kenaikan gaji yang setara sebagai syarat tetap bertahan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Semangat Berprestasi",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam rapat besar, seorang direktur senior memberikan arahan yang menurut analisis Anda mengandung kesalahan data fundamental yang dapat menyebabkan keputusan strategis yang salah. Semua peserta rapat tampak setuju. Sikap Anda?",
+    "opsi": {
+      "A": "Diam karena tidak ingin mempermalukan direktur senior di depan banyak orang",
+      "B": "Langsung menyela dan mengkoreksi di depan semua peserta rapat",
+      "C": "Menunggu jeda, lalu menyampaikan kekhawatiran secara profesional dengan data pendukung, menawarkan verifikasi ulang sebelum keputusan final diambil",
+      "D": "Mengirim pesan singkat kepada atasan langsung Anda tentang masalah tersebut",
+      "E": "Menunggu rapat selesai dan berbicara dengan direktur secara empat mata"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menyadari bahwa dalam 2 tahun ke depan, teknologi AI akan menggantikan sebagian besar tugas rutin di bidang Anda. Untuk tetap relevan dan kompetitif, langkah strategis yang paling tepat Anda ambil adalah...",
+    "opsi": {
+      "A": "Menunggu kantor menyediakan pelatihan AI yang relevan",
+      "B": "Mengikuti kursus online dan membangun portofolio proyek AI yang relevan dengan bidang Anda secara mandiri dan konsisten",
+      "C": "Pindah ke bidang yang belum terpengaruh AI",
+      "D": "Memperdalam keahlian teknis lama karena AI belum tentu berhasil",
+      "E": "Membangun jaringan dengan para ahli AI agar bisa bertanya jika dibutuhkan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengembangan Diri Mandiri",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan bahwa proses pelaporan bulanan yang selama ini dilakukan manual memakan 3 hari kerja penuh. Anda yakin dengan otomasi sederhana bisa dipangkas menjadi 3 jam. Namun, beberapa rekan senior tidak nyaman dengan perubahan. Cara Anda?",
+    "opsi": {
+      "A": "Langsung mengimplementasikan otomasi tanpa memberitahu siapapun",
+      "B": "Mengajukan proposal otomasi dengan demonstrasi prototipe, menghitung penghematan waktu secara konkret, dan melibatkan rekan senior dalam proses implementasi",
+      "C": "Membiarkan kondisi seperti sekarang karena perubahan akan menciptakan konflik",
+      "D": "Melaporkan inefisiensi kepada atasan dan meminta mereka yang memaksa perubahan",
+      "E": "Menerapkan otomasi untuk laporan Anda sendiri dulu sebagai bukti konsep"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Inovasi Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang tokoh masyarakat berpengaruh datang langsung menemui Anda meminta percepatan proses perizinan untuk proyeknya. Ia mengklaim proyeknya sangat penting untuk masyarakat dan memintanya didahulukan dari pemohon lain yang sudah lebih dulu mendaftar. Sikap Anda?",
+    "opsi": {
+      "A": "Mendahulukan karena tokoh tersebut memiliki pengaruh dan bisa bermanfaat bagi karier Anda",
+      "B": "Menjelaskan prosedur antrian yang berlaku dan mempersilakan mengikuti prosedur seperti pemohon lainnya, sambil memastikan prosesnya berjalan sesuai standar waktu",
+      "C": "Menolak dan memintanya kembali sesuai jadwal tanpa penjelasan",
+      "D": "Membantu mempercepat dengan kompensasi dari pemohon tersebut",
+      "E": "Menyerahkan keputusan kepada atasan karena takut bermasalah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Etika Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekan kerja dekat Anda baru saja kehilangan anggota keluarga inti. Ia masuk kerja dua hari kemudian namun tampak sangat terpukul dan tidak produktif. Anda mengetahui ia masih memiliki deadline pekerjaan yang mendesak. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Mengingatkan deadline-nya agar ia segera fokus kembali bekerja",
+      "B": "Mendekatinya dengan empati, menawarkan bantuan konkret mengerjakan sebagian tugasnya, dan menyarankan ia bicara dengan HRD tentang opsi cuti dukacita",
+      "C": "Membiarkannya karena setiap orang punya cara berbeda menghadapi dukacita",
+      "D": "Melaporkan kepada atasan bahwa ia tidak produktif",
+      "E": "Menghiburnya dengan cerita-cerita ringan agar cepat move on"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Empati Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda bertanggung jawab atas layanan pengaduan publik. Dalam satu hari Anda menerima 50+ pengaduan, sementara kapasitas penanganan normal hanya 20. Sistem antrian mulai kewalahan dan masyarakat makin tidak sabar. Langkah terbaik Anda?",
+    "opsi": {
+      "A": "Memproses pengaduan seadanya dan membiarkan sisanya menunggu",
+      "B": "Segera berkoordinasi dengan atasan untuk penambahan sumber daya sementara, mengkomunikasikan estimasi waktu tunggu kepada masyarakat secara transparan, dan memprioritaskan pengaduan paling mendesak",
+      "C": "Menutup layanan sementara sampai antrian berkurang",
+      "D": "Meminta masyarakat untuk mengajukan ulang pengaduannya esok hari",
+      "E": "Menangani sendiri sebanyak mungkin tanpa melibatkan atasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Etika Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda dan seorang rekan setim sama-sama mengajukan usulan solusi yang berbeda untuk masalah yang sama kepada pimpinan. Pimpinan meminta Anda berdua untuk menyepakati satu usulan dalam 24 jam. Pendekatan Anda?",
+    "opsi": {
+      "A": "Mempertahankan usulan Anda karena Anda yakin lebih baik",
+      "B": "Mengajak rekan duduk bersama, menganalisis kelebihan dan kelemahan kedua usulan secara objektif, dan menyusun usulan gabungan yang mengambil yang terbaik dari keduanya",
+      "C": "Menyerahkan keputusan sepenuhnya kepada rekan agar tidak ada konflik",
+      "D": "Meminta pimpinan yang memutuskan usulan mana yang lebih baik",
+      "E": "Membuat voting di antara anggota tim lain untuk menentukan usulan mana yang menang"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Kerjasama Tim",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tetangga Anda yang lansia tinggal sendiri dan tampak kesulitan membayar tagihan listrik yang menunggak. Anda mengetahui ada program subsidi pemerintah yang mungkin bisa diakses olehnya. Yang Anda lakukan adalah...",
+    "opsi": {
+      "A": "Memberikan uang langsung kepada tetangga untuk membayar tagihan",
+      "B": "Mencarikan informasi lengkap tentang program subsidi, membantu proses pendaftarannya, dan mendampinginya sampai mendapatkan haknya",
+      "C": "Menyarankan tetangga untuk mencari informasi sendiri di internet",
+      "D": "Melaporkan kondisi tetangga kepada RT/RW agar ditangani",
+      "E": "Tidak ikut campur karena itu urusan pribadi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Empati Sosial",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Salah satu anggota tim Anda secara konsisten menghasilkan pekerjaan berkualitas tinggi tetapi memiliki sikap yang arogan dan sering meremehkan rekan lain. Hal ini mulai mengganggu dinamika tim. Sebagai pemimpin tim, langkah Anda?",
+    "opsi": {
+      "A": "Membiarkan karena kinerjanya bagus dan itu yang terpenting",
+      "B": "Langsung memberikan peringatan keras di depan tim agar efek jerah terasa",
+      "C": "Melakukan percakapan empat mata, mengapresiasi kinerjanya, namun secara tegas menyampaikan dampak sikapnya pada tim dan menetapkan ekspektasi yang jelas",
+      "D": "Mengurangi porsi kerjanya agar tidak merasa terlalu superior",
+      "E": "Mengeluhkan sikapnya kepada atasan tanpa bicara langsung kepada yang bersangkutan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Kerjasama Tim",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda pegawai baru yang baru 2 bulan bergabung. Anda menemukan cara yang lebih efisien dari prosedur standar yang berlaku. Cara baru Anda bisa menghemat 40% waktu namun belum divalidasi secara resmi. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Langsung menerapkan cara baru karena sudah terbukti lebih efisien",
+      "B": "Mendokumentasikan temuan dengan data, mendiskusikannya dengan atasan/mentor, mengusulkan uji coba terbatas, dan mengikuti prosedur formal untuk validasi",
+      "C": "Mendiamkan karena sebagai pegawai baru tidak seharusnya mengusulkan perubahan",
+      "D": "Menerapkan cara baru untuk pekerjaan Anda sendiri tanpa memberitahu siapapun",
+      "E": "Menceritakan temuan kepada rekan kerja dan meminta mereka yang mengusulkan kepada atasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Organisasi Anda menerapkan sistem evaluasi kinerja baru berbasis OKR yang sangat berbeda dari sistem lama. Banyak rekan, terutama yang senior, kesulitan dan menentangnya. Anda sendiri sudah memahaminya. Sikap Anda?",
+    "opsi": {
+      "A": "Fokus pada diri sendiri dan membiarkan rekan yang senior berjuang sendiri",
+      "B": "Selain beradaptasi sendiri, secara sukarela membantu rekan yang kesulitan, menjadi jembatan antara tim dengan manajemen terkait kendala implementasi",
+      "C": "Bergabung dengan kelompok yang menolak karena solidaritas dengan rekan senior",
+      "D": "Pura-pura juga kesulitan agar tidak terlihat berbeda dari rekan",
+      "E": "Melaporkan rekan yang menolak kepada manajemen"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Adaptasi Perubahan Organisasi",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendapat tawaran headhunter untuk posisi yang jauh lebih tinggi dan bergaji dua kali lipat di perusahaan kompetitor. Namun, Anda sedang memimpin proyek kritis yang baru 40% selesai dan tim bergantung pada Anda. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Langsung menerima tawaran karena kesempatan emas tidak datang dua kali",
+      "B": "Menolak tawaran demi loyalitas kepada tim dan organisasi",
+      "C": "Mendiskusikan situasi secara jujur dengan atasan, menyelesaikan milestone kritis proyek, menyiapkan transisi yang baik, baru kemudian mengambil keputusan tentang tawaran",
+      "D": "Menerima tawaran namun minta mundur perlahan dalam 3 bulan",
+      "E": "Menggunakan tawaran sebagai negosiasi kenaikan gaji di tempat kerja saat ini"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Loyalitas Organisasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda tidak sengaja mengirimkan email berisi informasi sensitif klien kepada penerima yang salah. Kesalahan ini belum diketahui siapapun. Tindakan Anda?",
+    "opsi": {
+      "A": "Mendiamkan karena penerima yang salah kemungkinan tidak akan membacanya",
+      "B": "Segera menghubungi penerima yang salah untuk meminta penghapusan, melaporkan insiden ini kepada atasan dan tim IT sesuai prosedur keamanan data, dan memberitahu klien yang bersangkutan",
+      "C": "Mengirim email follow-up yang membingungkan agar penerima mengira email pertama salah kirim",
+      "D": "Hanya mengirim pesan kepada penerima yang salah untuk menghapus email tersebut tanpa melaporkan ke internal",
+      "E": "Menunggu sampai ketahuan baru mengambil tindakan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Integritas Pribadi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda dipindah ke kantor cabang di daerah dengan budaya kerja yang sangat berbeda: lebih informal, pengambilan keputusan lebih lambat, dan rapat sering melewati jam kerja. Anda terbiasa dengan lingkungan formal dan efisien. Respons Anda?",
+    "opsi": {
+      "A": "Mempertahankan cara kerja formal Anda dan berharap lingkungan menyesuaikan",
+      "B": "Mengobservasi, memahami konteks budaya setempat, beradaptasi secara bertahap sambil tetap menjaga standar profesionalisme, dan berkontribusi dalam peningkatan sistem secara positif",
+      "C": "Meminta mutasi kembali karena tidak cocok dengan budaya setempat",
+      "D": "Mengkritik budaya kerja lokal kepada atasan pusat",
+      "E": "Mengikuti semua budaya lokal tanpa filterisasi meski bertentangan dengan standar profesional"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam evaluasi kinerja tahunan, Anda mendapat penilaian 'di bawah ekspektasi' yang menurut Anda tidak mencerminkan kontribusi nyata Anda selama setahun. Anda sangat kecewa dan merasa diperlakukan tidak adil. Reaksi Anda?",
+    "opsi": {
+      "A": "Langsung mengajukan pengunduran diri sebagai bentuk protes",
+      "B": "Meminta sesi dialog khusus dengan penilai, menyajikan data dan bukti kontribusi Anda secara objektif, dan meminta penjelasan konkret tentang area yang dianggap kurang",
+      "C": "Mengeluhkan penilaian ini kepada seluruh rekan kerja",
+      "D": "Menerima penilaian dengan diam meski sangat kecewa",
+      "E": "Bekerja dengan standar minimum saja mulai sekarang sebagai respons"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan bahwa kebijakan perusahaan yang baru ditetapkan melanggar hak-hak karyawan berdasarkan peraturan ketenagakerjaan yang berlaku. Anda bukan dari divisi hukum dan tidak diminta pendapat Anda. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Mendiamkan karena bukan urusan dan wewenang Anda",
+      "B": "Menyampaikan temuan ini secara tertulis kepada divisi terkait (HRD/Legal) disertai referensi regulasi yang relevan, melalui jalur pelaporan yang tersedia",
+      "C": "Langsung mengadu ke Dinas Ketenagakerjaan tanpa koordinasi internal terlebih dahulu",
+      "D": "Membocorkan informasi ini kepada media sebagai bentuk whistleblowing",
+      "E": "Membicarakannya kepada sesama karyawan untuk membangun tekanan kolektif"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Prinsip dan Komitmen Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah manajer yang harus mengumumkan restrukturisasi yang akan menghilangkan 20% posisi di divisi Anda. Pengumuman harus dilakukan dalam 48 jam. Bagaimana Anda menyiapkan dan menyampaikan berita ini?",
+    "opsi": {
+      "A": "Mengirim email singkat kepada seluruh tim dan membiarkan mereka memproses sendiri",
+      "B": "Mengadakan pertemuan tatap muka, menyampaikan informasi secara jelas dan jujur, menjelaskan proses dan dukungan yang tersedia, memberi ruang untuk pertanyaan, dan tersedia untuk percakapan individual",
+      "C": "Menunda pengumuman selama mungkin untuk menghindari kepanikan",
+      "D": "Memberitahu beberapa orang terpercaya saja secara informal",
+      "E": "Meminta HR yang menyampaikan agar Anda tidak menjadi target amarah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Manajemen Krisis Profesional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menjalani masa probasi 6 bulan yang sangat penuh tekanan: target tinggi, lingkungan kompetitif, dan kurangnya mentoring. Di bulan ke-4, kondisi mental Anda mulai terdampak dan performa mulai menurun. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Bertahan diam-diam sampai masa probasi selesai meski kondisi terus memburuk",
+      "B": "Proaktif meminta pertemuan dengan atasan untuk mendiskusikan kondisi dan kebutuhan dukungan, mencari sumber dukungan profesional, dan membangun strategi ketahanan diri",
+      "C": "Langsung resign karena lingkungan toxic tidak layak dipertahankan",
+      "D": "Mengurangi kerja keras dan memilih pekerjaan yang lebih mudah saja",
+      "E": "Meminta perpanjangan masa probasi agar mendapat lebih banyak waktu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Ketahanan Kerja",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda yang biasa bekerja solo mendapat tugas pertama sebagai koordinator tim lintas divisi yang anggotanya memiliki kepentingan dan prioritas berbeda-beda. Di minggu pertama koordinasi sudah muncul konflik kepentingan. Cara Anda menghadapinya?",
+    "opsi": {
+      "A": "Memaksakan agenda Anda karena Anda yang menjadi koordinator",
+      "B": "Memetakan kepentingan masing-masing pihak, memfasilitasi diskusi untuk menemukan irisan kepentingan bersama, dan membangun kesepakatan berbasis tujuan proyek",
+      "C": "Menyerahkan kembali koordinasi kepada atasan karena terlalu kompleks",
+      "D": "Memisahkan tim menjadi sub-kelompok yang bekerja sendiri-sendiri",
+      "E": "Mengabaikan konflik dan berharap hilang dengan sendirinya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kemampuan Adaptasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditugaskan menangani keluhan pelanggan yang sudah berulang kali dikomplain tanpa penyelesaian nyata selama berbulan-bulan. Pelanggan sudah sangat frustrasi dan mengancam akan melapor ke media. Pendekatan Anda?",
+    "opsi": {
+      "A": "Menenangkan pelanggan dengan janji-janji tanpa kepastian tindak lanjut",
+      "B": "Mengidentifikasi akar masalah secara mendalam, berkoordinasi lintas bagian untuk penyelesaian substantif, memberikan timeline penyelesaian yang realistis kepada pelanggan, dan memastikan follow-up konsisten",
+      "C": "Meminta pelanggan untuk bersabar karena proses butuh waktu",
+      "D": "Menyalahkan sistem atau divisi lain di depan pelanggan",
+      "E": "Menawarkan kompensasi finansial agar pelanggan tidak melapor ke media"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda memiliki ide mengintegrasikan dua sistem IT yang selama ini berjalan paralel dan menyebabkan duplikasi data. Integrasi ini membutuhkan biaya dan waktu, namun secara jangka panjang menghemat 60% effort. Cara terbaik untuk mewujudkan ide ini?",
+    "opsi": {
+      "A": "Langsung mengubah sistem sendiri menggunakan akses yang Anda miliki",
+      "B": "Menyusun business case dengan analisis biaya-manfaat jangka panjang, pilot project terbatas, dan presentasi kepada pengambil keputusan melalui jalur yang tepat",
+      "C": "Menceritakan ide kepada semua orang berharap ada yang mengeksekusi",
+      "D": "Menunggu ada anggaran yang tersedia baru mengusulkan",
+      "E": "Mengajukan ke atasan secara lisan tanpa persiapan dokumen apapun"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Inovasi Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda bergabung dalam tim yang mayoritas anggotanya adalah generasi Z yang sangat akrab dengan teknologi dan komunikasi informal. Anda dari generasi yang lebih senior dengan gaya komunikasi lebih formal. Bagaimana Anda membangun hubungan kerja yang efektif?",
+    "opsi": {
+      "A": "Mempertahankan gaya formal Anda dan berharap tim menyesuaikan",
+      "B": "Memahami cara komunikasi tim, beradaptasi secara fleksibel sambil berbagi pengalaman dan perspektif Anda secara terbuka, menciptakan sinergi antargenerasi",
+      "C": "Menghindari interaksi informal dan hanya berkomunikasi melalui email resmi",
+      "D": "Meniru gaya komunikasi generasi Z sepenuhnya meski tidak nyaman",
+      "E": "Meminta atasan memisahkan Anda dari tim yang dinilai kurang profesional"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di lingkungan kantor, Anda menemukan rekan yang mulai menyebarkan konten bermuatan ideologi ekstrem melalui grup chat internal. Rekan tersebut adalah teman dekat Anda. Tindakan Anda?",
+    "opsi": {
+      "A": "Mendiamkan karena tidak ingin merusak pertemanan",
+      "B": "Berbicara secara pribadi kepada rekan tersebut, menyampaikan kekhawatiran tentang dampak konten tersebut, dan jika berlanjut melaporkan kepada atasan atau unit kepatuhan sesuai prosedur",
+      "C": "Langsung melaporkan kepada polisi tanpa konfrontasi terlebih dahulu",
+      "D": "Meninggalkan grup chat dan menghapus pertemanan tanpa penjelasan",
+      "E": "Meneruskan konten kepada rekan lain untuk mendapatkan pendapat mereka"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda harus memilih satu dari dua kandidat internal untuk dipromosikan menjadi team lead. Kandidat A sangat kompeten secara teknis namun kurang baik dalam komunikasi tim. Kandidat B lebih lemah secara teknis namun sangat baik memimpin dan memotivasi orang. Posisi yang tersedia membutuhkan koordinasi lintas tim yang intensif. Pilihan Anda?",
+    "opsi": {
+      "A": "Memilih A karena kompetensi teknis adalah fondasi segalanya",
+      "B": "Memilih B karena kemampuan kepemimpinan dan koordinasi lebih kritis untuk posisi ini, sembari menyiapkan program peningkatan kompetensi teknis untuk B",
+      "C": "Tidak memilih keduanya dan mencari kandidat eksternal",
+      "D": "Memilih A dan menyediakan pelatihan komunikasi intensif",
+      "E": "Membagi jabatan team lead antara keduanya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Kerjasama Tim",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di kantor Anda diadakan perayaan hari besar keagamaan tertentu yang bukan agama Anda. Seluruh tim diundang berpartisipasi. Respons Anda?",
+    "opsi": {
+      "A": "Menolak hadir karena bertentangan dengan keyakinan Anda",
+      "B": "Hadir dengan sikap terbuka dan menghormati, berpartisipasi dalam batas yang sesuai keyakinan, dan mengapresiasi keragaman sebagai kekayaan tim",
+      "C": "Hadir namun secara demonstratif menunjukkan ketidaknyamanan Anda",
+      "D": "Hadir hanya karena terpaksa dan tidak berinteraksi dengan siapapun",
+      "E": "Meminta HR untuk tidak mengadakan perayaan keagamaan di lingkungan kantor"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kantor Anda memiliki tradisi team building tahunan yang melibatkan aktivitas fisik outdoor. Anda memiliki kondisi fisik yang membatasi kemampuan Anda untuk berpartisipasi penuh. Sikap Anda?",
+    "opsi": {
+      "A": "Tidak hadir dengan alasan sakit meski bisa hadir",
+      "B": "Berkomunikasi secara proaktif dengan panitia tentang kondisi Anda, berpartisipasi dalam kapasitas yang memungkinkan, dan berkontribusi dalam hal lain yang bisa Anda lakukan",
+      "C": "Hadir namun mengeluh sepanjang acara tentang ketidaksesuaian program",
+      "D": "Meminta kegiatan diganti dengan yang lebih inklusif tanpa diskusi",
+      "E": "Hadir dan memaksakan diri melebihi batas kemampuan fisik"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anak Anda tidak naik kelas karena nilai di bawah standar. Guru wali kelas menyampaikan hal ini dalam pertemuan bersama. Anda merasa ada ketidakadilan dalam proses penilaian. Respons Anda saat pertemuan?",
+    "opsi": {
+      "A": "Langsung marah dan mengancam akan membawa masalah ini ke kepala sekolah",
+      "B": "Mendengarkan penjelasan guru dengan tenang, mengajukan pertanyaan klarifikasi yang spesifik, dan jika masih tidak puas, meminta waktu pertemuan khusus untuk membahas lebih detail",
+      "C": "Menerima keputusan tanpa pertanyaan karena tidak ingin konflik",
+      "D": "Menangis dan memohon guru untuk mempertimbangkan ulang",
+      "E": "Meminta anak yang menjelaskan kepada guru sementara Anda diam"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda membuat keputusan strategis yang ternyata salah dan menyebabkan kerugian signifikan bagi divisi. Atasan Anda sangat kecewa namun tidak menghukum Anda. Sebulan kemudian, ada keputusan strategis serupa yang harus diambil. Sikap Anda?",
+    "opsi": {
+      "A": "Menghindari pengambilan keputusan dan menyerahkan kepada orang lain",
+      "B": "Melakukan analisis yang jauh lebih mendalam dari sebelumnya, melibatkan perspektif beragam, dan mengambil keputusan dengan proses yang lebih terstruktur dan terukur",
+      "C": "Mengambil keputusan yang kebalikan dari sebelumnya karena itulah yang seharusnya dilakukan",
+      "D": "Meminta atasan yang memutuskan untuk menghindari risiko kesalahan kedua",
+      "E": "Mengambil keputusan seperti biasa tanpa perubahan pendekatan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Kegagalan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda harus menyampaikan evaluasi kinerja kepada bawahan yang kinerjanya buruk namun memiliki kepribadian yang sangat sensitif dan mudah tersinggung. Jika tidak ditangani, kinerjanya akan terus memburuk. Pendekatan Anda?",
+    "opsi": {
+      "A": "Menghindari topik sensitif dan hanya menyampaikan hal-hal positif",
+      "B": "Menyampaikan evaluasi secara jujur namun empatik: dimulai dengan apresiasi tulus, sampaikan area perbaikan secara spesifik berbasis fakta, tawarkan dukungan konkret, dan akhiri dengan keyakinan pada potensinya",
+      "C": "Menyampaikan evaluasi buruk secara langsung tanpa basa-basi",
+      "D": "Meminta rekan atau HRD yang menyampaikan agar tidak terjadi konflik",
+      "E": "Memberikan penilaian yang lebih baik dari kondisi sebenarnya untuk menjaga perasaannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga lansia datang dengan berkas yang tidak lengkap untuk mengurus pensiun. Ia sudah menempuh perjalanan jauh dan tampak sangat kelelahan. Berkas yang kurang bisa diurus melalui sistem online yang mungkin tidak dikuasai warga tersebut. Sikap Anda?",
+    "opsi": {
+      "A": "Menolak berkas dan meminta kembali setelah lengkap",
+      "B": "Menerima berkas yang ada, menjelaskan apa yang kurang dan mengapa pentingnya, membantu mendaftarkan melalui sistem online saat itu juga, dan memberikan nomor kontak untuk tindak lanjut",
+      "C": "Menerima berkas tidak lengkap dan memprosesnya tanpa sepengetahuan prosedur",
+      "D": "Menyuruh keluarga warga tersebut yang mengurus secara online",
+      "E": "Meminta warga menunggu dan mengurusnya setelah seluruh antrian lain selesai"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Etika Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mengetahui bahwa laporan kinerja divisi lain sering dimanipulasi angkanya agar terlihat baik di hadapan manajemen. Hal ini mempengaruhi alokasi sumber daya secara tidak adil ke divisi Anda. Tindakan Anda?",
+    "opsi": {
+      "A": "Membalas dengan memanipulasi laporan divisi Anda juga",
+      "B": "Mendokumentasikan bukti-bukti yang ada dan melaporkan melalui jalur audit internal atau whistleblowing yang tersedia secara resmi",
+      "C": "Membicarakannya kepada rekan setingkat sebagai bahan gosip",
+      "D": "Mengkonfrontasi langsung kepala divisi tersebut secara terbuka",
+      "E": "Menerima ketidakadilan ini karena melawan sistem terlalu berisiko"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai pemimpin, Anda harus mengambil keputusan cepat dalam situasi krisis dimana tidak semua anggota tim bisa dihubungi dan pendapat yang ada sangat terbagi. Pendekatan pengambilan keputusan yang paling tepat?",
+    "opsi": {
+      "A": "Menunggu semua anggota tim bisa dihubungi meski krisis terus berlangsung",
+      "B": "Mengumpulkan input cepat dari yang tersedia, menganalisis opsi dengan cepat, mengambil keputusan terbaik berdasarkan data dan prinsip yang ada, mengomunikasikan keputusan dan alasannya, serta terbuka untuk penyesuaian",
+      "C": "Memilih opsi yang paling aman meski bukan yang terbaik",
+      "D": "Meminta voting di antara anggota yang bisa dihubungi",
+      "E": "Menyerahkan keputusan kepada atasan agar tidak menanggung risiko"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kepemimpinan Demokratis",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diberi dua tugas bersamaan: tugas A mendesak dan berdampak langsung ke publik, tugas B penting secara strategis namun tidak mendesak. Anda hanya punya waktu untuk menyelesaikan satu secara optimal. Keputusan Anda?",
+    "opsi": {
+      "A": "Mengerjakan tugas B karena lebih strategis dan berdampak jangka panjang",
+      "B": "Menyelesaikan tugas A secara optimal karena dampak langsung ke publik adalah prioritas, sembari mengkomunikasikan kepada atasan tentang kondisi tugas B dan meminta prioritas atau sumber daya tambahan",
+      "C": "Mengerjakan keduanya setengah-setengah agar keduanya terselesaikan",
+      "D": "Meminta atasan yang memutuskan prioritas",
+      "E": "Mengerjakan tugas yang lebih mudah terlebih dahulu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Orientasi Tugas",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda melihat bahwa biaya operasional divisi Anda 30% lebih tinggi dari benchmark industri. Setelah analisis, Anda menemukan 3 area pemborosan signifikan. Cara terbaik Anda berkontribusi mengatasi ini?",
+    "opsi": {
+      "A": "Melaporkan temuan langsung ke direksi tanpa koordinasi dengan atasan langsung",
+      "B": "Mendiskusikan temuan dengan atasan, menyusun proposal efisiensi yang terukur dengan quick wins dan long-term gains, serta menawarkan memimpin implementasinya",
+      "C": "Memotong biaya di area wewenang Anda saja tanpa koordinasi lebih luas",
+      "D": "Membiarkan karena pengurangan biaya adalah tanggung jawab manajemen keuangan",
+      "E": "Menyebarkan temuan kepada seluruh karyawan agar ada tekanan publik internal"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Inovasi Kerja",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan kemungkinan untuk mengklaim pengeluaran pribadi sebagai pengeluaran dinas yang sulit diverifikasi atasan. Nilainya tidak besar namun berulang bisa signifikan. Sikap Anda?",
+    "opsi": {
+      "A": "Tidak melakukannya dan memastikan setiap klaim expense benar-benar sesuai kegiatan dinas",
+      "B": "Melakukannya sesekali saja asalkan nilainya kecil dan tidak mencolok",
+      "C": "Melakukan karena itu 'kompensasi' atas dedikasi lebih yang tidak diakui secara resmi",
+      "D": "Menanyakan kepada rekan apakah praktik tersebut umum dilakukan sebelum memutuskan",
+      "E": "Tidak melakukan dan melaporkan celah sistem ini kepada manajemen untuk diperbaiki"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Integritas Finansial",
+      "skor_opsi": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Organisasi Anda terlibat dalam kontroversi publik akibat kebijakan yang menuai kritik luas. Beberapa rekan mengundurkan diri. Media meminta komentar Anda selaku pegawai. Respons Anda?",
+    "opsi": {
+      "A": "Berbicara kepada media dan mendukung kritik publik karena merasa kebijakan memang salah",
+      "B": "Menolak memberikan komentar kepada media, tetap bekerja profesional, dan menyampaikan keberatan melalui jalur internal yang tersedia",
+      "C": "Mengeluarkan pernyataan publik yang membela organisasi sepenuhnya",
+      "D": "Mengundurkan diri agar tidak terkait dengan kontroversi",
+      "E": "Memposting pendapat pribadi di media sosial tanpa atribusi organisasi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Loyalitas Organisasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah satu-satunya orang yang menguasai sistem kritis organisasi yang akan pensiun dalam 3 bulan. Tidak ada dokumentasi dan transfer knowledge yang terencana. Inisiatif terbaik yang Anda ambil adalah...",
+    "opsi": {
+      "A": "Menyelesaikan tugas harian dan membiarkan organisasi mencari solusinya setelah Anda pensiun",
+      "B": "Secara proaktif menyusun rencana transfer knowledge komprehensif, mendokumentasikan sistem secara menyeluruh, melatih pengganti, dan memastikan keberlangsungan operasional sebelum pensiun",
+      "C": "Hanya mendokumentasikan bagian yang paling sering ditanyakan rekan",
+      "D": "Meminta perpanjangan kontrak dengan kompensasi lebih tinggi sebagai syarat transfer knowledge",
+      "E": "Menyerahkan seluruh tanggung jawab dokumentasi kepada IT karena itu tugas mereka"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Dedikasi dan Komunikasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 2
+      }
+    }
+  }
+]

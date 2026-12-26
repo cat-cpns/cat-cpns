@@ -1,0 +1,1037 @@
+[
+  {
+    "gambar": "",
+    "soal": "Anda petugas loket. Lima menit sebelum jam istirahat, masih ada tujuh warga mengantre dan salah satunya lansia yang datang dari desa jauh. Sikap Anda...",
+    "opsi": {
+      "A": "Menutup loket tepat waktu dan meminta semua kembali setelah istirahat",
+      "B": "Melayani lansia saja, sisanya diminta menunggu setelah istirahat",
+      "C": "Tetap melayani sampai antrean habis, lalu istirahat bergantian dengan rekan agar loket tidak kosong",
+      "D": "Melayani seadanya dengan cepat agar semua selesai sebelum jam istirahat",
+      "E": "Meminta rekan menggantikan sementara Anda langsung istirahat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga marah-marah di loket karena berkasnya ditolak akibat syarat yang belum lengkap. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Membalas dengan nada tegas agar ia berhenti marah",
+      "B": "Mendengarkan sampai selesai, menjelaskan kekurangan berkasnya dengan tenang, dan menuliskan daftar syarat yang perlu dilengkapi",
+      "C": "Memanggil satpam untuk menenangkannya",
+      "D": "Meminta ia mengadu ke atasan karena bukan kewenangan Anda",
+      "E": "Meloloskan berkasnya agar suasana kembali tenang"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan prosedur layanan di unit Anda membuat warga bolak-balik tiga kali untuk satu urusan. Tindakan Anda...",
+    "opsi": {
+      "A": "Membiarkan karena prosedur itu sudah lama berjalan",
+      "B": "Mengeluh kepada rekan kerja tentang rumitnya prosedur",
+      "C": "Menyusun usulan penyederhanaan disertai data waktu layanan, lalu mengajukannya ke atasan",
+      "D": "Memangkas sendiri prosedur tersebut agar warga tidak repot",
+      "E": "Menyarankan warga datang lebih pagi agar cepat selesai"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga meminta layanan yang sebenarnya bukan kewenangan unit Anda. Sikap Anda...",
+    "opsi": {
+      "A": "Mengatakan bukan urusan Anda dan mempersilakan ia mencari sendiri",
+      "B": "Menjelaskan bahwa itu bukan kewenangan unit Anda, lalu menunjukkan unit yang tepat beserta persyaratannya",
+      "C": "Mengurusnya sendiri meski di luar kewenangan agar warga senang",
+      "D": "Meminta warga menunggu sampai Anda selesai dengan pekerjaan lain",
+      "E": "Menyuruh warga bertanya kepada satpam"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sistem antrean elektronik di kantor Anda mati mendadak saat jam sibuk. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Menunggu teknisi datang sambil menghentikan layanan",
+      "B": "Segera membuat antrean manual bernomor, mengumumkannya kepada warga, dan menghubungi teknisi",
+      "C": "Melayani siapa pun yang paling dekat dengan loket",
+      "D": "Meminta warga pulang dan kembali besok",
+      "E": "Menyerahkan pengaturan antrean kepada warga sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga lanjut usia kesulitan mengisi formulir digital yang wajib digunakan. Anda akan...",
+    "opsi": {
+      "A": "Memintanya membawa anggota keluarga yang lebih paham",
+      "B": "Mendampinginya mengisi langkah demi langkah sampai selesai",
+      "C": "Mengisikan seluruhnya tanpa menjelaskan apa pun",
+      "D": "Memberikan tautan panduan dan mempersilakan ia mencoba sendiri",
+      "E": "Menyarankan ia datang lagi ketika kantor sedang sepi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendapati rekan sesama petugas loket menerima uang dari warga untuk mempercepat proses. Sikap Anda...",
+    "opsi": {
+      "A": "Diam saja karena bukan urusan Anda",
+      "B": "Mengingatkan rekan tersebut secara pribadi, dan bila berulang melaporkannya melalui saluran resmi",
+      "C": "Ikut menerima agar tidak dianggap sok bersih",
+      "D": "Menceritakannya kepada rekan-rekan lain di kantor",
+      "E": "Menegurnya keras di depan warga yang sedang antre"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta memberi layanan tambahan di luar jam kerja untuk warga yang berkasnya mendesak. Sikap Anda...",
+    "opsi": {
+      "A": "Menolak karena sudah lewat jam kerja",
+      "B": "Bersedia melayani sepanjang sesuai aturan, sambil mencatatnya agar menjadi bahan evaluasi jam layanan",
+      "C": "Bersedia asalkan diberi imbalan tambahan dari warga",
+      "D": "Menyuruh warga menemui atasan langsung",
+      "E": "Bersedia, tetapi mengerjakannya asal cepat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda pegawai baru dan belum mengenal siapa pun di kantor. Cara paling efektif membangun hubungan kerja adalah...",
+    "opsi": {
+      "A": "Menunggu sampai ada yang mengajak berkenalan",
+      "B": "Memperkenalkan diri kepada rekan satu unit dan unit terkait, serta menawarkan bantuan pada pekerjaan bersama",
+      "C": "Fokus pada pekerjaan sendiri dan menghindari interaksi",
+      "D": "Langsung mendekati pimpinan agar cepat dikenal",
+      "E": "Mengajak rekan-rekan makan siang setiap hari dengan biaya sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Unit Anda perlu data dari unit lain yang selama ini sulit diajak berkoordinasi. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Melaporkan bahwa unit itu tidak kooperatif",
+      "B": "Mendatangi mereka, menjelaskan manfaat data itu bagi kedua unit, dan menyepakati mekanisme berbagi data",
+      "C": "Mengambil data dari sumber lain meski kurang akurat",
+      "D": "Meminta atasan menekan unit tersebut",
+      "E": "Menunda pekerjaan sampai mereka bersedia"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam rapat lintas bidang, gagasan Anda ditolak mentah-mentah oleh peserta lain. Sikap Anda...",
+    "opsi": {
+      "A": "Bersikeras mempertahankan gagasan sampai rapat selesai",
+      "B": "Menanyakan alasan penolakan, mencatat kelemahannya, lalu menyempurnakan gagasan untuk diajukan kembali",
+      "C": "Diam dan tidak lagi menyampaikan gagasan di rapat berikutnya",
+      "D": "Menganggap mereka tidak memahami maksud Anda",
+      "E": "Meminta dukungan pimpinan agar gagasan diterima"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekan satu tim Anda kesulitan menyelesaikan bagiannya sehingga laporan tim terancam terlambat. Anda...",
+    "opsi": {
+      "A": "Menyelesaikan bagian Anda sendiri dan membiarkan sisanya",
+      "B": "Menanyakan hambatannya dan membantu menyelesaikan sesuai kemampuan Anda tanpa mengabaikan tugas sendiri",
+      "C": "Melaporkan kelambatannya kepada atasan",
+      "D": "Mengerjakan seluruh bagiannya tanpa memberitahunya",
+      "E": "Menegurnya karena membuat tim terlambat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditunjuk memimpin tim kecil beranggotakan pegawai senior yang lebih lama bekerja daripada Anda. Sikap Anda...",
+    "opsi": {
+      "A": "Memberi instruksi tegas agar wibawa Anda terjaga",
+      "B": "Meminta masukan pengalaman mereka, lalu menyusun pembagian tugas bersama dengan sasaran yang jelas",
+      "C": "Membiarkan mereka bekerja sesuai kebiasaan masing-masing",
+      "D": "Menyerahkan kepemimpinan kepada yang paling senior",
+      "E": "Mengerjakan sebagian besar tugas sendiri agar tidak merepotkan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendengar rekan kerja membicarakan keburukan rekan lain di ruang kerja. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Ikut menimpali agar tidak dianggap sombong",
+      "B": "Mengalihkan pembicaraan ke topik pekerjaan dan menyarankan menyampaikan keberatan langsung kepada orang yang bersangkutan",
+      "C": "Mendengarkan tanpa berkomentar",
+      "D": "Menceritakannya kepada rekan yang dibicarakan",
+      "E": "Melaporkan kejadian tersebut kepada atasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda menggandeng komunitas warga untuk program baru, tetapi komunitas itu ragu karena program sebelumnya berhenti di tengah jalan. Anda...",
+    "opsi": {
+      "A": "Menjelaskan bahwa itu bukan tanggung jawab Anda",
+      "B": "Mengakui kegagalan sebelumnya, menjelaskan perbedaan rencana kali ini, dan menyepakati mekanisme pelaporan berkala kepada mereka",
+      "C": "Menjanjikan program kali ini pasti berhasil",
+      "D": "Mencari komunitas lain yang lebih mudah diajak",
+      "E": "Menunda kerja sama sampai kepercayaan pulih sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditempatkan di daerah dengan adat yang sangat berbeda dari kebiasaan Anda. Sikap Anda...",
+    "opsi": {
+      "A": "Menjalankan kebiasaan sendiri karena itu hak pribadi",
+      "B": "Mempelajari adat setempat, menyesuaikan diri pada hal yang tidak bertentangan dengan aturan, dan bertanya bila ragu",
+      "C": "Menghindari pergaulan dengan masyarakat setempat",
+      "D": "Mengikuti semua adat meski bertentangan dengan aturan kedinasan",
+      "E": "Meminta pindah tugas ke daerah yang lebih sesuai"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekan kerja Anda berbeda agama dan sedang menjalankan ibadah yang membuatnya butuh waktu khusus. Sikap Anda...",
+    "opsi": {
+      "A": "Meminta ia tetap mengikuti jadwal seperti biasa",
+      "B": "Menyesuaikan jadwal kerja bersama agar ia dapat beribadah tanpa mengganggu pelayanan",
+      "C": "Membiarkan tanpa peduli karena bukan urusan Anda",
+      "D": "Menanyakan mengapa ibadahnya harus di jam kerja",
+      "E": "Mengambil alih seluruh pekerjaannya selama periode itu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sosialisasi program, sebagian warga menggunakan bahasa daerah yang tidak Anda kuasai. Anda akan...",
+    "opsi": {
+      "A": "Meminta mereka berbicara bahasa Indonesia saja",
+      "B": "Meminta bantuan rekan atau tokoh setempat menerjemahkan, sambil mulai mempelajari kosakata dasarnya",
+      "C": "Melanjutkan sosialisasi tanpa mempedulikan yang tidak paham",
+      "D": "Membagikan materi tertulis dan mengakhiri pertemuan lebih cepat",
+      "E": "Menunda sosialisasi sampai Anda menguasai bahasa daerah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendengar rekan melontarkan candaan yang merendahkan suku tertentu. Sikap Anda...",
+    "opsi": {
+      "A": "Ikut tertawa agar suasana tetap cair",
+      "B": "Menyampaikan keberatan dengan tenang bahwa candaan seperti itu bisa menyakiti dan sebaiknya dihentikan",
+      "C": "Diam karena tidak ingin memperkeruh suasana",
+      "D": "Membalas dengan candaan tentang suku rekan tersebut",
+      "E": "Langsung melaporkannya ke bagian kepegawaian"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta menyusun kegiatan yang melibatkan seluruh pegawai dengan latar belakang beragam. Yang Anda utamakan...",
+    "opsi": {
+      "A": "Kegiatan yang paling disukai kelompok mayoritas",
+      "B": "Kegiatan yang dapat diikuti semua kalangan tanpa menyinggung keyakinan atau kebiasaan kelompok mana pun",
+      "C": "Kegiatan yang paling murah agar hemat anggaran",
+      "D": "Kegiatan yang paling menarik bagi pimpinan",
+      "E": "Kegiatan yang menonjolkan budaya daerah asal Anda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga penyandang disabilitas kesulitan mengakses ruang layanan di lantai dua yang tidak berlift. Anda...",
+    "opsi": {
+      "A": "Memintanya menghubungi petugas lewat telepon saja",
+      "B": "Melayani langsung di lantai dasar saat itu juga, lalu mengusulkan penyediaan layanan yang mudah diakses secara permanen",
+      "C": "Meminta rekan menggendongnya naik",
+      "D": "Menyarankan ia datang bersama pendamping lain kali",
+      "E": "Menjelaskan bahwa gedung memang belum memiliki fasilitas tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di lingkungan tempat tinggal, Anda ASN yang dianggap paling paham aturan. Warga berselisih soal batas tanah dan meminta Anda menengahi. Sikap Anda...",
+    "opsi": {
+      "A": "Menolak karena bukan tugas Anda",
+      "B": "Bersedia menengahi secara netral, menjelaskan mekanisme resmi penyelesaian, dan mengarahkan ke instansi berwenang",
+      "C": "Memutuskan siapa yang benar berdasarkan pengetahuan Anda",
+      "D": "Memihak warga yang lebih dekat dengan Anda",
+      "E": "Menyarankan mereka menyelesaikannya di pengadilan saja"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kantor Anda beralih ke aplikasi persuratan digital, dan banyak rekan senior kesulitan menggunakannya. Anda yang sudah paham akan...",
+    "opsi": {
+      "A": "Mengerjakan surat mereka agar cepat selesai",
+      "B": "Membuat panduan singkat bergambar dan mengadakan pendampingan kecil bagi yang membutuhkan",
+      "C": "Menyarankan mereka bertanya ke bagian TI saja",
+      "D": "Membiarkan mereka belajar sendiri karena semua pasti bisa",
+      "E": "Mengusulkan kembali ke sistem manual"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menerima surel berisi tautan yang meminta memasukkan ulang kata sandi akun kedinasan. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Mengisi karena tampilannya menyerupai situs resmi",
+      "B": "Tidak mengklik tautan, memverifikasi ke pengelola sistem, dan melaporkannya sebagai dugaan phishing",
+      "C": "Meneruskan surel ke rekan untuk menanyakan pendapat",
+      "D": "Menghapus surel tanpa memberi tahu siapa pun",
+      "E": "Mengisi dengan kata sandi lama untuk menguji"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta mengirim data warga kepada pihak ketiga melalui aplikasi pesan pribadi. Sikap Anda...",
+    "opsi": {
+      "A": "Mengirim karena diminta oleh atasan",
+      "B": "Menolak mengirim lewat kanal pribadi, dan meminta permintaan resmi tertulis serta menggunakan kanal yang aman",
+      "C": "Mengirim sebagian data yang dianggap tidak sensitif",
+      "D": "Mengirim setelah menghapus nama saja",
+      "E": "Mengabaikan permintaan tanpa penjelasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Data laporan yang Anda kerjakan berbulan-bulan hanya tersimpan di satu laptop kantor. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Membiarkan karena laptop selalu Anda bawa",
+      "B": "Membuat salinan berkala di penyimpanan resmi instansi dan memastikan aksesnya terkendali",
+      "C": "Menyalin seluruhnya ke akun penyimpanan awan pribadi",
+      "D": "Mencetak seluruh dokumen sebagai cadangan",
+      "E": "Meminta rekan menyimpan salinan di laptopnya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah aplikasi baru dapat memangkas separuh waktu pekerjaan Anda, tetapi Anda belum menguasainya. Sikap Anda...",
+    "opsi": {
+      "A": "Tetap memakai cara lama yang sudah dikuasai",
+      "B": "Meluangkan waktu mempelajarinya secara bertahap sambil tetap menjaga pekerjaan berjalan",
+      "C": "Menunggu perintah resmi untuk mulai menggunakannya",
+      "D": "Meminta rekan mengoperasikannya untuk Anda",
+      "E": "Mencoba langsung pada pekerjaan penting agar cepat terbiasa"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan celah pada sistem informasi kantor yang memungkinkan orang lain melihat data gaji pegawai. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Mendiamkan karena bukan bidang Anda",
+      "B": "Segera melaporkan secara tertutup kepada pengelola sistem dan tidak menyebarkan temuan itu",
+      "C": "Menguji celah tersebut berulang kali untuk memastikan",
+      "D": "Memberi tahu rekan-rekan agar berhati-hati",
+      "E": "Menuliskannya di grup pesan kantor"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta membuat laporan dengan data dari lima sumber yang formatnya berbeda-beda dan harus selesai besok. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Menyalin satu per satu secara manual sampai larut malam",
+      "B": "Menyeragamkan format terlebih dahulu memakai fungsi pengolah data, lalu menggabungkannya secara sistematis",
+      "C": "Menggunakan sebagian sumber saja agar cepat selesai",
+      "D": "Meminta perpanjangan waktu tanpa mencoba lebih dulu",
+      "E": "Meminta pengirim data memperbaiki formatnya sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Teknologi Informasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diberi tugas baru yang belum pernah Anda kerjakan dan tidak ada panduan tertulisnya. Sikap Anda...",
+    "opsi": {
+      "A": "Menolak dengan alasan belum berpengalaman",
+      "B": "Mempelajari contoh pekerjaan serupa, bertanya kepada yang berpengalaman, lalu mengerjakannya bertahap sambil melaporkan perkembangan",
+      "C": "Mengerjakan sebisanya tanpa bertanya kepada siapa pun",
+      "D": "Menunggu sampai ada panduan resmi diterbitkan",
+      "E": "Meminta tugas dialihkan kepada rekan yang lebih senior"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menyadari telah membuat kesalahan pada laporan yang sudah dikirim ke pimpinan. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Menunggu apakah kesalahan itu diketahui",
+      "B": "Segera memberi tahu pimpinan, menjelaskan dampaknya, dan mengirim perbaikan beserta pencegahannya",
+      "C": "Memperbaiki diam-diam tanpa memberi tahu siapa pun",
+      "D": "Menyalahkan data dari unit lain",
+      "E": "Meminta rekan tidak memberitahukan kesalahan tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tiga tugas dengan tenggat berdekatan datang bersamaan. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Mengerjakan yang paling mudah lebih dulu",
+      "B": "Memetakan tenggat dan dampaknya, menyusun prioritas, lalu mengomunikasikan rencana kepada atasan",
+      "C": "Mengerjakan semuanya sekaligus sedikit demi sedikit",
+      "D": "Mengerjakan yang diminta atasan paling galak",
+      "E": "Meminta salah satu tugas dihapus"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditawari pekerjaan sampingan yang jam kerjanya beririsan dengan jam dinas. Sikap Anda...",
+    "opsi": {
+      "A": "Menerima karena penghasilan tambahan itu penting",
+      "B": "Menolak karena beririsan dengan jam dinas dan berpotensi melanggar ketentuan kepegawaian",
+      "C": "Menerima dan mengerjakannya diam-diam di kantor",
+      "D": "Menerima dan sesekali izin keluar kantor",
+      "E": "Menerima dengan syarat pekerjaan kantor tetap selesai"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Atasan memuji hasil kerja Anda, padahal sebagian besar dikerjakan rekan satu tim. Sikap Anda...",
+    "opsi": {
+      "A": "Menerima pujian tanpa menjelaskan apa pun",
+      "B": "Menyampaikan bahwa hasil itu kerja tim dan menyebut kontribusi rekan yang bersangkutan",
+      "C": "Menerima pujian lalu memberi tahu rekan secara pribadi",
+      "D": "Menolak pujian tanpa memberi penjelasan",
+      "E": "Menceritakannya kepada rekan lain bahwa Anda dipuji"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan cara kerja baru yang lebih cepat, tetapi berbeda dari kebiasaan unit selama ini. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Menerapkannya sendiri diam-diam",
+      "B": "Mengujinya pada lingkup kecil, mendokumentasikan hasilnya, lalu mengusulkannya secara resmi",
+      "C": "Tetap memakai cara lama agar tidak dianggap menonjolkan diri",
+      "D": "Mengajak rekan menerapkannya tanpa memberi tahu atasan",
+      "E": "Mengkritik cara lama di forum rapat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda kelelahan karena beban kerja tinggi selama sebulan terakhir dan mulai sering salah hitung. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Memaksakan diri terus bekerja agar tidak dianggap lemah",
+      "B": "Menyampaikan kondisi kepada atasan, mengusulkan penjadwalan ulang beban kerja, dan memperbaiki pola istirahat",
+      "C": "Mengurangi ketelitian agar pekerjaan tetap selesai",
+      "D": "Mengambil cuti panjang mendadak",
+      "E": "Menyerahkan sebagian pekerjaan kepada rekan tanpa pemberitahuan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta menandatangani berita acara kegiatan yang sebenarnya tidak Anda saksikan. Sikap Anda...",
+    "opsi": {
+      "A": "Menandatangani karena diminta rekan yang Anda percaya",
+      "B": "Menolak menandatangani dan menjelaskan bahwa Anda hanya dapat menandatangani apa yang benar-benar Anda saksikan",
+      "C": "Menandatangani sambil memberi catatan kecil",
+      "D": "Menandatangani setelah bertanya sekilas kepada peserta",
+      "E": "Menghindari rekan tersebut agar tidak diminta lagi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang rekan mulai sering menyatakan bahwa Pancasila tidak layak menjadi dasar negara. Sikap Anda...",
+    "opsi": {
+      "A": "Mendebatnya keras di depan rekan-rekan lain",
+      "B": "Mengajaknya berdiskusi secara pribadi, mendengarkan alasannya, dan menjelaskan kedudukan Pancasila sebagai konsensus kebangsaan",
+      "C": "Menjauhinya agar tidak terpengaruh",
+      "D": "Melaporkannya ke aparat tanpa berbicara lebih dulu",
+      "E": "Membiarkan karena itu pendapat pribadinya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diundang kajian yang menurut kabar menyebarkan ajakan mengganti sistem pemerintahan. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Datang karena penasaran ingin tahu isinya",
+      "B": "Tidak menghadiri, mencari informasi dari sumber resmi, dan mengingatkan rekan yang juga diundang",
+      "C": "Datang lalu membantah pembicara di tempat",
+      "D": "Mengabaikan undangan tanpa memberi tahu siapa pun",
+      "E": "Meneruskan undangan ke grup kantor untuk ditanyakan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di grup pesan keluarga besar beredar pesan berantai yang menuduh kelompok agama tertentu merencanakan kerusuhan. Anda...",
+    "opsi": {
+      "A": "Meneruskannya agar keluarga waspada",
+      "B": "Memeriksa kebenarannya, menyampaikan hasil klarifikasi dengan sopan, dan meminta pesan itu tidak diteruskan",
+      "C": "Keluar dari grup agar tidak terlibat",
+      "D": "Diam saja karena itu urusan orang tua",
+      "E": "Menegur pengirimnya dengan keras di grup"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga mengeluh kepada Anda bahwa negara tidak adil kepadanya dan mulai bicara tentang mengambil jalan sendiri. Sikap Anda...",
+    "opsi": {
+      "A": "Menganggapnya sekadar emosi sesaat dan mengabaikannya",
+      "B": "Mendengarkan keluhannya, membantu mencari jalur penyelesaian resmi, dan menjelaskan risiko jalan di luar hukum",
+      "C": "Menasihatinya agar bersabar tanpa memberi solusi",
+      "D": "Menghindar karena khawatir terlibat",
+      "E": "Melaporkannya ke aparat tanpa berbicara lebih dulu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta menyusun materi pembinaan kebangsaan bagi pegawai muda. Pendekatan yang paling efektif adalah...",
+    "opsi": {
+      "A": "Menyampaikan larangan dan ancaman sanksi",
+      "B": "Mengajak berdiskusi kasus nyata, memberi ruang bertanya, dan mengaitkan nilai kebangsaan dengan pekerjaan sehari-hari",
+      "C": "Membagikan bahan bacaan tanpa pertemuan",
+      "D": "Menghadirkan penceramah tanpa sesi tanya jawab",
+      "E": "Mewajibkan menghafal butir-butir Pancasila"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mengetahui seorang rekan kerja aktif menyebarkan ujaran kebencian di media sosial dengan akun yang mencantumkan nama instansi. Sikap Anda...",
+    "opsi": {
+      "A": "Membiarkan karena itu akun pribadinya",
+      "B": "Mengingatkannya secara pribadi tentang kewajiban netralitas dan nama baik instansi, lalu melaporkan melalui saluran resmi bila berlanjut",
+      "C": "Membalas unggahannya secara terbuka",
+      "D": "Melaporkan langsung ke media",
+      "E": "Menandai unggahan tersebut lalu berhenti mengikutinya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menjelang pemilihan umum, seorang pejabat mengajak Anda ikut mendukung calon tertentu secara terbuka. Sikap Anda...",
+    "opsi": {
+      "A": "Ikut karena yang mengajak adalah atasan",
+      "B": "Menolak dengan sopan dan menjelaskan kewajiban netralitas ASN",
+      "C": "Ikut secara diam-diam agar tidak ketahuan",
+      "D": "Menghindar tanpa memberi jawaban",
+      "E": "Ikut tetapi tidak memakai atribut apa pun"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda melihat perbedaan pendapat di lingkungan kerja mulai mengeras menjadi pengelompokan berdasarkan latar belakang. Yang Anda lakukan...",
+    "opsi": {
+      "A": "Bergabung dengan kelompok yang paling sesuai dengan Anda",
+      "B": "Mengambil peran menjembatani lewat kegiatan bersama yang melibatkan semua pihak dan mengangkat kepentingan bersama",
+      "C": "Menjauh dari keduanya agar tidak terlibat",
+      "D": "Melaporkan kepada pimpinan lalu menunggu keputusan",
+      "E": "Menegur kelompok yang menurut Anda memulai"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  }
+]

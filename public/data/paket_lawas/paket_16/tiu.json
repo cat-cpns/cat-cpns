@@ -1,0 +1,597 @@
+[
+  {
+    "gambar": "",
+    "soal": "PENA : TINTA = LAMPU : ...",
+    "opsi": {
+      "A": "Kabel",
+      "B": "Listrik",
+      "C": "Cahaya",
+      "D": "Saklar",
+      "E": "Bohlam"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "ARSITEK : GEDUNG = KOMPOSER : ...",
+    "opsi": {
+      "A": "Piano",
+      "B": "Orkestra",
+      "C": "Lagu",
+      "D": "Panggung",
+      "E": "Penyanyi"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "GEMBOK : KUNCI = PINTU : ...",
+    "opsi": {
+      "A": "Rumah",
+      "B": "Engsel",
+      "C": "Kayu",
+      "D": "Jendela",
+      "E": "Tembok"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "KEMARAU : KEKERINGAN = HUJAN DERAS : ...",
+    "opsi": {
+      "A": "Awan",
+      "B": "Payung",
+      "C": "Banjir",
+      "D": "Petir",
+      "E": "Dingin"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua peserta yang lulus SKD berhak mengikuti SKB. Sebagian peserta di ruang ini tidak berhak mengikuti SKB.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Semua peserta di ruang ini lulus SKD",
+      "B": "Sebagian peserta di ruang ini tidak lulus SKD",
+      "C": "Semua peserta yang mengikuti SKB pasti lulus SKD",
+      "D": "Tidak ada peserta di ruang ini yang lulus SKD",
+      "E": "Sebagian peserta yang lulus SKD tidak berhak SKB"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tidak ada pegawai honorer yang memiliki NIP. Rina memiliki NIP.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Rina pegawai honorer",
+      "B": "Rina bukan pegawai honorer",
+      "C": "Rina pegawai tetap",
+      "D": "Rina baru diangkat",
+      "E": "Tidak dapat disimpulkan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika anggaran disetujui, maka kegiatan dilaksanakan. Jika kegiatan dilaksanakan, maka laporan dibuat.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Jika laporan dibuat, maka anggaran disetujui",
+      "B": "Jika anggaran disetujui, maka laporan dibuat",
+      "C": "Jika anggaran tidak disetujui, maka laporan tidak dibuat",
+      "D": "Jika kegiatan tidak dilaksanakan, maka anggaran disetujui",
+      "E": "Laporan dibuat tanpa syarat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua berkas yang lengkap diproses hari ini. Sebagian berkas yang diproses hari ini berasal dari kecamatan A.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Semua berkas dari kecamatan A lengkap",
+      "B": "Sebagian berkas dari kecamatan A tidak lengkap",
+      "C": "Mungkin ada berkas lengkap yang berasal dari kecamatan A",
+      "D": "Tidak ada berkas dari kecamatan A yang lengkap",
+      "E": "Semua berkas yang diproses berasal dari kecamatan A"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Enam pegawai duduk berjajar menghadap ke depan: K, L, M, N, O, P. L duduk di ujung kiri. M duduk tepat di sebelah kanan L. P duduk di ujung kanan. N duduk di antara M dan O.\n\nUrutan dari kiri ke kanan adalah...",
+    "opsi": {
+      "A": "L, M, N, O, K, P",
+      "B": "L, M, K, N, O, P",
+      "C": "L, M, N, K, O, P",
+      "D": "L, K, M, N, O, P",
+      "E": "L, M, O, N, K, P"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima kota (A, B, C, D, E) dihubungkan jalan. Jarak A ke B lebih jauh daripada A ke C. Jarak A ke D lebih dekat daripada A ke C. Jarak A ke E paling jauh di antara semuanya.\n\nUrutan kota dari yang terdekat ke terjauh dari A adalah...",
+    "opsi": {
+      "A": "D, C, B, E",
+      "B": "C, D, B, E",
+      "C": "D, B, C, E",
+      "D": "B, C, D, E",
+      "E": "E, B, C, D"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Empat berkas diperiksa berurutan pada Senin sampai Kamis. Berkas Pajak diperiksa sebelum berkas Izin. Berkas Aset diperiksa pada hari Rabu. Berkas Hibah diperiksa pada hari terakhir.\n\nBerkas yang diperiksa pada hari Senin adalah...",
+    "opsi": {
+      "A": "Pajak",
+      "B": "Izin",
+      "C": "Aset",
+      "D": "Hibah",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sebuah tim, Ali lebih tinggi daripada Bima. Citra lebih pendek daripada Bima. Dodi lebih tinggi daripada Ali. Eka lebih tinggi daripada Citra tetapi lebih pendek daripada Bima.\n\nOrang tertinggi kedua adalah...",
+    "opsi": {
+      "A": "Ali",
+      "B": "Bima",
+      "C": "Citra",
+      "D": "Dodi",
+      "E": "Eka"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan berikutnya: 4, 9, 19, 39, 79, ...",
+    "opsi": {
+      "A": "139",
+      "B": "149",
+      "C": "159",
+      "D": "169",
+      "E": "179"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan berikutnya: 2, 3, 5, 8, 13, 21, ...",
+    "opsi": {
+      "A": "29",
+      "B": "31",
+      "C": "33",
+      "D": "34",
+      "E": "36"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan dua bilangan berikutnya: 5, 10, 8, 16, 14, 28, ...",
+    "opsi": {
+      "A": "26, 52",
+      "B": "26, 50",
+      "C": "24, 48",
+      "D": "30, 60",
+      "E": "26, 54"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan berikutnya: 1, 8, 27, 64, ...",
+    "opsi": {
+      "A": "100",
+      "B": "115",
+      "C": "125",
+      "D": "136",
+      "E": "144"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan huruf berikutnya: A, C, F, J, O, ...",
+    "opsi": {
+      "A": "S",
+      "B": "T",
+      "C": "U",
+      "D": "V",
+      "E": "W"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari 15% x 240 + 25% x 160 adalah...",
+    "opsi": {
+      "A": "66",
+      "B": "72",
+      "C": "76",
+      "D": "82",
+      "E": "86"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari (0,4 x 0,25) : 0,05 adalah...",
+    "opsi": {
+      "A": "0,2",
+      "B": "0,5",
+      "C": "1",
+      "D": "2",
+      "E": "5"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika 3x + 7 = 25, maka nilai dari 5x - 4 adalah...",
+    "opsi": {
+      "A": "22",
+      "B": "24",
+      "C": "26",
+      "D": "28",
+      "E": "30"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari 7/8 - 1/3 adalah...",
+    "opsi": {
+      "A": "11/24",
+      "B": "13/24",
+      "C": "15/24",
+      "D": "17/24",
+      "E": "19/24"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari akar 225 ditambah akar 144 adalah...",
+    "opsi": {
+      "A": "25",
+      "B": "26",
+      "C": "27",
+      "D": "28",
+      "E": "29"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah instansi membeli 45 unit komputer seharga Rp6.000.000 per unit dan mendapat potongan 12%. Berapa total yang dibayarkan?",
+    "opsi": {
+      "A": "Rp228.600.000",
+      "B": "Rp235.400.000",
+      "C": "Rp237.600.000",
+      "D": "Rp241.200.000",
+      "E": "Rp243.800.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang pegawai berangkat pukul 06.30 dengan kecepatan rata-rata 40 km/jam dan tiba pukul 08.00. Berapa jarak yang ditempuh?",
+    "opsi": {
+      "A": "50 km",
+      "B": "55 km",
+      "C": "60 km",
+      "D": "65 km",
+      "E": "70 km"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perbandingan jumlah pegawai laki-laki dan perempuan di sebuah kantor adalah 7 : 5. Jika jumlah seluruh pegawai 144 orang, berapa jumlah pegawai perempuan?",
+    "opsi": {
+      "A": "56",
+      "B": "60",
+      "C": "64",
+      "D": "68",
+      "E": "84"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah pekerjaan diselesaikan A dalam 10 hari dan oleh B dalam 15 hari. Jika keduanya bekerja bersama, pekerjaan selesai dalam...",
+    "opsi": {
+      "A": "5 hari",
+      "B": "6 hari",
+      "C": "7 hari",
+      "D": "8 hari",
+      "E": "12 hari"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai rata-rata ujian 30 siswa adalah 78. Setelah nilai seorang siswa diperbaiki dari 60 menjadi 90, berapa rata-rata yang baru?",
+    "opsi": {
+      "A": "78",
+      "B": "79",
+      "C": "80",
+      "D": "81",
+      "E": "82"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bandingkan kedua nilai berikut.\nP = 20% dari 150\nQ = 15% dari 200",
+    "opsi": {
+      "A": "P lebih besar daripada Q",
+      "B": "P lebih kecil daripada Q",
+      "C": "P sama dengan Q",
+      "D": "2P sama dengan Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Perbandingan Kuantitatif",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bandingkan kedua nilai berikut.\nP = keliling persegi dengan sisi 9 cm\nQ = keliling persegi panjang berukuran 12 cm x 6 cm",
+    "opsi": {
+      "A": "P lebih besar daripada Q",
+      "B": "P lebih kecil daripada Q",
+      "C": "P sama dengan Q",
+      "D": "2P sama dengan Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Perbandingan Kuantitatif",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bandingkan kedua nilai berikut, dengan x adalah bilangan bulat positif.\nP = 2x + 6\nQ = 2(x + 3)",
+    "opsi": {
+      "A": "P lebih besar daripada Q",
+      "B": "P lebih kecil daripada Q",
+      "C": "P sama dengan Q",
+      "D": "2P sama dengan Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Perbandingan Kuantitatif",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bandingkan kedua nilai berikut.\nP = jumlah semua bilangan prima yang lebih kecil dari 10\nQ = 18",
+    "opsi": {
+      "A": "P lebih besar daripada Q",
+      "B": "P lebih kecil daripada Q",
+      "C": "P sama dengan Q",
+      "D": "2P sama dengan Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Perbandingan Kuantitatif",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola berikut, lalu tentukan gambar yang tepat untuk mengisi tanda tanya.",
+    "opsi": {
+      "A": "△▽△▽△",
+      "B": "▽△▽△▽",
+      "C": "△▽△▽▽",
+      "D": "△△▽△▽",
+      "E": "△▽▽△▽"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola perputaran berikut, lalu tentukan gambar berikutnya.",
+    "opsi": {
+      "A": "↙",
+      "B": "↓",
+      "C": "←",
+      "D": "↖",
+      "E": "↑"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Manakah kelompok gambar yang TIDAK mengikuti pola yang sama dengan kelompok lainnya?",
+    "opsi": {
+      "A": "□ ■ □",
+      "B": "○ ● ○",
+      "C": "△ ▲ △",
+      "D": "◇ ◆ ◇",
+      "E": "☆ ☆ ★"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Figural Ketidaksamaan",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lengkapi analogi gambar berikut.",
+    "opsi": {
+      "A": "▶",
+      "B": "▲",
+      "C": "▼",
+      "D": "◁",
+      "E": "△"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
+      "jawaban_benar": "A"
+    }
+  }
+]

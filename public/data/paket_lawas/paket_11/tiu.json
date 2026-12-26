@@ -1,0 +1,597 @@
+[
+  {
+    "gambar": "",
+    "soal": "AKSELERASI : KECEPATAN = AMPLIFIKASI : ...",
+    "opsi": {
+      "A": "Getaran",
+      "B": "Sinyal",
+      "C": "Intensitas",
+      "D": "Frekuensi",
+      "E": "Gelombang"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "PRESEDEN : YURISPRUDENSI = DALIL : ...",
+    "opsi": {
+      "A": "Hukum",
+      "B": "Teori",
+      "C": "Aksioma",
+      "D": "Postulat",
+      "E": "Dogma"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "KATARSIS : EMOSI = DETOKSIFIKASI : ...",
+    "opsi": {
+      "A": "Racun",
+      "B": "Penyakit",
+      "C": "Obat",
+      "D": "Tubuh",
+      "E": "Bakteri"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "EPIGON : ORISINALITAS = PLAGIATOR : ...",
+    "opsi": {
+      "A": "Kreativitas",
+      "B": "Kejujuran",
+      "C": "Kemandirian",
+      "D": "Integritas",
+      "E": "Autentisitas"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua manajer proyek memiliki sertifikasi PMP. Budi adalah manajer proyek. Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Budi mungkin memiliki sertifikasi PMP",
+      "B": "Budi pasti memiliki sertifikasi PMP",
+      "C": "Tidak semua manajer proyek seperti Budi bersertifikat PMP",
+      "D": "PMP hanya dimiliki oleh manajer proyek seperti Budi",
+      "E": "Budi mendapatkan sertifikasi PMP karena kerja kerasnya"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tidak ada koruptor yang jujur. Sebagian pejabat adalah koruptor. Kesimpulan yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Semua pejabat tidak jujur",
+      "B": "Sebagian pejabat tidak jujur",
+      "C": "Semua pejabat adalah koruptor",
+      "D": "Tidak ada pejabat yang jujur",
+      "E": "Semua yang jujur adalah bukan pejabat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua inovasi membutuhkan riset. Sebagian program pemerintah adalah inovasi. Jika program X bukan hasil riset, maka ...",
+    "opsi": {
+      "A": "Program X pasti bukan inovasi",
+      "B": "Program X bukan program pemerintah",
+      "C": "Program X adalah inovasi yang gagal",
+      "D": "Program X mungkin saja merupakan inovasi",
+      "E": "Program X membutuhkan lebih banyak riset"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua ASN yang berprestasi mendapat tunjangan kinerja penuh. Rini mendapat tunjangan kinerja penuh. Pernyataan yang benar adalah ...",
+    "opsi": {
+      "A": "Rini pasti ASN yang berprestasi",
+      "B": "Rini mungkin ASN yang berprestasi",
+      "C": "Rini pasti bukan ASN yang berprestasi",
+      "D": "Semua yang mendapat tunjangan penuh adalah ASN seperti Rini",
+      "E": "Rini adalah contoh ASN berprestasi yang terbaik"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Enam orang (P, Q, R, S, T, U) duduk melingkar. P duduk berseberangan dengan T. Q duduk di sebelah kiri P. R duduk di antara T dan U. S duduk di sebelah kanan T. Siapa yang duduk di sebelah kiri Q?",
+    "opsi": {
+      "A": "R",
+      "B": "S",
+      "C": "T",
+      "D": "U",
+      "E": "P"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima mahasiswa (A, B, C, D, E) mengikuti ujian. A mendapat nilai lebih tinggi dari C tetapi lebih rendah dari B. D mendapat nilai tertinggi. E mendapat nilai lebih rendah dari C. Urutan dari nilai tertinggi ke terendah adalah ...",
+    "opsi": {
+      "A": "D, B, A, C, E",
+      "B": "D, A, B, C, E",
+      "C": "D, B, C, A, E",
+      "D": "B, D, A, C, E",
+      "E": "D, B, A, E, C"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah tim terdiri dari 7 orang: Andi, Budi, Citra, Dani, Eva, Fani, dan Gani. Tim harus dibagi menjadi 2 kelompok. Andi tidak mau satu kelompok dengan Budi. Citra harus satu kelompok dengan Dani. Eva tidak mau satu kelompok dengan Fani. Jika Andi satu kelompok dengan Citra dan Dani, siapa yang tidak bisa satu kelompok dengan Gani?",
+    "opsi": {
+      "A": "Andi",
+      "B": "Budi",
+      "C": "Eva",
+      "D": "Fani",
+      "E": "Citra"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam suatu rapat, ada 5 kursi berjajar: kursi 1 (paling kiri) hingga kursi 5 (paling kanan). Pak Adi duduk di sebelah kanan Pak Bowo. Pak Candra duduk di kursi nomor 3. Pak Dodi tidak duduk di kursi 1 atau kursi 5. Pak Eka duduk di paling kanan. Pak Bowo duduk di kursi nomor 1. Pak Dodi duduk di kursi nomor ...",
+    "opsi": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pernyataan: 'Jika suatu negara demokratis, maka kebebasan pers dijamin.' Negara X tidak menjamin kebebasan pers. Maka dapat disimpulkan ...",
+    "opsi": {
+      "A": "Negara X mungkin demokratis",
+      "B": "Negara X pasti bukan negara demokratis",
+      "C": "Negara X adalah negara otoriter",
+      "D": "Kebebasan pers tidak penting di Negara X",
+      "E": "Tidak dapat disimpulkan apa-apa"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari: (2³ × 5² − 4²) ÷ (√144 − 3) adalah ...",
+    "opsi": {
+      "A": "12",
+      "B": "15",
+      "C": "16",
+      "D": "18",
+      "E": "20"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika 3x + 2y = 24 dan 2x − y = 4, maka nilai 5x + y adalah ...",
+    "opsi": {
+      "A": "28",
+      "B": "30",
+      "C": "32",
+      "D": "34",
+      "E": "36"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari: (0,75 × 4/3 + 1,5²) ÷ 0,25 adalah ...",
+    "opsi": {
+      "A": "12",
+      "B": "13",
+      "C": "14",
+      "D": "15",
+      "E": "16"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Suatu bilangan jika dikurangi 15% dari nilainya sendiri menghasilkan 340. Bilangan tersebut adalah ...",
+    "opsi": {
+      "A": "380",
+      "B": "390",
+      "C": "400",
+      "D": "410",
+      "E": "420"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari: log₂ 64 + log₃ 27 − log₅ 125 adalah ...",
+    "opsi": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "8"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret berikut: 5, 7, 11, 17, 25, ... Angka berikutnya adalah ...",
+    "opsi": {
+      "A": "30",
+      "B": "33",
+      "C": "35",
+      "D": "37",
+      "E": "39"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret: 2, 6, 18, 54, 162, ... Angka berikutnya adalah ...",
+    "opsi": {
+      "A": "324",
+      "B": "406",
+      "C": "486",
+      "D": "540",
+      "E": "648"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret: 1, 1, 2, 3, 5, 8, 13, ... Angka berikutnya adalah ...",
+    "opsi": {
+      "A": "18",
+      "B": "19",
+      "C": "20",
+      "D": "21",
+      "E": "22"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret: 100, 91, 83, 76, 70, ... Angka berikutnya adalah ...",
+    "opsi": {
+      "A": "60",
+      "B": "63",
+      "C": "65",
+      "D": "67",
+      "E": "69"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret: 3, 4, 6, 9, 13, 18, ... Angka berikutnya adalah ...",
+    "opsi": {
+      "A": "22",
+      "B": "23",
+      "C": "24",
+      "D": "25",
+      "E": "26"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Diketahui P = 3² + 4² dan Q = 5². Manakah pernyataan yang benar?",
+    "opsi": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "Hubungan P dan Q tidak dapat ditentukan",
+      "E": "P ≥ Q"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika x = 2/3 dan y = 3/4, manakah pernyataan yang benar tentang x² dan y²?",
+    "opsi": {
+      "A": "x² > y²",
+      "B": "x² < y²",
+      "C": "x² = y²",
+      "D": "Tidak dapat ditentukan",
+      "E": "x² ≥ y²"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Diketahui m > 0 dan n < 0. Jika P = m² + n dan Q = m + n², manakah pernyataan yang benar?",
+    "opsi": {
+      "A": "P selalu > Q",
+      "B": "P selalu < Q",
+      "C": "P = Q",
+      "D": "Hubungan P dan Q tidak dapat ditentukan",
+      "E": "P ≥ Q selalu"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rata-rata 8 bilangan adalah 15. Jika satu bilangan ditambahkan sehingga rata-rata menjadi 16, bilangan yang ditambahkan adalah P. Rata-rata 5 bilangan berbeda adalah 10. Manakah yang lebih besar antara P dan jumlah 5 bilangan tersebut?",
+    "opsi": {
+      "A": "P lebih besar",
+      "B": "Jumlah 5 bilangan lebih besar",
+      "C": "Keduanya sama",
+      "D": "Tidak dapat ditentukan",
+      "E": "P lebih kecil dari rata-rata 5 bilangan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika a + b = 10 dan a × b = 21, manakah yang lebih besar antara (a² + b²) dan 58?",
+    "opsi": {
+      "A": "(a² + b²) lebih besar",
+      "B": "58 lebih besar",
+      "C": "Keduanya sama",
+      "D": "Tidak dapat ditentukan",
+      "E": "(a² + b²) = 100"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah proyek dapat diselesaikan oleh 12 orang dalam 30 hari. Setelah 10 hari berjalan, 4 orang mengundurkan diri. Berapa hari lagi yang dibutuhkan untuk menyelesaikan proyek tersebut?",
+    "opsi": {
+      "A": "25 hari",
+      "B": "28 hari",
+      "C": "30 hari",
+      "D": "32 hari",
+      "E": "35 hari"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang pedagang membeli 200 kg beras dengan harga Rp 9.000/kg. Ia menjual 150 kg dengan keuntungan 20% dan sisanya dijual dengan kerugian 10%. Berapa total keuntungan atau kerugian pedagang tersebut?",
+    "opsi": {
+      "A": "Untung Rp 189.000",
+      "B": "Untung Rp 243.000",
+      "C": "Rugi Rp 189.000",
+      "D": "Untung Rp 135.000",
+      "E": "Untung Rp 270.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dua kereta berangkat dari kota A dan kota B secara bersamaan saling mendekat. Jarak A ke B adalah 480 km. Kereta pertama berkecepatan 80 km/jam dan kereta kedua berkecepatan 100 km/jam. Setelah berapa jam keduanya berpapasan, dan berapa jarak dari kota A?",
+    "opsi": {
+      "A": "2 jam, 160 km dari A",
+      "B": "2,5 jam, 180 km dari A",
+      "C": "2,67 jam, 200 km dari A",
+      "D": "3 jam, 240 km dari A",
+      "E": "2,5 jam, 200 km dari A"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah kolam renang dapat diisi penuh oleh pipa A dalam 6 jam dan pipa B dalam 4 jam. Jika pipa A dan B dibuka bersamaan selama 1 jam, kemudian pipa A ditutup, berapa jam lagi pipa B dibutuhkan untuk mengisi kolam hingga penuh?",
+    "opsi": {
+      "A": "1,5 jam",
+      "B": "2 jam",
+      "C": "2,08 jam",
+      "D": "2,5 jam",
+      "E": "3 jam"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_11/img/analogi_b.png",
+    "soal": "Jawaban yang benar adalah...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Analogi Gambar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_11/img/ketidaksamaan_b.png",
+    "soal": "Jawaban yang benar adalah...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Ketidaksamaan Gambar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_11/img/serial_b.png",
+    "soal": "Jawaban yang benar adalah...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Serial Gambar",
+      "jawaban_benar": "B"
+    }
+  }
+]

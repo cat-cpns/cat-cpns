@@ -1,0 +1,512 @@
+[
+  {
+    "gambar": "",
+    "soal": "Dalam konstruksi Pancasila sebagai ideologi terbuka, dimensi yang menyangkut kemampuan ideologi untuk menyesuaikan diri dengan situasi dan kondisi yang terus berkembang tanpa mengubah nilai fundamentalnya disebut dimensi ...",
+    "opsi": {
+      "A": "Idealisme",
+      "B": "Normatif",
+      "C": "Fleksibilitas",
+      "D": "Realitas",
+      "E": "Reliabilitas"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pancasila sebagai Ideologi Terbuka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sistem norma hukum Indonesia, Pancasila berkedudukan sebagai Grundnorm (norma dasar) yang mengandung arti bahwa ...",
+    "opsi": {
+      "A": "Pancasila merupakan sumber dari segala sumber hukum negara",
+      "B": "Pancasila hanya berlaku dalam urusan kenegaraan formal",
+      "C": "Pancasila merupakan norma tertinggi yang bisa diubah oleh MPR",
+      "D": "Pancasila hanya berlaku di bidang pemerintahan pusat",
+      "E": "Pancasila merupakan norma moral, bukan norma hukum"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pancasila sebagai Dasar Negara",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sidang BPUPKI pada 29 Mei – 1 Juni 1945, terdapat tiga tokoh yang menyampaikan rumusan dasar negara. Rumusan yang diusulkan oleh Mohammad Yamin dalam sidang pertama berbeda dengan rumusan yang dituliskan dalam naskah tulisan. Berikut yang BUKAN merupakan isi rumusan lisan Mohammad Yamin adalah ...",
+    "opsi": {
+      "A": "Peri Kebangsaan",
+      "B": "Peri Kemanusiaan",
+      "C": "Peri Ketuhanan",
+      "D": "Kesejahteraan Rakyat",
+      "E": "Persatuan Indonesia"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Perumusan Pancasila",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Setelah amandemen ketiga UUD 1945, Mahkamah Konstitusi (MK) dibentuk dengan kewenangan yang diatur dalam Pasal 24C. Berikut yang TIDAK termasuk kewenangan MK adalah ...",
+    "opsi": {
+      "A": "Menguji undang-undang terhadap UUD",
+      "B": "Memutus sengketa kewenangan lembaga negara",
+      "C": "Memutus pembubaran partai politik",
+      "D": "Memutus perselisihan hasil pemilihan umum",
+      "E": "Mengadili pelanggaran administrasi pemilu"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lembaga Negara - Mahkamah Konstitusi",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pasal 28J UUD 1945 mengatur pembatasan hak asasi manusia. Berdasarkan pasal ini, pembatasan HAM harus dilakukan dengan ...",
+    "opsi": {
+      "A": "Peraturan Presiden atas persetujuan DPR",
+      "B": "Undang-undang semata-mata untuk menjamin pengakuan dan penghormatan atas hak orang lain serta memenuhi tuntutan yang adil",
+      "C": "Keputusan MPR berdasarkan musyawarah mufakat",
+      "D": "Peraturan Pemerintah yang disetujui DPD",
+      "E": "Peraturan Presiden dalam keadaan darurat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hak Asasi Manusia dalam UUD 1945",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam hukum ketatanegaraan Indonesia, prinsip yang menyatakan bahwa peraturan perundang-undangan yang lebih rendah tidak boleh bertentangan dengan peraturan yang lebih tinggi disebut prinsip ...",
+    "opsi": {
+      "A": "Lex specialis derogat legi generali",
+      "B": "Lex posterior derogat legi priori",
+      "C": "Lex superior derogat legi inferiori",
+      "D": "Pacta sunt servanda",
+      "E": "Erga omnes"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hierarki Peraturan Perundang-undangan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Berdasarkan Pasal 7 UUD 1945 hasil amandemen, Presiden dan Wakil Presiden memegang jabatan selama lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk ...",
+    "opsi": {
+      "A": "Satu kali masa jabatan",
+      "B": "Dua kali masa jabatan",
+      "C": "Tiga kali masa jabatan",
+      "D": "Tidak terbatas selama dipilih rakyat",
+      "E": "Satu kali masa jabatan berikutnya"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemerintahan - Eksekutif",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sistem pemerintahan yang menempatkan supremasi parlemen di atas lembaga eksekutif sehingga kabinet bertanggung jawab kepada parlemen disebut ...",
+    "opsi": {
+      "A": "Sistem presidensial",
+      "B": "Sistem parlementer",
+      "C": "Sistem semipresidensial",
+      "D": "Sistem referendum",
+      "E": "Sistem monarki konstitusional"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemerintahan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menurut Undang-Undang No. 23 Tahun 2014 tentang Pemerintahan Daerah, urusan pemerintahan yang sepenuhnya menjadi kewenangan Pemerintah Pusat dan tidak dapat diserahkan ke daerah adalah ...",
+    "opsi": {
+      "A": "Pendidikan, kesehatan, pekerjaan umum",
+      "B": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter, dan agama",
+      "C": "Perdagangan, industri, dan lingkungan hidup",
+      "D": "Ketenagakerjaan, sosial, dan budaya",
+      "E": "Pariwisata, pertanian, dan komunikasi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Otonomi Daerah",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bhineka Tunggal Ika yang dikutip dari Kakawin Sutasoma karangan Mpu Tantular mengandung makna yang dalam. Frasa lengkap dalam bahasa Kawi yang menjadi asal mula semboyan tersebut adalah ...",
+    "opsi": {
+      "A": "Bhineka Tunggal Ika Tan Hana Dharma Mangrwa",
+      "B": "Bhineka Tunggal Ika Nusantara Jaya Selamanya",
+      "C": "Bhineka Tunggal Ika Sakti Mandraguna",
+      "D": "Bhineka Tunggal Ika Tut Wuri Handayani",
+      "E": "Bhineka Tunggal Ika Bhinneka Sanata Dharma"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Bhinneka Tunggal Ika",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Wawasan Nusantara sebagai geopolitik Indonesia berlandaskan pada nilai-nilai Pancasila dan UUD 1945, dengan tujuan utama ...",
+    "opsi": {
+      "A": "Memperluas wilayah pengaruh Indonesia di kawasan ASEAN",
+      "B": "Mewujudkan persatuan dan kesatuan segenap aspek kehidupan nasional baik alamiah maupun sosial",
+      "C": "Meningkatkan kekuatan militer untuk pertahanan wilayah",
+      "D": "Mengintegrasikan seluruh kebijakan pemerintah pusat dan daerah",
+      "E": "Memaksimalkan potensi sumber daya alam untuk kepentingan ekonomi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Wawasan Nusantara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ketahanan Nasional Indonesia bersifat 'mawas ke dalam' yang berarti ...",
+    "opsi": {
+      "A": "Indonesia selalu mengamati perkembangan negara-negara tetangga",
+      "B": "Ketahanan Nasional ditujukan untuk introspeksi dan penguatan diri sendiri bukan untuk ekspansi",
+      "C": "Indonesia hanya fokus pada pembangunan internal tanpa memperhatikan ancaman eksternal",
+      "D": "Kebijakan pertahanan Indonesia bersifat defensif murni tanpa diplomasi",
+      "E": "Ketahanan Nasional merupakan upaya menjaga stabilitas dalam negeri dari ancaman separatisme"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Ketahanan Nasional",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sistem ketatanegaraan Indonesia pasca-reformasi, Dewan Perwakilan Daerah (DPD) memiliki fungsi yang berbeda dari DPR. Berikut yang BUKAN merupakan kewenangan DPD berdasarkan UUD 1945 hasil amandemen adalah ...",
+    "opsi": {
+      "A": "Mengajukan rancangan undang-undang yang berkaitan dengan otonomi daerah",
+      "B": "Ikut membahas RUU yang berkaitan dengan hubungan pusat dan daerah",
+      "C": "Menyampaikan pertimbangan kepada DPR atas RUU APBN",
+      "D": "Memilih anggota BPK dengan memperhatikan pertimbangan DPR",
+      "E": "Menyetujui atau menolak RUU tentang pajak pusat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lembaga Negara - DPD",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam konteks sejarah Indonesia, Kongres Perempuan Indonesia yang pertama diselenggarakan pada tahun 1928 di Yogyakarta menghasilkan kesepakatan penting berupa ...",
+    "opsi": {
+      "A": "Pendirian organisasi Putri Mardika",
+      "B": "Pembentukan Badan Kongres Perempuan Indonesia (BKPI)",
+      "C": "Penetapan tanggal 22 Desember sebagai Hari Ibu",
+      "D": "Penyatuan seluruh organisasi perempuan dalam satu wadah",
+      "E": "Pendirian sekolah khusus perempuan di seluruh Hindia Belanda"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Pergerakan Nasional",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Peristiwa Rengasdengklok pada 16 Agustus 1945 terjadi karena adanya perbedaan pendapat antara golongan tua dan golongan muda mengenai waktu proklamasi kemerdekaan. Tokoh golongan tua yang dijemput oleh golongan muda di Rengasdengklok adalah ...",
+    "opsi": {
+      "A": "Soekarno dan Mohammad Hatta",
+      "B": "Soekarno dan Sutan Syahrir",
+      "C": "Mohammad Hatta dan Ahmad Subardjo",
+      "D": "Soekarno dan Soepomo",
+      "E": "Ahmad Subardjo dan Ki Hadjar Dewantara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kemerdekaan Indonesia",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sidang PPKI tanggal 18 Agustus 1945, terjadi perubahan signifikan pada Pembukaan UUD 1945. Tujuh kata yang dihapus dari rancangan Piagam Jakarta adalah ...",
+    "opsi": {
+      "A": "'dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya'",
+      "B": "'berdasarkan Ketuhanan dengan kewajiban menjalankan hukum Islam'",
+      "C": "'dengan kewajiban menunaikan ibadah menurut ajaran Islam'",
+      "D": "'berlandaskan hukum Islam bagi pemeluk agama Islam'",
+      "E": "'berdasarkan syariat Islam untuk pemeluknya'"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Perumusan UUD 1945",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pemberontakan PKI Madiun pada September 1948 dipimpin oleh ...",
+    "opsi": {
+      "A": "D.N. Aidit",
+      "B": "Musso dan Amir Sjarifuddin",
+      "C": "Tan Malaka",
+      "D": "Semaun dan Darsono",
+      "E": "Alimin dan Bergsma"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Pemberontakan di Indonesia",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sistem proporsional terbuka yang diterapkan dalam pemilu legislatif Indonesia berarti bahwa ...",
+    "opsi": {
+      "A": "Pemilih memilih partai, kemudian partai menentukan calon yang duduk berdasarkan nomor urut",
+      "B": "Pemilih dapat memilih langsung calon anggota legislatif tertentu, sehingga perolehan suara calon menentukan keterpilihan",
+      "C": "Calon anggota legislatif ditentukan berdasarkan kesepakatan internal partai",
+      "D": "Pemilih memilih daerah pemilihan tanpa mengetahui nama calon",
+      "E": "Partai politik berhak penuh menentukan siapa yang menduduki kursi legislatif"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemilu",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Suku Dayak yang mendiami sebagian besar Pulau Kalimantan memiliki rumah tradisional yang dikenal sebagai ...",
+    "opsi": {
+      "A": "Rumah Gadang",
+      "B": "Rumah Betang",
+      "C": "Rumah Joglo",
+      "D": "Rumah Limas",
+      "E": "Rumah Baileo"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Identitas Budaya Daerah",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam hubungan internasional, Deklarasi Djuanda pada 13 Desember 1957 memiliki arti strategis bagi Indonesia karena ...",
+    "opsi": {
+      "A": "Menetapkan batas wilayah perairan Indonesia berdasarkan pulau terluar dengan jarak 3 mil laut",
+      "B": "Menyatakan bahwa laut di antara pulau-pulau Indonesia adalah wilayah perairan nasional sehingga wilayah Indonesia merupakan satu kesatuan yang utuh",
+      "C": "Membuka hubungan diplomatik Indonesia dengan negara-negara blok Barat",
+      "D": "Menyatakan bergabungnya Indonesia dengan Gerakan Non-Blok",
+      "E": "Menegaskan penguasaan Indonesia atas Irian Barat dari Belanda"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Geopolitik Indonesia",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penerapan Sistem Tanam Paksa (Cultuurstelsel) oleh Gubernur Jenderal Van den Bosch pada tahun 1830 mengharuskan rakyat untuk ...",
+    "opsi": {
+      "A": "Menyerahkan seperlima dari hasil pertanian mereka kepada pemerintah kolonial",
+      "B": "Menanam tanaman ekspor di seperlima lahan sawah mereka atau bekerja 66 hari setahun untuk pemerintah",
+      "C": "Membayar pajak tanah dalam bentuk uang setiap tahun",
+      "D": "Bekerja di perkebunan-perkebunan milik swasta Belanda",
+      "E": "Menyerahkan seluruh hasil panen dan mendapat upah kecil sebagai imbalan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kolonialisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Asas hukum 'presumption of innocence' (praduga tidak bersalah) dalam sistem hukum Indonesia berarti ...",
+    "opsi": {
+      "A": "Tersangka/terdakwa dianggap bersalah sampai terbukti tidak bersalah",
+      "B": "Tersangka/terdakwa dianggap tidak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap yang menyatakan kesalahannya",
+      "C": "Tersangka/terdakwa tidak dapat ditahan sebelum putusan hakim",
+      "D": "Tersangka/terdakwa berhak bebas sampai pengadilan dimulai",
+      "E": "Tersangka/terdakwa tidak wajib menjawab pertanyaan di persidangan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hukum Acara Pidana",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sistem pertahanan Indonesia, konsep 'pertahanan semesta' memiliki arti bahwa ...",
+    "opsi": {
+      "A": "Pertahanan Indonesia melibatkan seluruh wilayah ASEAN",
+      "B": "Pertahanan Indonesia hanya bertumpu pada kekuatan TNI sebagai komponen utama",
+      "C": "Pertahanan Indonesia melibatkan seluruh warga negara, wilayah, dan sumber daya nasional yang disiapkan secara dini",
+      "D": "Indonesia memiliki perjanjian pertahanan bersama dengan seluruh anggota PBB",
+      "E": "Setiap warga negara Indonesia wajib mengikuti wajib militer"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pertahanan dan Keamanan Negara",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Indonesia menganut sistem hukum campuran yang merupakan perpaduan antara sistem hukum civil law (warisan kolonial Belanda), hukum adat, dan hukum Islam. Lembaga adat peradilan tertua yang masih diakui dalam sistem hukum Indonesia adalah ...",
+    "opsi": {
+      "A": "Kerapatan Adat Nagari di Minangkabau",
+      "B": "Dewan Adat Papua",
+      "C": "Majelis Masyarakat Adat Indonesia",
+      "D": "Pengadilan Adat Kalimantan",
+      "E": "Majelis Hakim Adat Bali"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hukum Adat",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Gerakan Reformasi 1998 yang berhasil menjatuhkan pemerintahan Orde Baru dipicu oleh berbagai faktor. Berikut yang merupakan faktor ekonomi utama yang memperparah krisis adalah ...",
+    "opsi": {
+      "A": "Kenaikan harga BBM secara tiba-tiba tanpa subsidi",
+      "B": "Krisis moneter Asia 1997 yang menyebabkan nilai tukar rupiah melemah drastis",
+      "C": "Utang luar negeri Indonesia yang melebihi produk domestik bruto",
+      "D": "Pemblokiran ekspor oleh negara-negara Eropa",
+      "E": "Embargo ekonomi Amerika Serikat terhadap Indonesia"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Reformasi Indonesia",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Piagam ASEAN (ASEAN Charter) yang mulai berlaku pada 15 Desember 2008 secara resmi menjadikan ASEAN sebagai ...",
+    "opsi": {
+      "A": "Organisasi internasional berbasis militer di Asia Tenggara",
+      "B": "Entitas berbadan hukum (legal entity/subject of international law)",
+      "C": "Bagian dari sistem PBB setara dengan badan khusus PBB",
+      "D": "Kawasan perdagangan bebas tanpa bea cukai",
+      "E": "Uni politik setara Uni Eropa dengan mata uang tunggal"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Organisasi Internasional - ASEAN",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Berdasarkan UU No. 5 Tahun 2014 tentang Aparatur Sipil Negara (ASN), nilai dasar yang harus dimiliki oleh setiap ASN mencakup ...",
+    "opsi": {
+      "A": "Integritas, profesionalitas, inovasi, dan tanggung jawab",
+      "B": "BerAKHLAK: Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif",
+      "C": "Kejujuran, keadilan, kepedulian, dan keberanian",
+      "D": "Keteladanan, kreativitas, ketegasan, dan kepemimpinan",
+      "E": "Netralitas, kerahasiaan, kedisiplinan, dan dedikasi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Aparatur Sipil Negara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Teori Hukum Alam yang dikembangkan oleh John Locke menyatakan bahwa manusia dalam keadaan alamiah memiliki hak-hak kodrati. Yang TIDAK termasuk dalam tiga hak kodrat menurut John Locke adalah ...",
+    "opsi": {
+      "A": "Hak atas kehidupan (life)",
+      "B": "Hak atas kebebasan (liberty)",
+      "C": "Hak atas kesamaan (equality)",
+      "D": "Hak atas milik/properti (property/estate)",
+      "E": "Hak atas kebebasan dan keamanan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Teori Hukum dan Negara",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kerajaan Sriwijaya dikenal sebagai kerajaan maritim yang menguasai jalur perdagangan internasional di Selat Malaka. Faktor utama yang menyebabkan kemunduran Sriwijaya adalah ...",
+    "opsi": {
+      "A": "Serangan dari kerajaan Majapahit yang lebih kuat",
+      "B": "Serangan Kerajaan Chola dari India Selatan dan persaingan dengan kerajaan-kerajaan baru",
+      "C": "Bencana alam yang merusak pelabuhan utama Sriwijaya",
+      "D": "Masuknya pengaruh Islam yang menggeser kepercayaan Buddha",
+      "E": "Blokade perdagangan oleh kerajaan-kerajaan Arab"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Nusantara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam konsep bela negara, komponen pendukung dalam sistem pertahanan semesta memiliki fungsi yang berbeda dengan komponen cadangan. Berikut yang merupakan komponen pendukung bela negara adalah ...",
+    "opsi": {
+      "A": "Warga negara yang telah mengikuti pelatihan militer dasar dan siap dimobilisasi",
+      "B": "Seluruh sumber daya nasional yang dapat digunakan untuk memperkuat komponen utama dan cadangan",
+      "C": "Prajurit cadangan TNI yang direkrut dari warga sipil terlatih",
+      "D": "Polisi dan satuan pengamanan yang membantu TNI dalam operasi",
+      "E": "Organisasi masyarakat yang secara aktif mendukung program pertahanan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pertahanan dan Keamanan Negara",
+      "jawaban_benar": "B"
+    }
+  }
+]

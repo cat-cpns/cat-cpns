@@ -1,0 +1,56 @@
+[
+  {
+    "kode": "tiu-120-01",
+    "gambar": "tes/img/120_01_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "tes/img/120_01_A.png",
+      "B": "tes/img/120_01_B.png",
+      "C": "tes/img/120_01_C.png",
+      "D": "tes/img/120_01_D.png",
+      "E": "tes/img/120_01_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Figural Serial",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-120-02",
+    "gambar": "tes/img/120_02_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "tes/img/120_02_A.png",
+      "B": "tes/img/120_02_B.png",
+      "C": "tes/img/120_02_C.png",
+      "D": "tes/img/120_02_D.png",
+      "E": "tes/img/120_02_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Figural Serial",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-120-03",
+    "gambar": "tes/img/120_03_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "tes/img/120_03_A.png",
+      "B": "tes/img/120_03_B.png",
+      "C": "tes/img/120_03_C.png",
+      "D": "tes/img/120_03_D.png",
+      "E": "tes/img/120_03_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Figural Serial",
+      "jawaban_benar": "B"
+    }
+  }
+]

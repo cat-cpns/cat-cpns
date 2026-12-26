@@ -1,0 +1,772 @@
+[
+  {
+    "soal": "Ketika Anda menghadapi kegagalan yang cukup signifikan dalam menjalankan tugas yang diberikan, tindakan manakah yang paling mencerminkan karakter Anda sebagai seorang profesional?",
+    "opsi": {
+      "A": "Merasa sangat bodoh dan kehilangan semangat untuk mencoba lagi",
+      "B": "Menumpahkan perasaan sedih dan marah secara terbuka",
+      "C": "Melakukan evaluasi mendalam untuk mencari sumber kegagalan tersebut",
+      "D": "Bersikap biasa saja seolah tidak terjadi masalah apapun",
+      "E": "Segera melupakan kegagalan tersebut dan mencoba fokus pada tugas berikutnya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Manajemen Kegagalan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Rekan kerja seringkali datang kepada Anda untuk menceritakan permasalahan pribadi maupun kantor yang mereka hadapi. Hal ini dikarenakan mereka menilai Anda memiliki kualitas sebagai...",
+    "opsi": {
+      "A": "Orang yang mampu menjaga rahasia dengan sangat rapat",
+      "B": "Pendengar yang baik dan penuh perhatian",
+      "C": "Pemberi solusi terbaik untuk setiap masalah",
+      "D": "Orang yang objektif dalam melihat masalah dari berbagai sudut pandang",
+      "E": "Orang yang mampu membangkitkan kembali semangat mereka"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Anda bertugas di bagian pelayanan publik dan menghadapi seorang tamu yang sangat rewel serta menuntut banyak hal di luar prosedur. Sikap profesional yang akan Anda tunjukkan adalah...",
+    "opsi": {
+      "A": "Melayani dengan sikap yang kurang ramah untuk menunjukkan ketidaksukaan",
+      "B": "Mengalihkan tamu tersebut kepada rekan kerja lain untuk menghindari konflik",
+      "C": "Tetap melayani sesuai prosedur dengan kualitas layanan terbaik",
+      "D": "Segera melaporkan tamu tersebut kepada atasan agar ditangani secara khusus",
+      "E": "Melakukan apa yang bisa dilakukan dan mengabaikan tuntutan yang mustahil"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bela Negara",
+      "topik": "Etika Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Meskipun Anda sudah bekerja cukup lama, Anda belum mendapatkan promosi. Namun, rekan baru yang baru bekerja beberapa bulan justru mendapatkan promosi tersebut. Respons Anda adalah...",
+    "opsi": {
+      "A": "Mencurigai adanya praktik nepotisme atau persekongkolan di kantor",
+      "B": "Bersabar dan meyakini bahwa waktu Anda untuk naik jabatan akan tiba",
+      "C": "Meningkatkan kualitas kinerja agar layak mendapatkan promosi di masa depan",
+      "D": "Tetap bekerja seperti biasa tanpa terpengaruh oleh berita tersebut",
+      "E": "Mengajukan pengunduran diri karena merasa tidak dihargai oleh perusahaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "soal": "Dalam lingkungan kerja, kriteria atasan yang paling Anda dambakan untuk mendukung perkembangan karier Anda adalah atasan yang...",
+    "opsi": {
+      "A": "Memiliki hubungan emosional yang sangat dekat dengan anak buah",
+      "B": "Disiplin dan menunjukkan etos kerja yang luar biasa tinggi",
+      "C": "Memiliki rasa tanggung jawab yang besar terhadap divisi",
+      "D": "Sangat terbuka dalam mendengarkan masukan dan saran dari bawahan",
+      "E": "Selalu memberikan instruksi yang sangat mendetail dalam setiap pekerjaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kepemimpinan Demokratis",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Ketika diberikan kebebasan untuk memilih jenis pekerjaan, Anda akan lebih cenderung memilih pekerjaan yang...",
+    "opsi": {
+      "A": "Benar-benar Anda senangi dan sesuai minat",
+      "B": "Penuh dengan tantangan baru yang menguji kemampuan",
+      "C": "Sangat sesuai dengan kompetensi dan keahlian yang dimiliki",
+      "D": "Berupa rutinitas yang stabil dan tidak berubah-ubah",
+      "E": "Memiliki risiko kegagalan yang sangat rendah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Orientasi Tugas",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Sebagai seorang aparatur atau pegawai, hal manakah yang menurut Anda merupakan kontribusi terpenting bagi organisasi?",
+    "opsi": {
+      "A": "Bekerja secara konsisten sesuai dengan standar kinerja yang baik",
+      "B": "Membangun relasi harmonis dan kenyamanan antar rekan kerja",
+      "C": "Menunjukkan kepatuhan dan loyalitas mutlak kepada pimpinan",
+      "D": "Menyelesaikan seluruh tugas sesuai dengan uraian jabatan (job desk)",
+      "E": "Mengusulkan dan menciptakan inovasi baru demi kemajuan organisasi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Inovasi Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Kantor Anda mengalami kendala teknis yang menyebabkan pembayaran gaji terlambat, sementara Anda sangat membutuhkan dana untuk biaya sekolah anak. Langkah yang Anda ambil adalah...",
+    "opsi": {
+      "A": "Mencari pekerjaan sampingan di luar jam kantor untuk menutupi kebutuhan",
+      "B": "Menghubungi atasan secara pribadi untuk meminta bantuan dana",
+      "C": "Meminta bantuan finansial kepada orang tua atau saudara dekat",
+      "D": "Berusaha mencari pinjaman kepada rekan kerja yang lain",
+      "E": "Melakukan protes keras agar pihak kantor segera membayarkan gaji"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas Finansial",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Perusahaan saingan menawarkan posisi yang sama kepada Anda dengan gaji yang jauh lebih besar karena prestasi kerja Anda yang baik. Bagaimana sikap Anda terhadap tawaran ini?",
+    "opsi": {
+      "A": "Tanpa keraguan segera mengambil tawaran tersebut demi kesejahteraan",
+      "B": "Menolak tawaran tersebut karena loyalitas dan integritas lebih utama dibanding materi",
+      "C": "Mendiskusikan tawaran tersebut terlebih dahulu bersama keluarga",
+      "D": "Menggunakan tawaran tersebut sebagai alat tawar untuk meminta kenaikan gaji",
+      "E": "Melaporkan praktik 'pembajakan' pegawai tersebut kepada atasan Anda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Loyalitas Organisasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "soal": "Saat sedang menikmati hari libur bersama keluarga, atasan menelpon Anda. Mengingat biasanya ia mengajak kegiatan hobi, tindakan yang Anda lakukan adalah...",
+    "opsi": {
+      "A": "Sengaja tidak menghiraukan panggilan tersebut karena sedang waktu pribadi",
+      "B": "Segera mengangkat panggilan tersebut untuk memastikan ada hal mendesak atau tidak",
+      "C": "Mengabaikan panggilan saat itu dan baru akan menghubungi balik nanti",
+      "D": "Meminta anggota keluarga lain untuk menjawab telepon tersebut",
+      "E": "Mengangkat telepon dan mengajak atasan untuk ikut bergabung dalam kegiatan Anda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Dedikasi dan Komunikasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Terdapat hari di mana suasana hati Anda sedang kurang baik. Dalam kondisi tersebut, profesionalitas Anda diuji melalui cara Anda...",
+    "opsi": {
+      "A": "Menjadi lebih emosional dan mudah terpancing amarah",
+      "B": "Kehilangan motivasi sehingga menjadi malas bekerja",
+      "C": "Berusaha tetap fokus menjalankan tugas seolah tidak terjadi apa-apa",
+      "D": "Lebih banyak diam dan melamun di meja kerja",
+      "E": "Mencari teman untuk berbagi cerita guna meringankan beban perasaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Orang tua Anda sangat menyarankan agar Anda mencari tempat kerja baru, sementara Anda sudah merasa nyaman di posisi saat ini meski gajinya relatif kecil. Sikap Anda adalah...",
+    "opsi": {
+      "A": "Langsung menuruti nasihat orang tua tanpa pertimbangan lebih lanjut",
+      "B": "Secara tegas menolak saran tersebut dan tetap pada posisi Anda",
+      "C": "Tetap bekerja dengan memberikan penjelasan yang logis kepada orang tua",
+      "D": "Meminta pendapat dari teman-teman mengenai pilihan terbaik",
+      "E": "Menanyakan pendapat atasan Anda mengenai masa depan karier Anda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bela Negara",
+      "topik": "Prinsip dan Komitmen Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Seorang rekan kerja mengingkari janji untuk mengembalikan uang yang ia pinjam dari Anda sesuai waktu yang ditentukan. Tindakan Anda adalah...",
+    "opsi": {
+      "A": "Mendatangi rekan tersebut dan menagihnya dengan nada keras di depan orang lain",
+      "B": "Berpikiran positif bahwa mungkin ia memang belum memiliki dana saat ini",
+      "C": "Memutuskan untuk tidak akan pernah meminjamkan uang lagi kepadanya",
+      "D": "Menghentikan hubungan pertemanan karena hilangnya rasa percaya",
+      "E": "Menemuinya secara pribadi untuk meminta penjelasan atas keterlambatan tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Pengelolaan Konflik Interpersonal",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Dalam pergaulan di lingkungan kantor, rekan-rekan kerja Anda cenderung mengenal Anda sebagai pribadi yang...",
+    "opsi": {
+      "A": "Sangat supel dan memiliki kemampuan adaptasi sosial yang tinggi",
+      "B": "Memiliki disiplin tinggi dan merupakan pekerja keras",
+      "C": "Memiliki keuletan yang luar biasa dan pantang menyerah",
+      "D": "Cerdas dan selalu memberikan ide-ide segar bagi tim",
+      "E": "Sangat bertanggung jawab dan memiliki prinsip kepribadian yang kuat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas Pribadi",
+      "skor_opsi": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Anda sangat membutuhkan buku referensi kerja yang mahal di saat keuangan menipis. Langkah yang paling bijak untuk menunjukkan kemandirian adalah...",
+    "opsi": {
+      "A": "Mulai menabung sedikit demi sedikit untuk membeli buku tersebut",
+      "B": "Mengajukan permohonan agar kantor membelikan buku tersebut sebagai inventaris",
+      "C": "Menunda keinginan tersebut sampai benar-benar memiliki sisa uang",
+      "D": "Meminjam dana kepada rekan kerja agar segera memiliki buku tersebut",
+      "E": "Mencari sumber penghasilan tambahan untuk mendapatkan dana tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Pengembangan Diri Mandiri",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Seorang sahabat lama ingin menginap di rumah Anda yang sangat sederhana. Respons terbaik yang menunjukkan ketulusan Anda adalah...",
+    "opsi": {
+      "A": "Menolak secara halus karena merasa tidak nyaman dengan kondisi rumah",
+      "B": "Mengizinkannya menginap namun dengan perasaan malu yang ditunjukkan",
+      "C": "Menjelaskan kondisi rumah dan menyarankannya menginap di tempat lain",
+      "D": "Berusaha menyewakan kamar hotel yang layak untuknya agar ia nyaman",
+      "E": "Menerimanya dengan tangan terbuka dan memberikan pelayanan terbaik sesuai kemampuan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Etika Penerimaan Tamu",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Dalam sebuah kerja kelompok, sering terjadi dinamika yang beragam. Menurut pengamatan Anda, situasi yang paling sering terjadi adalah...",
+    "opsi": {
+      "A": "Seluruh anggota kelompok menunjukkan partisipasi aktif untuk mencapai target",
+      "B": "Terdapat beberapa anggota yang kurang memiliki kontribusi dalam tugas",
+      "C": "Seringkali tugas tersebut akhirnya diselesaikan oleh satu atau dua orang saja",
+      "D": "Masing-masing anggota cenderung menunggu inisiatif dari orang lain",
+      "E": "Pekerjaan hanya akan bergerak maju jika ada pemimpin yang memulai instruksi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Kerjasama Tim",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "soal": "Bagaimana perasaan dan tindakan Anda saat dipercaya untuk memimpin atau mengerjakan sebuah proyek besar?",
+    "opsi": {
+      "A": "Merasa antusias dan berkomitmen memberikan hasil yang sangat memuaskan",
+      "B": "Merasa kurang bersemangat dan mengerjakannya sebatas menggugurkan kewajiban",
+      "C": "Merasa cemas dan ragu akan kemampuan diri untuk menyelesaikannya",
+      "D": "Segera mendelegasikan sebagian besar tugas tersebut kepada rekan yang ahli",
+      "E": "Menganggap proyek tersebut sebagai rutinitas kerja biasa tanpa keistimewaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Di tengah presentasi penting, Anda mendapat kabar anak Anda mengalami kecelakaan dan masuk rumah sakit. Keputusan yang Anda ambil adalah...",
+    "opsi": {
+      "A": "Mengabaikan kabar tersebut sementara dan melanjutkan presentasi hingga selesai",
+      "B": "Mencari informasi detail kondisi anak terlebih dahulu sebelum mengambil keputusan",
+      "C": "Menghentikan total presentasi dan langsung bergegas menuju rumah sakit",
+      "D": "Meminta izin berhenti sejenak untuk menanyakan kondisi anak kepada pihak medis",
+      "E": "Meminta bantuan keluarga untuk menangani anak di RS dan tetap profesional melanjutkan tugas"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bela Negara",
+      "topik": "Manajemen Krisis Profesional",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Atasan memberikan informasi bersifat rahasia kepada Anda yang belum diketahui staf lain. Sikap yang paling menunjukkan integritas Anda adalah...",
+    "opsi": {
+      "A": "Membocorkan informasi tersebut kepada rekan-rekan terdekat demi solidaritas",
+      "B": "Memberitahu rekan lain bahwa Anda memegang rahasia tanpa menyebutkan isinya",
+      "C": "Menjaga kerahasiaan tersebut sepenuhnya sesuai amanah dari pimpinan",
+      "D": "Menggunakan informasi tersebut untuk kepentingan pribadi dalam bekerja",
+      "E": "Mendiskusikan informasi rahasia tersebut kepada atasan lain di divisi berbeda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Kerahasiaan Informasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Menurut pandangan Anda, jalan yang paling tepat untuk meraih puncak kesuksesan dalam berkarir adalah dengan cara...",
+    "opsi": {
+      "A": "Bekerja dengan penuh perasaan dan keterlibatan emosional",
+      "B": "Selalu patuh dan menjalankan seluruh perintah atasan tanpa syarat",
+      "C": "Bekerja secara totalitas dan memberikan kontribusi terbaik bagi organisasi",
+      "D": "Fokus mengeliminasi kompetitor yang dapat menghambat kenaikan pangkat",
+      "E": "Meluangkan seluruh waktu hanya untuk urusan pekerjaan (workaholic)"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Etos Kerja Sukses",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "soal": "Terjadi perombakan besar-besaran pada struktur direksi di organisasi Anda. Sikap Anda menghadapi perubahan ini adalah...",
+    "opsi": {
+      "A": "Memilih bersikap pasif karena merasa hanya sebagai staf level bawah",
+      "B": "Menganggap perubahan tersebut sebagai siklus biasa yang tidak berpengaruh",
+      "C": "Berusaha menonjolkan diri agar dilirik oleh jajaran direksi yang baru",
+      "D": "Segera membangun kedekatan personal dengan pimpinan-pimpinan baru",
+      "E": "Meyakini bahwa perombakan tersebut merupakan strategi penting demi kemajuan bersama"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Adaptasi Perubahan Organisasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Anda dimutasikan ke divisi baru di mana Anda tidak memiliki kenalan sama sekali. Tindakan awal yang Anda lakukan adalah...",
+    "opsi": {
+      "A": "Langsung fokus pada tugas individu tanpa perlu bersosialisasi",
+      "B": "Mengajukan keberatan atas mutasi tersebut kepada pimpinan",
+      "C": "Menunjukkan ketidaksenangan melalui performa kerja yang menurun",
+      "D": "Berinisiatif untuk segera mengenal rekan baru demi suasana kerja yang kondusif",
+      "E": "Menjalani mutasi tersebut sambil bersiap mengajukan pindah kembali"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Setiap orang memiliki definisi 'baik' yang berbeda. Menurut standar perilaku Anda, seseorang dikatakan baik apabila ia...",
+    "opsi": {
+      "A": "Dikenal sebagai orang yang selalu menepati setiap janji yang dibuat",
+      "B": "Memiliki kerelaan tinggi untuk membantu kesulitan orang lain",
+      "C": "Mampu memberikan maaf yang tulus atas kesalahan orang lain",
+      "D": "Dapat menjaga diri untuk tidak melakukan tindakan yang merugikan",
+      "E": "Memiliki integritas tinggi dalam mengemban amanah yang dipercayakan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Karakter Integritas",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Anda bekerja di bawah pimpinan yang sangat otoriter dan kurang disukai oleh mayoritas staf. Bagaimana Anda menyikapinya?",
+    "opsi": {
+      "A": "Menggalang opini rekan kerja untuk melakukan aksi protes massal",
+      "B": "Bekerja secara mekanis tanpa peduli pada gaya kepemimpinan atasan",
+      "C": "Menyampaikan surat pengaduan resmi mengenai perilaku pimpinan",
+      "D": "Berusaha melakukan dialog dengan pimpinan untuk menjelaskan aspirasi staf",
+      "E": "Menghasut rekan-rekan untuk mengabaikan instruksi atasan tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Komunikasi Vertikal",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Saat menjalankan tugas yang menjadi tanggung jawab Anda, sejauh mana kemandirian Anda dalam mengambil keputusan?",
+    "opsi": {
+      "A": "Selalu menunggu arahan spesifik dari atasan sebelum bertindak",
+      "B": "Merasa takut melakukan kesalahan sehingga tidak berani memutuskan sendiri",
+      "C": "Berani mengambil keputusan penuh karena itu adalah wewenang saya",
+      "D": "Meminta pertimbangan rekan yang lebih senior untuk setiap keputusan kecil",
+      "E": "Tetap berkonsultasi dengan atasan jika keputusan tersebut di luar wewenang formal"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Kemandirian Pengambilan Keputusan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Seorang rekan kerja terus-menerus membuat kegaduhan saat Anda sedang memimpin sebuah rapat formal. Tindakan Anda adalah...",
+    "opsi": {
+      "A": "Memberikan teguran keras secara emosional di depan seluruh peserta",
+      "B": "Meminta rekan tersebut secara persuasif untuk menjaga ketertiban",
+      "C": "Menunjukkan kemarahan dengan meninggalkan ruangan rapat seketika",
+      "D": "Meminta petugas keamanan untuk mengeluarkan rekan tersebut dari rapat",
+      "E": "Mengabaikan kegaduhan tersebut dan terus melanjutkan agenda rapat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Manajemen Rapat dan Konflik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Istri rekan kerja Anda melahirkan, namun kondisi keuangan Anda saat ini tidak memungkinkan untuk membeli kado. Langkah yang Anda ambil adalah...",
+    "opsi": {
+      "A": "Menunda kunjungan sampai Anda memiliki cukup dana untuk membawa kado",
+      "B": "Tetap berkunjung untuk memberikan ucapan selamat meski tanpa buah tangan",
+      "C": "Berkunjung segera untuk bersimpati dan berjanji membawakan kado di lain hari",
+      "D": "Memutuskan untuk tidak berkunjung sama sekali untuk menghindari rasa malu",
+      "E": "Memaksakan diri meminjam uang kepada orang lain demi membeli kado"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Empati Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "soal": "Terjadi pergantian pimpinan kantor di mana Anda memiliki kedekatan personal dengan pimpinan yang lama. Bagaimana cara Anda beradaptasi?",
+    "opsi": {
+      "A": "Berusaha keras untuk segera menjalin kedekatan personal dengan pimpinan baru",
+      "B": "Menjaga jarak dengan pimpinan baru karena kesetiaan pada pimpinan lama",
+      "C": "Menunjukkan penurunan semangat kerja sebagai bentuk rasa kehilangan",
+      "D": "Segera menyesuaikan diri dengan ritme dan standar kerja yang ditetapkan pimpinan baru",
+      "E": "Tetap bersikap netral dan tidak terpengaruh oleh dinamika pergantian jabatan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Kemampuan Adaptasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "soal": "Kepuasan dalam bekerja bagi Anda tercapai apabila lingkungan kerja memenuhi kriteria...",
+    "opsi": {
+      "A": "Terciptanya kondisi lingkungan yang sangat kondusif dan stabil",
+      "B": "Adanya apresiasi atau penghargaan atas setiap prestasi yang diraih",
+      "C": "Memiliki rekan kerja yang sangat suportif dan bisa diajak bekerja sama",
+      "D": "Memiliki pimpinan yang mampu memahami kondisi pribadi bawahannya",
+      "E": "Memperoleh tingkat penghasilan atau gaji yang sangat besar"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Motivasi Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "soal": "Atasan memberikan tugas tambahan yang cukup berat di luar beban kerja harian Anda. Respons Anda adalah...",
+    "opsi": {
+      "A": "Menolak tugas tersebut secara terbuka karena merasa sudah terlalu sibuk",
+      "B": "Menerima tugas tersebut dengan perasaan terpaksa dan mengeluh",
+      "C": "Meminta waktu tambahan untuk mempertimbangkan kesanggupan Anda",
+      "D": "Merasa tertantang untuk menunjukkan kemampuan terbaik dalam menyelesaikannya",
+      "E": "Menerima tugas tersebut namun mendelegasikan pengerjaannya kepada bawahan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bela Negara",
+      "topik": "Semangat Berprestasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      }
+    }
+  },
+  {
+    "soal": "Saat meraih keberhasilan dalam karir, hal manakah yang menurut Anda menjadi faktor penentu utama?",
+    "opsi": {
+      "A": "Keberanian untuk tidak pernah menyerah setiap kali menghadapi kegagalan",
+      "B": "Faktor keberuntungan yang berpihak pada momentum yang tepat",
+      "C": "Kesediaan untuk mengambil risiko besar dalam setiap keputusan",
+      "D": "Dukungan lingkungan dan jejaring kerja yang sangat membantu",
+      "E": "Ketelitian dalam memilih langkah kerja yang minim risiko"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Ketahanan Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      }
+    }
+  },
+  {
+    "soal": "Ketika Anda sedang menghadapi permasalahan yang berat, kecenderungan perilaku Anda adalah...",
+    "opsi": {
+      "A": "Menjadi lesu dan kehilangan semangat untuk beraktivitas",
+      "B": "Menjadi lebih sensitif dan mudah tersinggung oleh orang lain",
+      "C": "Mencari teman kepercayaan untuk berbagi cerita dan beban pikiran",
+      "D": "Mengalami kebingungan dan kesedihan yang mendalam",
+      "E": "Tetap bersikap tenang dan beraktivitas normal seperti biasa"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Anda diperintahkan lembur secara mendadak oleh atasan, namun Anda sudah berjanji mengantar anak ke acara ulang tahun temannya. Langkah terbaik Anda adalah...",
+    "opsi": {
+      "A": "Menolak mentah-mentah perintah lembur tersebut demi janji pada keluarga",
+      "B": "Menerima tugas lembur dan membatalkan janji dengan anak melalui penjelasan baik",
+      "C": "Menyarankan atasan untuk memberikan tugas lembur kepada rekan lain saja",
+      "D": "Menerima tugas lembur namun diam-diam meminta rekan lain mengerjakannya",
+      "E": "Menerima tugas, meminta izin mengantar anak sebentar, lalu kembali bekerja"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bela Negara",
+      "topik": "Work-Life Balance dan Tanggung Jawab",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "soal": "Setelah menerima penghargaan bergengsi atas kinerja Anda, tindakan yang Anda lakukan untuk organisasi adalah...",
+    "opsi": {
+      "A": "Menunjukkan penghargaan tersebut kepada seluruh rekan kantor sebagai motivasi diri",
+      "B": "Tetap bekerja seperti biasa tanpa perubahan sikap yang menonjol",
+      "C": "Bekerja lebih giat semata-mata agar mendapatkan penghargaan yang sama lagi",
+      "D": "Meningkatkan kinerja serta berusaha memotivasi rekan lain untuk lebih giat",
+      "E": "Meningkatkan kualitas hasil kerja sebagai bentuk tanggung jawab atas kepercayaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Manajemen Prestasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  }
+]

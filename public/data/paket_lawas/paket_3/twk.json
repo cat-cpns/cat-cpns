@@ -1,0 +1,512 @@
+[
+  {
+    "gambar": "",
+    "soal": "Sebagai ideologi terbuka, maka pancasila sebaiknya ...",
+    "opsi": {
+      "A": "Disesuaikan dengan ideologi lain",
+      "B": "Dipadukan dengan ideologi lain",
+      "C": "Dibuatkan penafsiran resmi",
+      "D": "Ditafsirkan ulang",
+      "E": "Dikontraskan dengan ideologi lain"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pancasila sebagai Ideologi Terbuka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di dalam ideologi terdapat tiga unsur esensial, salah satunya adalah bahwa setiap ideologi selalu memuat adanya gagasan-gagasan vital yang sudah diyakini kebenarannya untuk dijadikan dasar dan arah serta bagi tercapainya tujuan yang telah ditentukan. Unsur ini disebut ...",
+    "opsi": {
+      "A": "Keyakinan",
+      "B": "Mitos",
+      "C": "Loyalitas",
+      "D": "Doktrin",
+      "E": "Cita-cita"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Unsur Esensial Ideologi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pancasila adalah sikap mental dan tingkah laku bangsa Indonesia yang mempunyai ciri khas, merupakan kedudukan pancasila sebagai …",
+    "opsi": {
+      "A": "Dasar Negara",
+      "B": "Ideologi bangsa",
+      "C": "Cita-cita dan tujuan bangsa Indonesia",
+      "D": "Way of life",
+      "E": "Kepribadian Bangsa Indonesia"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kedudukan Pancasila",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lambang diyakini sebagai salah satu pendorong keberhasilan suatu cita-cita. Padi dan kapas pada burung Garuda melambangkan ...",
+    "opsi": {
+      "A": "Ketuhanan Yang Maha Esa",
+      "B": "Kemanusiaan yang adil dan beradab",
+      "C": "Persatuan Indonesia",
+      "D": "Kerakyatan yang dipimpin oleh hikmah kebijaksanaan dalam permusyawaratan/perwakilan",
+      "E": "Keadilan sosial bagi seluruh rakyat Indonesia"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lambang Sila Pancasila",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hari Kesaktian Pancasila diperingati setiap tanggal …",
+    "opsi": {
+      "A": "1 Juni",
+      "B": "22 Juni",
+      "C": "30 September",
+      "D": "1 Oktober",
+      "E": "10 November"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hari Bersejarah Pancasila",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "UUD 1945 sebelum diamandemen menegaskan bahwa kedaulatan diatur di tangan rakyat dan dilakukan sepenuhnya oleh ...",
+    "opsi": {
+      "A": "MPR",
+      "B": "DPR",
+      "C": "Presiden",
+      "D": "MA",
+      "E": "Perdana Menteri"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Kedaulatan Rakyat UUD 1945",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "UUD 1945 merupakan konstitusi pertama negara Republik Indonesia yang berlaku mulai tanggal ...",
+    "opsi": {
+      "A": "17 Agustus 1945 – 17 Agustus 1948",
+      "B": "17 Agustus 1945 – 17 Agustus 1950",
+      "C": "18 Agustus 1945 – 27 Desember 1949",
+      "D": "17 Agustus 1945 – 17 Agustus 1949",
+      "E": "20 Agustus 1945 – 17 Agustus 1949"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Berlakunya UUD 1945",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Alasan kembalinya pada UUD 1945 adalah bahwa UUD 1945 dianggap sebagai ...",
+    "opsi": {
+      "A": "Konstitusi pertama yang berlaku",
+      "B": "Warisan nenek moyang",
+      "C": "Konstitusi yang dianggap mampu menjaga kesatuan dan persatuan bangsa",
+      "D": "Konstitusi yang paling baik saat ini",
+      "E": "Konstitusi yang cocok untuk bangsa indonesia"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Fungsi Konstitusi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tujuan perubahan UUD 1945 yaitu menyempurnakan aturan dasar mengenai jaminan dan perlindungan HAM agar sesuai dengan perkembangan paham HAM dan peradaban umat manusia yang merupakan syarat bagi suatu negara hukum yang tercantum dalam ...",
+    "opsi": {
+      "A": "Hukum Internasional",
+      "B": "UUD 1945",
+      "C": "Kitab Undang-Undang Hukum Pidana",
+      "D": "Perjanjian Internasional",
+      "E": "Pancasila"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Mekanisme Perubahan Konstitusi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Terbentuknya negara melalui adanya kelebihan dan dominasi seseorang atas orang lain, pemahaman itu merupakan intisari dari ...",
+    "opsi": {
+      "A": "Teori perjanjian",
+      "B": "Teori pemerintahan",
+      "C": "Teori politik",
+      "D": "Teori yuridis",
+      "E": "Teori kekuasaan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Teori Terbentuknya Negara",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Suatu negara merdeka dan berdaulat yang memiliki kekuasaan asli para pemerintah pusat, negara tersebut berbentuk ...",
+    "opsi": {
+      "A": "Serikat",
+      "B": "Dominion",
+      "C": "Kesatuan",
+      "D": "Protektorat",
+      "E": "Uni"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Bentuk Negara",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tokoh yang mengusulkan agar yang menandatangani naskah proklamasi cukup Soekarno dan Hatta atas nama bangsa Indonesia adalah ...",
+    "opsi": {
+      "A": "B.M. Diah",
+      "B": "Ahmad Subardjo",
+      "C": "Chairul Saleh",
+      "D": "Sukarni",
+      "E": "Sayuti Melik"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kemerdekaan Indonesia",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Untuk mengenang peristiwa Rengasdengklok tepatnya di markas bekas kompi Peta, dibangun ...",
+    "opsi": {
+      "A": "Gedung Rengasdengklok",
+      "B": "Perpustakaan Rengasdengklok",
+      "C": "Monumen Rengasdengklok",
+      "D": "Sekolah Rengasdengklok",
+      "E": "Taman Rengasdengklok"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kemerdekaan Indonesia",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Negara merupakan organisasi kekuasaan yang terdiri dari bermacam-macam suku bangsa, oleh karena itu harus ...",
+    "opsi": {
+      "A": "Memberikan pelayanan terbaik",
+      "B": "Memperhatikan kesempatan berusaha",
+      "C": "Memajukan kesejahteraan umum",
+      "D": "Mengutamakan pembangunan ekonomi",
+      "E": "Melestarikan kehidupan setiap suku"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Wawasan Nusantara",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di Indonesia dikenal dengan adanya sistem kekerabatan patrilineal dan matrilineal. Suku yang menganut sistem kekerabatan matrilineal adalah ...",
+    "opsi": {
+      "A": "Batak",
+      "B": "Rejang",
+      "C": "Gayo",
+      "D": "Bali",
+      "E": "Minangkabau"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Identitas Budaya Daerah",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sumpah pemuda merupakan titik balik pemuda Indonesia untuk bersatu demi mewujudkan Indonesia merdeka. Yang membacakan sumpah pemuda adalah ...",
+    "opsi": {
+      "A": "Amir Syafrudin",
+      "B": "Moh. Yamin",
+      "C": "Sugondo Joyopuspito",
+      "D": "Djoko Marsaid",
+      "E": "Rohjani"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Pergerakan Nasional",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penanaman modal asing yang diterapkan pemerintah kolonial belanda ternyata mampu membawa perubahan sosial dalam masyarakat Indonesia, yaitu ...",
+    "opsi": {
+      "A": "Timbulnya golongan buruh dan pengusaha",
+      "B": "Masyarakat Indonesia mulai mengenal sistem uang",
+      "C": "Tumbuhnya golongan terpelajar",
+      "D": "Terjadinya pengambilalihan tanah pedesaan",
+      "E": "Taraf hidup dan tingkat sosial ekonomi masyarakat meningkat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kolonialisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Yang bukan merupakan Tugas MPR sebelum dilakukan amandemen adalah …",
+    "opsi": {
+      "A": "Menetapan GBHN",
+      "B": "Menetapkan dan mengubah UUD",
+      "C": "Melantik Presiden dan Wakilnya",
+      "D": "Memilih Presiden dan Wakilnya",
+      "E": "Pelaksanaan kedaulatan rakyat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lembaga Negara - MPR",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sistem pemerintahan menurut UUD 1945 menegaskan bahwa ...",
+    "opsi": {
+      "A": "Kekuasaan kepala negara tak terbatas",
+      "B": "Kekuasaan kepala negara perlu dibatasi",
+      "C": "Kekuasaan kepala negara sangat terbatas",
+      "D": "Kekuasaan kepala negara seumur hidup",
+      "E": "Kekuasaan kepala negara tidak tak terbatas"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemerintahan",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dengan adanya prinsip otonomi seluas-luasnya, daerah diberi kewenangan mengatur urusan pemerintahannya sendiri, kecuali di bidang…",
+    "opsi": {
+      "A": "Agama",
+      "B": "Perekonomian",
+      "C": "Wilayah",
+      "D": "Sosial Masyarakat",
+      "E": "SDA"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Otonomi Daerah",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pada hakikatnya setiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan. Aturan dasar ini tercantum dalam UUD 1945...",
+    "opsi": {
+      "A": "Bab X Pasal 27 (1)",
+      "B": "Bab X Pasal 27 (2)",
+      "C": "Bab X Pasal 28 (1)",
+      "D": "Bab XII Pasal 30 (1)",
+      "E": "Bab XII Pasal 30 (2)"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hak dan Kewajiban Warga Negara",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hukum yang positif adalah hukum yang ...",
+    "opsi": {
+      "A": "Mengatur tata cara melaksanakan dan mempertahankan hukum",
+      "B": "Berisi perintah dan larangan",
+      "C": "Hanya berlaku pada masyarakat tertentu",
+      "D": "Berlaku sekarang",
+      "E": "Berlaku di masa mendatang"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Hukum Administrasi Negara",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menurut aturan yang tercantum dalam UUD 1945, kedaulatan rakyat adalah di tangan rakyat dan dilakukan sepenuhnya oleh MPR yang anggotanya terdiri dari unsur-unsur kecuali...",
+    "opsi": {
+      "A": "Utusan daerah",
+      "B": "Utusan golongan",
+      "C": "Utusan partai politik",
+      "D": "Utusan TNI",
+      "E": "Utusan pemerintah"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Lembaga Negara - MPR",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Setiap negara memiliki sifat tidak tetap dan harus mengalami perubahan. Oleh karena itu, harus dikembangkan pola pemerintahan yang relatif tahan terhadap gejolak yang akan datang. Hal ini disebut juga ...",
+    "opsi": {
+      "A": "Kompleksitas",
+      "B": "Keragaman",
+      "C": "Integritas",
+      "D": "Dinamika",
+      "E": "Pluralitas"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Dinamika Ketatanegaraan",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Demokrasi adalah pemerintahan yang berasal dari rakyat, dilakukan oleh rakyat, dan untuk kepentingan rakyat sehingga kedaulatan berada di tangan rakyat. Kedaulatan rakyat sepenuhnya dilakukan oleh ....",
+    "opsi": {
+      "A": "DPR dan MPR",
+      "B": "DPA dan BPK",
+      "C": "Presiden",
+      "D": "DPR",
+      "E": "MPR"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Macam-macam Demokrasi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Salah satu Negara dibawah yang masih menganut system demokrasi parlementer hingga saat ini adalah …",
+    "opsi": {
+      "A": "Inggris",
+      "B": "Amerika",
+      "C": "Belgia",
+      "D": "Argentina",
+      "E": "China"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemerintahan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Masuknya pengaruh Hindu pertama kali dibuktikan dengan adanya penemuan prasasti dari kerajaan...",
+    "opsi": {
+      "A": "Kutai",
+      "B": "Sriwijaya",
+      "C": "Tarumanegara",
+      "D": "Mataram Hindu",
+      "E": "Majapahit"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Nusantara",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Gubernur VOC yang memaksa dan memerintahkan rakyat untuk membuat jalan raya Anyer – Panarukan adalah …",
+    "opsi": {
+      "A": "Raffles",
+      "B": "Pieter Both",
+      "C": "Van den Bosch",
+      "D": "Daendels",
+      "E": "Van der Capllen"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Kolonialisme",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pada abad pertengahan (6-15 M) kehidupan sosial dan spiritual masyarakat barat dikuasai oleh seorang …",
+    "opsi": {
+      "A": "Paus",
+      "B": "Presiden",
+      "C": "Raja",
+      "D": "Misionaris",
+      "E": "Jenderal"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sejarah Dunia",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Upaya USA membendung luasnya komunisme di Asia Tenggara diwujudkan dalam membentuk ...",
+    "opsi": {
+      "A": "OAS",
+      "B": "CENTO",
+      "C": "ANZUS",
+      "D": "SEATO",
+      "E": "NATO"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Geopolitik Perang Dingin",
+      "jawaban_benar": "D"
+    }
+  }
+]

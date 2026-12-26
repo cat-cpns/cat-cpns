@@ -1,0 +1,1037 @@
+[
+  {
+    "gambar": "",
+    "soal": "Pimpinan kantor biasanya datangnya siang, memang sebagai pimpinan memiliki hak khusus terbebas dari absen. Mengenai hal ini saya ...",
+    "opsi": {
+      "A": "Menegurnya",
+      "B": "Memang sudah haknya sebagai pimpinan",
+      "C": "Cuek",
+      "D": "Normal saja",
+      "E": "Memberinya masukan agar datang lebih pagi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Disiplin dan Keteladanan Pimpinan",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil rapat kepegawaian yang saya ikuti menghasilkan beberapa keputusan penting yang bersifat rahasia. Beberapa teman bertanya tentang hasil rapat tersebut. Sikap saya ...",
+    "opsi": {
+      "A": "Tidak memberi tahu hasil rapat",
+      "B": "Menghindar dari teman kerja",
+      "C": "Memberitahu yang kurang penting saja",
+      "D": "Mengatakan hal lain yang tidak ada hubungannya dengan hasil rapat",
+      "E": "Memberitahu bila ada yang penting"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kerahasiaan Informasi",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda merupakan direktur pemasaran dari suatu produk. Sikap yang Anda ambil ketika banyak pesaing yang juga memasarkan produk yang sama adalah ...",
+    "opsi": {
+      "A": "Saya tetap memasarkan sama seperti biasa",
+      "B": "Tidak mau memasarkan dan ingin memasarkan barang baru",
+      "C": "Meminta petunjuk direksi sebaiknya bagaimana",
+      "D": "Tetap memasarkan produk dengan strategi yang baru",
+      "E": "Memasarkan produk dengan strategi baru sambil mengedepankan nilai lebih dari produk yang dipasarkan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Inovasi Strategi Pemasaran",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pimpinan rapat meminta ide dari semua peserta rapat yang sebagian besar adalah pejabat eselon. Anda hanya sebagai pelaksana biasa. Sebaiknya Anda ...",
+    "opsi": {
+      "A": "Diam saja karena hanya pimpinan yang berhak menyuarakan pendapat",
+      "B": "Memberikan ide ke pimpinan langsung agar disuarakan",
+      "C": "Memberikan ide apabila memiliki ide yang kemungkinan dapat membantu masalah yang ada",
+      "D": "Mengundurkan diri dari rapat karena tidak percaya diri",
+      "E": "Menulis ide kemudian memberikan ke pimpinan rapat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kontribusi dan Inisiatif dalam Rapat",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Setiap perlombaan yang Anda ikuti, Anda selalu ...",
+    "opsi": {
+      "A": "Berusaha sekuat tenaga agar menang",
+      "B": "Memberikan yang terbaik yang biasa Anda berikan",
+      "C": "Melakukan cara apa pun agar dapat menang",
+      "D": "Biasa saja karena hanya iseng",
+      "E": "Meminta bantuan teman untuk berlatih"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Semangat Kompetisi dan Etos Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Setiap pekerjaan berat yang Anda terima, Anda selalu mencoba mengerjakannya untuk melatih ...",
+    "opsi": {
+      "A": "Proses berpikir kreatif dan inovatif",
+      "B": "Rasa tanggung jawab",
+      "C": "Rasa loyal pada atasan",
+      "D": "Sebagai bahan menuju kesuksesan ke depan",
+      "E": "Berpikir cepat dan tepat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengembangan Diri dan Tanggung Jawab",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda dinilai lambat bekerja oleh atasan Anda. Reaksi yang akan Anda lakukan atas penilaian tersebut adalah ...",
+    "opsi": {
+      "A": "Meminta saran pada atasan bagaimana untuk memperbaiki performa kerja",
+      "B": "Menahan rasa malu karena mendapat teguran",
+      "C": "Meminta bantuan teman untuk memperbaiki performa",
+      "D": "Berusaha lembur untuk mengejar ketertinggalan",
+      "E": "Menerima penilaian tersebut dan berusaha memperbaiki performa kerja"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Respons terhadap Penilaian Kinerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda secara tidak sengaja melakukan kesalahan dalam suatu pekerjaan, lalu junior Anda membentak Anda. Maka sikap Anda ...",
+    "opsi": {
+      "A": "Tabah dan diam saja",
+      "B": "Diam sejenak kemudian meminta maaf",
+      "C": "Membentaknya kembali karena tidak sopan",
+      "D": "Biasa saja",
+      "E": "Melapor pada atasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri dan Profesionalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Resolusi Anda untuk tahun depan adalah ingin meningkatkan tingkat kepuasan pelanggan. Maka langkah yang Anda terapkan adalah ...",
+    "opsi": {
+      "A": "Meningkatkan kualitas produksi",
+      "B": "Memperluas jaringan pangsa pasar",
+      "C": "Meningkatkan jumlah produksi",
+      "D": "Meningkatkan kualitas sumber daya manusia",
+      "E": "Meningkatkan mutu dengan memperbaiki fasilitas pelayanan dan mempersingkat waktu pelayanan agar lebih efektif dan efisien"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Peningkatan Kepuasan Pelanggan",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Karena kesalahan Anda, banyak pelanggan yang beralih ke kompetitor. Cara Anda menanggulangi hal tersebut adalah ...",
+    "opsi": {
+      "A": "Mengevaluasi kesalahan tersebut kemudian mencari solusi terbaik",
+      "B": "Menarik simpati pelanggan dengan memberi potongan harga sebanyak-banyaknya",
+      "C": "Berusaha keras mencari pelanggan baru",
+      "D": "Menghubungi pelanggan lama dan memberinya hadiah",
+      "E": "Berusaha mengetahui kemampuan kompetitor dari segi kelebihan maupun kekurangan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pemulihan Kepercayaan Pelanggan",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Memperingati hari pelanggan, tempat Anda bekerja berencana memberikan reward kepada pelanggan. Konsep yang akan Anda berikan sebagai tim kreatif adalah ...",
+    "opsi": {
+      "A": "Buy one get one free untuk produk tertentu",
+      "B": "Potongan diskon 50% untuk produk tertentu",
+      "C": "Memberi potongan tertentu dengan syarat dan ketentuan yang berlaku",
+      "D": "Memberikan souvenir tanda terima kasih pada setiap pengunjung",
+      "E": "Memberikan voucher untuk pembelanjaan berikutnya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Kreativitas dalam Pelayanan Pelanggan",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saat Anda berada di bus, ada penumpang yang terlihat kebingungan. Reaksi Anda ketika itu ialah ...",
+    "opsi": {
+      "A": "Mencurigainya",
+      "B": "Sesekali meliriknya",
+      "C": "Menanyakan keadaannya",
+      "D": "Membiarkannya",
+      "E": "Segera pindah bangku"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Kepedulian Sosial dalam Pelayanan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Suatu waktu Anda diminta atasan secara mendadak untuk melaporkan hasil perkembangan pekerjaan yang dibebankan kepada Anda. Maka Anda akan ...",
+    "opsi": {
+      "A": "Panik",
+      "B": "Mencari alasan",
+      "C": "Semakin termotivasi untuk terus melaporkan perkembangan secara berkala",
+      "D": "Biasa saja",
+      "E": "Melaporkan perkembangan seadanya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Tanggung Jawab Pelaporan Kinerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam konteks penyaluran Program Makan Bergizi Gratis (MBG), sebagai petugas pelayanan publik yang menerima keluhan warga terkait kualitas makanan, Anda akan ...",
+    "opsi": {
+      "A": "Mengabaikan keluhan karena program sudah sesuai prosedur",
+      "B": "Mencatat keluhan dan meneruskannya ke pihak berwenang",
+      "C": "Meminta warga langsung menghubungi pusat",
+      "D": "Memberitahu warga bahwa keluhan tidak dapat diproses",
+      "E": "Mencatat keluhan, menindaklanjuti, dan memberikan umpan balik kepada warga dalam waktu tertentu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penanganan Keluhan dan Program MBG",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai ASN yang bertugas memberikan informasi terkait pencairan Gaji ke-13, ada warga yang menghubungi Anda di luar jam kerja. Sikap Anda ...",
+    "opsi": {
+      "A": "Mengabaikan karena bukan jam kerja",
+      "B": "Merespons singkat dan mengarahkan untuk menghubungi di jam kerja",
+      "C": "Membalas lengkap meski di luar jam kerja demi kepuasan warga",
+      "D": "Melaporkan ke atasan tentang adanya gangguan di luar jam kerja",
+      "E": "Menyarankan warga untuk mencari informasi sendiri di internet"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Informasi ASN",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda dipindahkan ke unit kerja yang beban kerjanya sangat sulit. Maka Anda akan ...",
+    "opsi": {
+      "A": "Mengajukan mutasi",
+      "B": "Melobi atasan untuk tidak dipindahkan",
+      "C": "Bekerja semampunya",
+      "D": "Mencoba memahami situasi pada pekerjaan baru dan mempelajari tugas baru dengan penuh keyakinan bahwa mampu mengerjakannya",
+      "E": "Memprotes keras keputusan tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Adaptasi dan Mobilitas Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda baru saja dipindahkan ke bidang lain di kantor Anda. Maka Anda akan ...",
+    "opsi": {
+      "A": "Merasa takut",
+      "B": "Merasa tidak pantas",
+      "C": "Segera mempelajari SOP-nya",
+      "D": "Menolaknya",
+      "E": "Biasa saja"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Adaptasi Jabatan Baru",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ketika ada penawaran beasiswa, maka Anda akan ...",
+    "opsi": {
+      "A": "Tidak tertarik",
+      "B": "Segera melengkapi persyaratannya",
+      "C": "Biasa saja",
+      "D": "Tidak ada waktu untuk sekolah lagi",
+      "E": "Membaca persyaratan yang ada, apabila sesuai maka segera mengurus keperluannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Pengembangan Kompetensi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diberi kesempatan untuk short course ke Belanda selama sebulan, tetapi nilai TOEFL Anda tidak mencukupi. Sikap Anda ...",
+    "opsi": {
+      "A": "Ikut tahun depan saja ketika nilai TOEFL naik",
+      "B": "Tidak ikut karena memang kurang pandai berbahasa Inggris",
+      "C": "Ikut tes TOEFL sekali lagi siapa tahu nilainya berubah",
+      "D": "Berusaha sekuat tenaga meningkatkan nilai TOEFL",
+      "E": "Segera meminta tambahan waktu ke pimpinan untuk memperbaiki nilai TOEFL"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Peningkatan Kompetensi Internasional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saya ditempatkan di bagian kepegawaian dan salah satu tugasnya adalah memberikan orientasi pada pegawai baru. Maka saya akan ...",
+    "opsi": {
+      "A": "Membagi tugas dan tanggung jawab yang harus dilakukan oleh rekan-rekan yang terlibat",
+      "B": "Mengarahkan rekan-rekan untuk turut terlibat dalam kegiatan tersebut",
+      "C": "Menunggu hingga atasan memberikan perintah apa yang mesti dilakukan",
+      "D": "Menyibukkan diri dengan pekerjaan lain agar tidak repot",
+      "E": "Berdiam diri saja sebab jika ada yang butuh bantuan, mereka akan menghubungi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Inisiatif dalam Pelaksanaan Tugas",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam menyusun program kerja tim Anda, biasanya Anda sering ...",
+    "opsi": {
+      "A": "Melakukannya dengan beberapa orang dalam tim saja",
+      "B": "Melakukannya dengan melibatkan aspirasi dari semua anggota tim",
+      "C": "Melakukan sendiri saja",
+      "D": "Menyerahkannya kepada atasan saja",
+      "E": "Ikut kesepakatan teman-teman saja"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Kolaborasi dan Perencanaan Tim",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saat Anda berada dalam kondisi yang rumit dan penuh tekanan, biasanya Anda ...",
+    "opsi": {
+      "A": "Stres",
+      "B": "Mengambil pelajaran dari setiap peristiwa",
+      "C": "Berusaha bijak",
+      "D": "Menenangkan diri sejenak",
+      "E": "Tenang dan tetap fokus mencari solusi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Manajemen Tekanan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda berada dalam satu tim kerja yang sebagian besar anggotanya sangat sibuk. Maka Anda akan ...",
+    "opsi": {
+      "A": "Mencoba mengetahui jadwal masing-masing agar semua dapat meluangkan waktu untuk rapat kerja",
+      "B": "Mulai mengajak mereka bekerja ketika mereka tidak sibuk lagi",
+      "C": "Mulai mengajak mereka bekerja ketika tenggat waktu hampir tiba",
+      "D": "Cuek saja yang penting saya menyelesaikan tugas saya",
+      "E": "Menasehati rekan-rekan yang terlalu sibuk"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Koordinasi Tim",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "HUT Republik Indonesia merupakan hari yang tepat untuk mengenang jasa para pahlawan. Sebagai pegawai di kantor, maka Anda akan ...",
+    "opsi": {
+      "A": "Menikmati liburan di rumah",
+      "B": "Ikut upacara bendera",
+      "C": "Mengajak rekan-rekan sekantor untuk mengadakan acara peringatan HUT RI",
+      "D": "Menyarankan kepada atasan untuk mendekorasi ruangan",
+      "E": "Mengajak rekan sekantor untuk berlibur"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Nasionalisme dan Peringatan Hari Besar",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di kantor akan diadakan pengajian pekanan selama waktu istirahat siang, maka Anda akan ...",
+    "opsi": {
+      "A": "Makan di kantin saja",
+      "B": "Mengajak rekan-rekan sekantor untuk berpartisipasi dalam acara tersebut",
+      "C": "Pulang ke rumah",
+      "D": "Tidur siang karena sangat lelah",
+      "E": "Izin tidak ikut pengajian karena masih ada pekerjaan yang harus diselesaikan segera"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Partisipasi Sosial dan Toleransi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sahabat Anda ingin meminjam uang dengan jumlah yang besar, sedangkan saat itu Anda tidak memilikinya. Maka yang akan Anda lakukan untuk sahabat Anda adalah ...",
+    "opsi": {
+      "A": "Mengatakan padanya bahwa tidak memiliki uang tersebut",
+      "B": "Membantunya dengan uang yang Anda miliki seadanya",
+      "C": "Membantunya dengan menanyakan kepada teman lain yang memiliki uang",
+      "D": "Menyarankan agar meminjam uang di bank",
+      "E": "Menggadaikan emas untuk membantunya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Kepedulian dan Solidaritas Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Orang yang lembur menurut Anda ...",
+    "opsi": {
+      "A": "Banyak pekerjaan",
+      "B": "Suka menunda pekerjaan",
+      "C": "Tidak punya kehidupan luar",
+      "D": "Pekerja keras",
+      "E": "Terlalu loyal pada pekerjaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Persepsi Sosial terhadap Etos Kerja",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Karena jalanan macet, Anda memutuskan naik ojek. Saat perjalanan, tiba-tiba ban ojek kempes. Maka yang akan Anda lakukan adalah ...",
+    "opsi": {
+      "A": "Langsung naik transportasi lain",
+      "B": "Membayar separuh dari ongkos yang disepakati",
+      "C": "Memarahi tukang ojek",
+      "D": "Menunggunya menambal ban dan tetap minta diantarkan ke tempat tujuan",
+      "E": "Tetap membayar ojek tersebut lalu segera mengganti transportasi lain"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Keadilan dan Etika Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam konteks integrasi sosial budaya, pemerintah memperkuat Koperasi Desa Merah Putih yang melibatkan berbagai suku dan latar belakang masyarakat. Sebagai ASN yang ditugaskan mendampingi koperasi tersebut, Anda menghadapi konflik antar anggota karena perbedaan suku. Sikap Anda ...",
+    "opsi": {
+      "A": "Memihak kelompok mayoritas agar konflik cepat selesai",
+      "B": "Melaporkan ke atasan dan menunggu arahan",
+      "C": "Memfasilitasi dialog dan mediasi antar pihak yang berkonflik dengan mengedepankan nilai persatuan",
+      "D": "Membiarkan mereka menyelesaikan sendiri",
+      "E": "Membubarkan pertemuan dan menjadwalkan ulang"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Mediasi Konflik Sosial Budaya",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Harga kebutuhan pangan melonjak naik akibat pelemahan nilai tukar rupiah, tetapi pendapatan Anda tetap. Maka yang Anda lakukan ...",
+    "opsi": {
+      "A": "Mengurangi jumlah konsumsi",
+      "B": "Mencoba mencari tambahan penghasilan",
+      "C": "Merencanakan ulang pembelanjaan agar tetap seimbang dengan pendapatan",
+      "D": "Tidak merubah apapun dengan anggapan harga akan kembali normal",
+      "E": "Mengganti barang yang bisa dibeli dengan yang lebih murah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Pengelolaan Keuangan Pribadi dalam Situasi Ekonomi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ketika berada di lift, tiba-tiba liftnya mati. Maka Anda akan ...",
+    "opsi": {
+      "A": "Menenangkan diri, kemudian meminta pertolongan",
+      "B": "Menenangkan orang lain di dalam lift",
+      "C": "Panik",
+      "D": "Ingin mati saja",
+      "E": "Hanya berdoa"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Pengendalian Emosi dalam Situasi Darurat",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah seorang penyanyi, suatu ketika sedang konser lalu mendapat kabar bahwa istri/suami mengalami kecelakaan. Maka Anda akan ...",
+    "opsi": {
+      "A": "Melanjutkan konser karena harus bersikap profesional",
+      "B": "Pura-pura tidak tahu",
+      "C": "Menanyakan kondisi terlebih dahulu dan memutuskan langkah terbaik",
+      "D": "Menyuruh saudara untuk mengurus",
+      "E": "Panik dan langsung meninggalkan panggung"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Pengambilan Keputusan dalam Situasi Kritis",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di media sosial Anda menemukan konten yang menyebarkan paham radikalisme dan ajakan kekerasan. Sikap Anda sebagai ASN adalah ...",
+    "opsi": {
+      "A": "Mengabaikan karena bukan urusan Anda",
+      "B": "Melaporkan konten tersebut ke platform dan pihak berwenang",
+      "C": "Membagikan konten tersebut agar lebih banyak yang tahu",
+      "D": "Mendiskusikannya dengan teman",
+      "E": "Memblokir akun tersebut saja"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Penanggulangan Konten Radikal di Media Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang rekan kerja Anda mulai sering absen dan terlihat terpengaruh paham yang menolak ideologi Pancasila. Sebagai teman dan ASN, Anda akan ...",
+    "opsi": {
+      "A": "Melaporkannya langsung ke BIN tanpa pendekatan personal",
+      "B": "Mengajaknya berdiskusi secara personal tentang nilai-nilai kebangsaan",
+      "C": "Membiarkan karena itu urusan pribadinya",
+      "D": "Membahasnya di grup kantor",
+      "E": "Mendekatinya dan jika perlu melaporkan ke atasan untuk mendapatkan pembinaan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Deteksi Dini dan Pencegahan Radikalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di lingkungan Anda terdapat kelompok yang mulai menyebarkan ujaran kebencian berbasis SARA menjelang pemilu daerah. Sikap Anda ...",
+    "opsi": {
+      "A": "Turut menyebarkan informasi bila sesuai keyakinan Anda",
+      "B": "Diam dan tidak terlibat",
+      "C": "Aktif mengklarifikasi dan menyebarkan informasi yang benar serta melaporkan ke pihak berwenang",
+      "D": "Menghindari lingkungan tersebut",
+      "E": "Meminta kelompok tersebut berhenti secara langsung seorang diri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Pencegahan Ujaran Kebencian dan SARA",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai ASN, Anda mendapati ada kelompok di komunitas Anda yang secara aktif merekrut anggota baru dengan janji imbalan finansial namun mewajibkan mereka meninggalkan keluarga. Sikap Anda ...",
+    "opsi": {
+      "A": "Bergabung jika imbalannya menarik",
+      "B": "Melaporkan aktivitas kelompok tersebut ke aparat keamanan",
+      "C": "Mengingatkan tetangga agar waspada",
+      "D": "Pindah dari lingkungan tersebut",
+      "E": "Mendekati kelompok tersebut untuk mengonfirmasi sebelum melaporkan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Kewaspadaan terhadap Rekrutmen Kelompok Ekstremis",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah seorang supir pribadi atasan. Saat mengantar atasan ke suatu tempat, tiba-tiba anak Anda sakit keras dan harus dibawa ke rumah sakit. Maka Anda akan ...",
+    "opsi": {
+      "A": "Mengantarkan atasan dulu kemudian meminta izin untuk mengantar anak",
+      "B": "Meminta izin atasan untuk mengantar anak",
+      "C": "Panik dan langsung berbalik",
+      "D": "Segera berbalik arah untuk mengurus anak tanpa memberi tahu atasan",
+      "E": "Meminta tetangga mengurus anak"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Keseimbangan Tanggung Jawab Kerja dan Keluarga",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai ASN yang bertanggung jawab atas sistem informasi kantor, Anda mendapati bahwa sistem absensi online sering error dan data tidak tersimpan. Langkah yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Membiarkan karena bukan sepenuhnya tanggung jawab Anda",
+      "B": "Melaporkan ke vendor tanpa mendokumentasikan masalahnya",
+      "C": "Mendokumentasikan error, melaporkan ke atasan dan vendor, serta menyiapkan solusi sementara",
+      "D": "Menggunakan absensi manual sementara tanpa melaporkan masalah sistem",
+      "E": "Menunggu vendor memperbaiki sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Pengelolaan Sistem Informasi dan E-Government",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam program Koperasi Desa Merah Putih, Anda ditugaskan untuk membantu digitalisasi pencatatan keuangan koperasi. Warga banyak yang belum melek teknologi. Pendekatan terbaik Anda adalah ...",
+    "opsi": {
+      "A": "Menggunakan aplikasi paling canggih agar hasilnya profesional",
+      "B": "Menolak tugas karena terlalu sulit",
+      "C": "Menggunakan aplikasi sederhana dan memberikan pelatihan bertahap kepada warga",
+      "D": "Menyerahkan sepenuhnya ke vendor teknologi",
+      "E": "Mencatat manual saja karena warga sudah terbiasa"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Digitalisasi Koperasi dan Literasi Digital",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menerima email dari pihak yang mengaku sebagai vendor resmi pemerintah yang meminta data login sistem kepegawaian untuk 'pembaruan sistem'. Sikap Anda ...",
+    "opsi": {
+      "A": "Memberikan data karena vendor resmi pasti bisa dipercaya",
+      "B": "Mengonfirmasi ke atasan dan divisi IT sebelum memberikan data apa pun",
+      "C": "Mengabaikan email tersebut",
+      "D": "Membalas email dan menanyakan tujuannya",
+      "E": "Memberikan data asalkan ada surat resmi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Keamanan Data dan Phishing",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda akan menerapkan sistem pelayanan publik berbasis digital untuk mempercepat pengurusan dokumen warga. Namun sebagian besar staf belum familiar dengan sistem baru. Anda akan ...",
+    "opsi": {
+      "A": "Menolak sistem baru karena membebani staf",
+      "B": "Menerima sistem baru tanpa memberikan pendampingan ke staf",
+      "C": "Mendorong pelatihan menyeluruh bagi staf dan memimpin implementasi secara bertahap",
+      "D": "Menyerahkan sepenuhnya ke bagian IT",
+      "E": "Membiarkan staf belajar sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Transformasi Digital Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam mendukung program ketahanan pangan nasional, pemerintah mendorong penggunaan teknologi pertanian presisi (precision farming) berbasis IoT dan data. Sebagai ASN penyuluh pertanian, Anda akan ...",
+    "opsi": {
+      "A": "Mengabaikan teknologi baru karena petani sudah punya cara sendiri",
+      "B": "Menerapkan teknologi tanpa mempertimbangkan kesiapan petani",
+      "C": "Mempelajari teknologi tersebut dan mensosialisasikannya secara adaptif sesuai kondisi lokal",
+      "D": "Menyerahkan kepada dinas pusat untuk menanganinya",
+      "E": "Memberikan pelatihan hanya kepada petani muda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Teknologi Pertanian dan Ketahanan Pangan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Data ASN di instansi Anda bocor ke publik akibat kelalaian teknis. Sebagai kepala bagian TIK, tindakan pertama yang Anda lakukan adalah ...",
+    "opsi": {
+      "A": "Menyembunyikan informasi untuk menghindari kepanikan",
+      "B": "Segera mengidentifikasi sumber kebocoran, mengamankan sistem, dan melaporkan kepada pimpinan serta pihak berwenang",
+      "C": "Menunggu ada laporan resmi sebelum bertindak",
+      "D": "Menyalahkan staf yang bertugas",
+      "E": "Membuat pengumuman publik tanpa investigasi terlebih dahulu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Manajemen Insiden Keamanan Data",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ketika jadwal penyaluran bansos diumumkan, banyak warga yang antre sejak subuh. Sebagai petugas distribusi, Anda melihat ada warga lansia yang tidak kebagian nomor antre karena datang terlambat. Anda akan ...",
+    "opsi": {
+      "A": "Mengikuti prosedur dan tidak memberikan prioritas kepada siapapun",
+      "B": "Memberikan nomor antre khusus untuk warga lansia dan disabilitas",
+      "C": "Menyuruh warga lansia datang lebih awal keesokan harinya",
+      "D": "Melapor ke atasan dan meminta kebijakan khusus",
+      "E": "Mengizinkan warga lansia masuk antrean lebih awal dengan tetap mencatat datanya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Prioritas Kelompok Rentan dalam Pelayanan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah ASN yang mengelola program Sekolah Rakyat di daerah terpencil. Terdapat hambatan berupa minimnya infrastruktur listrik dan internet. Solusi terbaik yang Anda usulkan adalah ...",
+    "opsi": {
+      "A": "Menunda program hingga infrastruktur tersedia",
+      "B": "Melaporkan ke pusat dan menunggu solusi dari atas",
+      "C": "Menggunakan metode pembelajaran offline dengan modul cetak dan guru terlatih sebagai solusi jangka pendek sambil mendorong perbaikan infrastruktur",
+      "D": "Memindahkan lokasi sekolah ke daerah yang sudah ada infrastrukturnya",
+      "E": "Meminta donasi dari pihak swasta untuk membangun infrastruktur"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Solusi Teknologi dalam Keterbatasan Infrastruktur",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  }
+]

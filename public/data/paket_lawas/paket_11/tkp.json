@@ -1,0 +1,1037 @@
+[
+  {
+    "gambar": "",
+    "soal": "Seorang warga mengajukan permohonan surat keterangan domisili namun persyaratannya tidak lengkap. Sikap Anda sebagai petugas pelayanan adalah ...",
+    "opsi": {
+      "A": "Menolak permohonan dan mempersilakan warga pergi",
+      "B": "Menerima permohonan dan mengabaikan kelengkapan dokumen",
+      "C": "Menjelaskan persyaratan yang kurang dan memberi waktu untuk melengkapi",
+      "D": "Mempersilakan warga menunggu hingga ada petugas senior",
+      "E": "Meminta warga kembali lain hari tanpa penjelasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penanganan Permohonan Tidak Lengkap",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Antrian di loket pelayanan sangat panjang dan ada warga lansia yang terlihat kelelahan. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Mengabaikan karena sudah ada sistem antrian",
+      "B": "Meminta warga lain untuk mengalah secara sukarela",
+      "C": "Menyediakan kursi dan memprioritaskan layanan untuk lansia sesuai prosedur",
+      "D": "Menyelesaikan antrian secara berurutan tanpa pengecualian",
+      "E": "Meminta atasan untuk menambah petugas loket"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Kelompok Rentan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Warga mengeluhkan proses perizinan yang memakan waktu lama dan berbelit-belit. Sebagai ASN, respons terbaik Anda adalah ...",
+    "opsi": {
+      "A": "Menjelaskan bahwa prosedur sudah sesuai aturan dan tidak bisa diubah",
+      "B": "Meminta warga bersabar karena banyak pengajuan yang harus diproses",
+      "C": "Mencatat keluhan dan menyampaikan ke pimpinan untuk evaluasi perbaikan SOP",
+      "D": "Menyalahkan warga karena tidak memahami prosedur yang berlaku",
+      "E": "Membantu mempercepat proses dengan cara informal"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penanganan Keluhan Warga",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan bahwa sistem informasi pelayanan di kantor Anda sudah usang dan sering menyebabkan kesalahan data. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Tetap menggunakan sistem lama karena sudah terbiasa",
+      "B": "Melaporkan permasalahan dan mengusulkan pembaruan sistem kepada pimpinan",
+      "C": "Menunggu pimpinan menyadari sendiri permasalahan tersebut",
+      "D": "Menggunakan sistem manual sebagai alternatif",
+      "E": "Meminta bantuan rekan kerja untuk mengatasi kesalahan satu per satu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Inovasi Layanan Digital",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warga marah-marah dan mengancam akan melapor ke media karena merasa dilayani tidak adil. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Balik mempertahankan diri dengan tegas",
+      "B": "Mempersilakan warga melapor ke mana pun",
+      "C": "Mendengarkan keluhan dengan tenang, meminta maaf jika ada kesalahan, dan menawarkan solusi",
+      "D": "Memanggil keamanan untuk mengamankan situasi",
+      "E": "Meminta atasan untuk menghadapi warga tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Penanganan Warga Komplain",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kantor Anda menerapkan sistem antrian online namun banyak warga yang tidak bisa menggunakannya karena kurang melek digital. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Menyarankan warga untuk belajar menggunakan teknologi sendiri",
+      "B": "Hanya melayani yang menggunakan sistem online sesuai ketentuan",
+      "C": "Menyediakan bantuan pendampingan bagi warga yang belum melek digital",
+      "D": "Melaporkan ke pimpinan agar sistem online dihapus",
+      "E": "Mengabaikan masalah karena sudah ada panduan yang tersedia"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Inklusi Digital dalam Pelayanan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Atasan meminta Anda menyelesaikan pekerjaan tambahan di luar tugas pokok tanpa kompensasi. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menolak tegas karena bukan tugas Anda",
+      "B": "Menerima dan menyelesaikan dengan penuh tanggung jawab demi kemajuan organisasi",
+      "C": "Menerima tetapi mengerjakan dengan setengah hati",
+      "D": "Meminta kompensasi terlebih dahulu sebelum mengerjakan",
+      "E": "Mendelegasikan ke rekan kerja lain diam-diam"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Dedikasi dan Tanggung Jawab",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mengetahui bahwa rekan kerja Anda memberikan pelayanan berbeda kepada warga berdasarkan kedekatan hubungan. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Membiarkan karena bukan urusan Anda",
+      "B": "Menegur rekan secara langsung dan pribadi tentang pentingnya pelayanan yang adil",
+      "C": "Melaporkan langsung ke KPK",
+      "D": "Membicarakannya dengan rekan kerja lain",
+      "E": "Mengikuti cara yang sama agar tidak dianggap berbeda"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Keadilan dalam Pelayanan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diberi target kinerja yang sangat tinggi oleh pimpinan namun sumber daya yang tersedia sangat terbatas. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menerima target dan mencari cara kreatif untuk mencapainya dengan sumber daya yang ada",
+      "B": "Menolak target karena tidak realistis",
+      "C": "Menerima target tetapi tidak berusaha maksimal",
+      "D": "Meminta perpanjangan waktu tanpa solusi konkret",
+      "E": "Menyalahkan pimpinan atas ketidaksesuaian target dan sumber daya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pencapaian Target Kinerja",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menyelesaikan pekerjaan lebih cepat dari jadwal yang ditetapkan. Apa yang Anda lakukan dengan waktu yang tersisa?",
+    "opsi": {
+      "A": "Beristirahat karena sudah menyelesaikan tugas",
+      "B": "Menggunakan waktu untuk belajar hal baru yang relevan dengan pekerjaan",
+      "C": "Membantu rekan kerja yang masih memiliki banyak pekerjaan",
+      "D": "Mengisi dengan kegiatan pribadi yang tidak terkait pekerjaan",
+      "E": "Menawarkan diri kepada atasan untuk pekerjaan tambahan yang bermanfaat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Waktu dan Produktivitas",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekan kerja Anda mengkritik hasil pekerjaan Anda di depan banyak orang. Respons Anda adalah ...",
+    "opsi": {
+      "A": "Membalas kritik di depan umum",
+      "B": "Diam dan memendam perasaan",
+      "C": "Meminta penjelasan lebih lanjut secara pribadi dan memperbaiki kekurangan",
+      "D": "Mengabaikan kritik tersebut",
+      "E": "Melaporkan rekan kerja kepada atasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Menerima Kritik Konstruktif",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda harus mempresentasikan laporan kinerja unit kepada pimpinan tinggi. Data yang Anda miliki menunjukkan hasil yang kurang memuaskan. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menyampaikan data apa adanya disertai analisis penyebab dan rencana perbaikan",
+      "B": "Memanipulasi data agar terlihat lebih baik",
+      "C": "Menunda presentasi hingga ada perbaikan data",
+      "D": "Meminta rekan lain untuk mempresentasikan sebagai gantinya",
+      "E": "Menyampaikan data dengan meminimalkan informasi negatif"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Akuntabilitas dan Transparansi",
+      "skor_opsi": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan cara baru yang lebih efisien dalam menyelesaikan proses administrasi di kantor. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Menggunakan cara baru tersebut hanya untuk keperluan sendiri",
+      "B": "Mengusulkan cara baru tersebut secara resmi kepada atasan untuk dikaji dan diterapkan",
+      "C": "Menunggu ada kesempatan rapat untuk menyampaikan",
+      "D": "Menceritakan kepada rekan-rekan tanpa tindak lanjut formal",
+      "E": "Tidak melakukan apa-apa karena khawatir usulan ditolak"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Inovasi dalam Pekerjaan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta mengerjakan tugas yang berada di luar kompetensi Anda saat ini. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menolak karena tugas tidak sesuai kompetensi",
+      "B": "Menerima dan belajar dengan cepat sambil meminta bimbingan dari yang lebih ahli",
+      "C": "Pura-pura bisa dan mengerjakan seadanya",
+      "D": "Mendelegasikan kepada rekan yang lebih kompeten",
+      "E": "Meminta pelatihan terlebih dahulu sebelum mengerjakan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengembangan Kompetensi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang kolega meminta Anda menandatangani dokumen yang belum Anda baca lengkap karena mengejar deadline. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menandatangani karena percaya kepada kolega",
+      "B": "Membaca dokumen terlebih dahulu meski memerlukan waktu tambahan sebelum menandatangani",
+      "C": "Menolak menandatangani sama sekali",
+      "D": "Meminta ringkasan isi dokumen dari kolega tersebut",
+      "E": "Meminta atasan yang menandatangani sebagai gantinya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kehati-hatian dalam Administrasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendapatkan informasi bahwa akan ada mutasi ke daerah terpencil yang jauh dari keluarga. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menolak mutasi karena jauh dari keluarga",
+      "B": "Menerima mutasi sebagai bagian dari tanggung jawab sebagai ASN dan mendiskusikan rencana dengan keluarga",
+      "C": "Mencari cara agar mutasi dibatalkan dengan berbagai alasan",
+      "D": "Mengajukan permohonan mutasi ke tempat yang lebih dekat terlebih dahulu",
+      "E": "Meminta atasan untuk mempertimbangkan ulang keputusan mutasi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Dedikasi dan Pengabdian",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda baru saja dilantik sebagai kepala seksi dan mendapati bahwa beberapa pegawai yang lebih senior tidak menghormati Anda. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menggunakan kewenangan formal untuk menegakkan otoritas",
+      "B": "Mengajak diskusi dan membangun kepercayaan melalui kinerja dan kolaborasi",
+      "C": "Melaporkan sikap pegawai tersebut kepada atasan",
+      "D": "Membiarkan dan berharap situasi membaik sendiri",
+      "E": "Mendekati pegawai yang mendukung Anda untuk membentuk kubu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Kepemimpinan dan Manajemen Tim",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Atasan Anda memberikan instruksi yang menurut Anda kurang tepat secara teknis. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Mengikuti instruksi tanpa komentar",
+      "B": "Menolak instruksi secara terang-terangan di depan rekan kerja",
+      "C": "Menyampaikan pendapat dan data teknis kepada atasan secara sopan, kemudian mengikuti keputusan akhir atasan",
+      "D": "Mengerjakan sesuai cara Anda tanpa memberitahu atasan",
+      "E": "Meminta pendapat rekan kerja lain sebelum memutuskan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Hubungan dengan Atasan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mengetahui bahwa promosi jabatan yang Anda impikan diberikan kepada rekan yang menurut Anda kurang kompeten. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menerima keputusan dan terus meningkatkan kompetensi diri",
+      "B": "Mengajukan protes formal kepada pimpinan",
+      "C": "Merasa kecewa dan menurunkan kinerja",
+      "D": "Bergosip dengan rekan kerja tentang ketidakadilan tersebut",
+      "E": "Mengundurkan diri dari jabatan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Promosi dan Pengembangan Karier",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditunjuk sebagai koordinator proyek lintas unit yang melibatkan pegawai dari berbagai divisi. Langkah pertama yang Anda ambil adalah ...",
+    "opsi": {
+      "A": "Langsung membagi tugas kepada setiap anggota",
+      "B": "Mengadakan pertemuan awal untuk menyamakan visi, tujuan, dan pembagian peran",
+      "C": "Menyusun laporan kemajuan proyek terlebih dahulu",
+      "D": "Meminta atasan untuk menunjuk wakil koordinator",
+      "E": "Menunggu anggota tim berinisiatif sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Koordinasi Lintas Unit",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang bawahan Anda sering membuat kesalahan dalam tugasnya. Pendekatan Anda adalah ...",
+    "opsi": {
+      "A": "Menegur keras agar ia tidak mengulangi kesalahan",
+      "B": "Mengambil alih tugasnya agar lebih efisien",
+      "C": "Mengidentifikasi akar masalah dan memberikan bimbingan serta pelatihan yang sesuai",
+      "D": "Melaporkan bawahan kepada atasan",
+      "E": "Memberikan sanksi sesuai peraturan yang berlaku"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Pembinaan Bawahan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan bahwa ada prosedur kerja yang sudah tidak relevan dan menghambat efisiensi. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Tetap mengikuti prosedur lama karena sudah ditetapkan",
+      "B": "Mengabaikan prosedur tersebut secara diam-diam",
+      "C": "Mendokumentasikan masalah dan mengusulkan revisi prosedur melalui jalur formal",
+      "D": "Menunggu ada keluhan dari pimpinan baru kemudian mengusulkan perubahan",
+      "E": "Membahas dengan rekan kerja saja tanpa tindak lanjut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Perbaikan Prosedur Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta menjadi mentor bagi pegawai baru yang masih kurang pengalaman. Pendekatan Anda adalah ...",
+    "opsi": {
+      "A": "Memberikan semua pekerjaan tanpa bimbingan agar ia cepat belajar",
+      "B": "Menyusun rencana bimbingan terstruktur dan memberikan umpan balik secara berkala",
+      "C": "Meminta ia belajar sendiri dari manual pekerjaan",
+      "D": "Sesekali membantu jika ia bertanya",
+      "E": "Menyerahkan sepenuhnya kepada divisi HRD"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Mentoring Pegawai Baru",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sebuah forum diskusi, ada rekan yang memaksakan pendapatnya dan tidak mau mendengar pendapat orang lain. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Membalas dengan memaksakan pendapat Anda juga",
+      "B": "Diam dan membiarkan rekan tersebut mendominasi",
+      "C": "Menyampaikan dengan tenang bahwa setiap pendapat perlu didengar dan menawarkan solusi kompromi",
+      "D": "Menghentikan diskusi dan menunggu kesempatan lain",
+      "E": "Mengadu kepada pimpinan tentang sikap rekan tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jenjang Kerja",
+      "topik": "Manajemen Konflik Tim",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda bekerja di daerah yang memiliki tradisi lokal memberikan 'uang sirih' kepada tamu undangan. Rekan kerja Anda dari daerah berbeda merasa hal ini aneh. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Memaksa rekan untuk mengikuti tradisi tersebut",
+      "B": "Menjelaskan makna dan nilai budaya di balik tradisi tersebut dengan penuh rasa hormat",
+      "C": "Melarang tradisi karena dianggap tidak efisien",
+      "D": "Membiarkan rekan berpendapat negatif tanpa klarifikasi",
+      "E": "Menghapus tradisi agar tidak menimbulkan kesalahpahaman"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Penghargaan Budaya Lokal",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kantor Anda memiliki pegawai dari berbagai latar belakang agama. Menjelang hari raya salah satu agama, rekan yang merayakan membutuhkan izin. Sikap Anda sebagai rekan kerja adalah ...",
+    "opsi": {
+      "A": "Mempertanyakan mengapa perlu izin khusus",
+      "B": "Mendukung dan bahkan bersedia menutup kekosongan tugasnya jika perlu",
+      "C": "Mengabaikan karena itu urusan masing-masing",
+      "D": "Merasa tidak adil karena agama Anda tidak punya hari raya resmi",
+      "E": "Melaporkan ketidakhadiran tersebut sebagai pelanggaran"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Toleransi Beragama di Lingkungan Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditugaskan ke daerah terpencil yang memiliki budaya sangat berbeda dari daerah asal Anda. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Mencoba memahami dan menghormati budaya setempat sambil tetap mempertahankan identitas diri",
+      "B": "Menolak penugasan karena perbedaan budaya terlalu besar",
+      "C": "Memaksakan kebiasaan dari daerah asal kepada masyarakat setempat",
+      "D": "Bergaul minimal untuk menghindari kesalahpahaman budaya",
+      "E": "Hanya bergaul dengan sesama pegawai dari daerah yang sama"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Lintas Budaya",
+      "skor_opsi": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di lingkungan kerja Anda terdapat pegawai penyandang disabilitas. Sebagai rekan kerja, sikap Anda adalah ...",
+    "opsi": {
+      "A": "Mengabaikan dan memperlakukan sama persis seperti pegawai lain tanpa pertimbangan apapun",
+      "B": "Memberikan perlakuan istimewa yang berlebihan hingga membuat tidak nyaman",
+      "C": "Memperlakukan dengan penuh respek, menawarkan bantuan bila diperlukan, dan memastikan fasilitas aksesibel tersedia",
+      "D": "Menghindari berinteraksi untuk menghindari kesalahan",
+      "E": "Melaporkan kepada HRD agar ditempatkan di bagian terpisah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Inklusi Disabilitas di Tempat Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan konten di media sosial yang merendahkan salah satu suku tertentu dan mulai viral. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Meneruskan konten sebagai bahan diskusi",
+      "B": "Melaporkan konten tersebut sebagai ujaran kebencian dan tidak ikut menyebarkannya",
+      "C": "Mengabaikan karena bukan urusan Anda",
+      "D": "Mengomentari konten tersebut untuk menunjukkan ketidaksetujuan",
+      "E": "Berdiskusi di grup internal kantor tentang konten tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Penanganan Ujaran Kebencian Digital",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Teman kantor Anda dari suku berbeda mengalami diskriminasi dari rekan kerja lain. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Pura-pura tidak tahu agar tidak tersangkut masalah",
+      "B": "Membela dan melaporkan tindakan diskriminatif tersebut kepada atasan",
+      "C": "Menasihati teman Anda untuk bersabar",
+      "D": "Membicarakan hal tersebut dengan rekan lain",
+      "E": "Menyarankan teman Anda untuk mengadukannya sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Anti Diskriminasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Terdapat kebiasaan di kantor Anda untuk mencetak dokumen sebanyak-banyaknya sebagai arsip fisik meski sudah ada sistem digital. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Mengikuti kebiasaan yang sudah ada",
+      "B": "Mengusulkan transisi penuh ke arsip digital untuk efisiensi dan ramah lingkungan",
+      "C": "Hanya mencetak dokumen penting saja",
+      "D": "Meminta pimpinan untuk menetapkan kebijakan yang jelas",
+      "E": "Membuat laporan perbandingan biaya cetak vs digital untuk disampaikan ke pimpinan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Budaya Kerja Ramah Lingkungan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menerima email mencurigakan yang mengatasnamakan pimpinan dan meminta Anda mengirimkan data pegawai. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Segera mengirimkan data yang diminta",
+      "B": "Mengkonfirmasi langsung kepada pimpinan melalui saluran resmi sebelum mengirimkan data apapun",
+      "C": "Menghapus email dan mengabaikannya",
+      "D": "Memforward ke rekan kerja untuk dimintai pendapat",
+      "E": "Membalas email dengan meminta klarifikasi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Keamanan Siber dan Phishing",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendapati bahwa komputer kantor yang Anda gunakan terinfeksi malware. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Terus bekerja dan mengabaikan tanda infeksi",
+      "B": "Segera memutus koneksi jaringan dan melaporkan ke tim IT untuk penanganan",
+      "C": "Menginstal antivirus gratis dari internet untuk membersihkan sendiri",
+      "D": "Mematikan komputer dan menggunakan komputer rekan kerja",
+      "E": "Menunggu hingga masalah terasa lebih serius baru melapor"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Penanganan Insiden Keamanan Siber",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta pimpinan untuk membuat presentasi dengan data yang kompleks dalam waktu singkat. Pendekatan Anda menggunakan TIK adalah ...",
+    "opsi": {
+      "A": "Membuat presentasi sesederhana mungkin agar cepat selesai",
+      "B": "Menggunakan fitur visualisasi data (chart, grafik) untuk menyajikan data kompleks secara mudah dipahami",
+      "C": "Meminta bantuan rekan kerja untuk membuatkan",
+      "D": "Menyalin data mentah ke dalam slide tanpa pengolahan",
+      "E": "Meminta perpanjangan waktu kepada pimpinan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Pemanfaatan Teknologi untuk Produktivitas",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kantor Anda akan mengimplementasikan sistem e-government baru yang mengharuskan semua pegawai beralih dari sistem lama. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menolak karena merasa nyaman dengan sistem lama",
+      "B": "Aktif mengikuti pelatihan dan membantu rekan lain yang kesulitan beradaptasi",
+      "C": "Menunggu instruksi wajib sebelum mulai belajar sistem baru",
+      "D": "Menggunakan sistem baru hanya jika terpaksa",
+      "E": "Meminta agar sistem lama tetap tersedia sebagai alternatif"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Adaptasi Transformasi Digital",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan bahwa data kinerja yang disimpan di server kantor tidak terbackup secara rutin. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Membiarkan karena bukan tanggung jawab Anda",
+      "B": "Melaporkan kepada tim IT dan mengusulkan jadwal backup otomatis yang rutin",
+      "C": "Melakukan backup sendiri secara manual sesekali",
+      "D": "Menyimpan salinan data di komputer pribadi",
+      "E": "Menunggu kejadian kehilangan data sebelum melapor"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Manajemen Data dan Backup",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ingin menyampaikan informasi penting kepada masyarakat luas secara efisien. Media yang Anda pilih adalah ...",
+    "opsi": {
+      "A": "Hanya melalui papan pengumuman kantor",
+      "B": "Melalui multi-platform (website resmi, media sosial, dan surat pemberitahuan) untuk menjangkau semua segmen",
+      "C": "Melalui grup WhatsApp rekan kerja",
+      "D": "Hanya melalui media massa konvensional",
+      "E": "Melalui selebaran cetak yang disebarkan secara manual"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Komunikasi Digital untuk Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan konten di media sosial yang menyebarkan narasi bahwa pemerintah sedang melakukan kezaliman sistematis dan mengajak masyarakat untuk 'berjihad' melawannya. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Meneruskan konten untuk mendapat lebih banyak pendapat",
+      "B": "Mengabaikan karena bukan urusan Anda",
+      "C": "Melaporkan konten ke platform dan aparat berwenang serta tidak ikut menyebarkannya",
+      "D": "Mengomentari dengan argumen tandingan",
+      "E": "Berdiskusi dengan rekan kerja tentang kebenarannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Penanganan Konten Radikal Digital",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang rekan kerja Anda mulai menunjukkan perubahan sikap: sering absen, menutup diri, dan terlihat mengakses situs-situs radikal. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Mengabaikan karena itu urusan pribadi",
+      "B": "Melaporkan langsung ke polisi tanpa konfirmasi",
+      "C": "Mendekati dengan pendekatan personal dan melaporkan indikasi tersebut kepada atasan atau BNPT",
+      "D": "Membicarakan kepada rekan lain agar waspada",
+      "E": "Memutus hubungan pertemanan dengannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Deteksi Dini Radikalisasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diundang menghadiri kajian keagamaan yang pematerinya dikenal menyampaikan pandangan yang eksklusif dan memusuhi kelompok lain. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menghadiri karena ingin tahu langsung isi materi",
+      "B": "Menolak hadir dan mencari kajian alternatif yang lebih moderat dan inklusif",
+      "C": "Menghadiri tetapi tidak setuju dengan isinya",
+      "D": "Mengajak rekan-rekan untuk ramai-ramai menghadiri",
+      "E": "Mengunggah informasi kajian di media sosial"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Moderasi Beragama",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seseorang mendatangi Anda dan menyatakan bahwa demokrasi adalah sistem yang haram dan harus diganti. Respons Anda adalah ...",
+    "opsi": {
+      "A": "Setuju untuk menghindari konflik",
+      "B": "Menjelaskan bahwa Indonesia telah memilih demokrasi Pancasila yang sudah disepakati bersama dan sesuai nilai kebangsaan",
+      "C": "Mengabaikan pernyataan tersebut",
+      "D": "Berdebat panjang tentang sistem pemerintahan",
+      "E": "Segera melaporkan ke polisi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Penguatan Ideologi Pancasila",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di kantor Anda, ada sekelompok pegawai yang membentuk komunitas eksklusif berbasis ideologi tertentu dan mulai mempengaruhi kebijakan internal. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Bergabung agar tidak dianggap tidak solidaritas",
+      "B": "Melaporkan indikasi eksklusivisme dan potensi radikalisasi tersebut kepada pimpinan",
+      "C": "Mengabaikan karena tidak langsung berdampak pada pekerjaan Anda",
+      "D": "Membentuk kelompok tandingan",
+      "E": "Menegur anggota kelompok tersebut secara individual"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Pencegahan Radikalisasi di Lingkungan Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Keponakan Anda menceritakan bahwa ia bergabung dengan komunitas online yang mengajarkan kebencian terhadap pemerintah dan kelompok tertentu. Tindakan Anda adalah ...",
+    "opsi": {
+      "A": "Membiarkan karena itu pilihan hidupnya",
+      "B": "Berdialog dengan keponakan, menjelaskan bahayanya, dan melibatkan orang tua untuk bersama mencari jalan keluar",
+      "C": "Melarang keras tanpa penjelasan",
+      "D": "Langsung melaporkan ke polisi",
+      "E": "Memutus hubungan komunikasi dengannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Kontra Radikalisasi Keluarga",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda membaca artikel yang menyatakan bahwa seorang pejabat daerah terlibat korupsi dana desa. Anda belum bisa memverifikasi kebenarannya. Tindakan Anda di media sosial adalah ...",
+    "opsi": {
+      "A": "Langsung membagikan artikel karena informasi korupsi perlu disebarkan",
+      "B": "Membagikan dengan opini keras mengecam pejabat tersebut",
+      "C": "Menunggu konfirmasi dari sumber resmi sebelum membagikan atau berkomentar",
+      "D": "Mengirim link artikel kepada teman-teman untuk didiskusikan",
+      "E": "Membuat konten satire yang menyindir pejabat tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Literasi Media dan Hoaks",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendapati rekan kerja menggunakan perangkat lunak bajakan (tidak berlisensi) di komputer kantor untuk keperluan pekerjaan. Sikap Anda adalah ...",
+    "opsi": {
+      "A": "Menggunakan perangkat yang sama karena lebih mudah diakses",
+      "B": "Mengabaikan karena hal itu sudah umum dilakukan",
+      "C": "Melaporkan kepada tim IT dan pimpinan serta menyarankan penggunaan perangkat lunak resmi atau open source yang legal",
+      "D": "Menegur rekan kerja secara langsung tanpa tindak lanjut resmi",
+      "E": "Mencari sendiri alternatif perangkat lunak legal tanpa memberitahu siapapun"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Etika Penggunaan Perangkat Lunak",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  }
+]

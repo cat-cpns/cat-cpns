@@ -1,0 +1,1037 @@
+[
+  {
+    "gambar": "",
+    "soal": "Anda adalah kepala loket pelayanan terpadu. Ketika sistem komputer pusat mengalami crash total nasional di tengah antrean ratusan warga, sekelompok masyarakat mulai memprovokasi massa untuk menjebol pintu masuk. Di saat yang sama, staf IT Anda menyatakan perbaikan butuh waktu minimal 4 jam. Tindakan Anda adalah...",
+    "opsi": {
+      "A": "Menemui massa secara langsung, meminta maaf secara terbuka atas kendala sistem, membagikan nomor antrean darurat berbasis manual, dan menginstruksikan staf untuk memproses dokumen esensial terlebih dahulu secara luring.",
+      "B": "Mengunci pintu masuk demi keselamatan staf, berkoordinasi dengan pihak kepolisian untuk mengamankan situasi, dan menunggu sistem pulih kembali secara pasif.",
+      "C": "Meminta atasan langsung untuk turun tangan menjelaskan kondisi teknis tersebut kepada warga agar massa lebih mempercayai penjelasan struktural.",
+      "D": "Membagikan formulir manual kepada seluruh warga dan meminta mereka pulang untuk mengisinya di rumah lalu kembali keesokan harinya.",
+      "E": "Membuka posko pengaduan khusus untuk menampung amarah warga secara tertulis sambil menjanjikan kompensasi administratif saat sistem normal."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Manajemen Krisis dan Hambatan Sistem",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda menerapkan verifikasi biometrik wajah berbasis kecerdasan buatan (AI) untuk seluruh layanan. Seorang lansia veteran penyandang disabilitas fisik berat pada area wajah datang dan sistem terus-menerus menolak verifikasinya, membuat antrean di belakangnya mulai mengeluh dan memprotes. Sikap Anda...",
+    "opsi": {
+      "A": "Melakukan verifikasi manual secara komprehensif melalui pencocokan dokumen fisik, mengambil alih pengurusan berkasnya di meja khusus, dan meminta tim IT membuatkan pengecualian sistem legal untuk kondisi serupa.",
+      "B": "Meminta kakek tersebut menunggu di ruang tunggu sampai antrean umum selesai, agar staf IT memiliki waktu khusus untuk meretas sistem biometriknya.",
+      "C": "Meminta maaf kepada kakek tersebut dan menyarankannya membawa surat dispensasi khusus dari dinas sosial terlebih dahulu agar bisa diproses secara manual.",
+      "D": "Menginstruksikan satpam untuk mendampingi lansia tersebut mencoba berulang kali hingga sistem AI berhasil mendeteksi wajahnya dengan sudut pencahayaan berbeda.",
+      "E": "Melompati tahap verifikasi wajah tersebut demi kemanusiaan dan langsung memasukkan data dengan menggunakan hak akses akun supervisor Anda tanpa laporan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Inklusif Kelompok Rentan",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang anggota legislatif yang juga merupakan kerabat dekat kepala instansi Anda datang ke meja layanan Anda. Ia meminta percepatan izin usaha skala besar miliknya tanpa dokumen Amdal yang lengkap, dengan dalih investasi tersebut demi kesejahteraan masyarakat lokal. Sikap Anda sebagai petugas garda depan...",
+    "opsi": {
+      "A": "Menerima berkas tersebut lalu meneruskannya kepada kepala instansi dengan catatan khusus agar keputusan percepatan diambil langsung oleh pimpinan tertinggi.",
+      "B": "Membantunya mendahului antrean untuk berkonsultasi langsung dengan kepala bidang perizinan agar tidak menimbulkan kecurigaan di loket umum.",
+      "C": "Menolak memproses berkas tersebut, menjelaskan secara santun namun tegas mengenai kewajiban Amdal demi regulasi lingkungan, dan menawarkan asistensi teknis terjadwal untuk membantu melengkapi dokumen.",
+      "D": "Menolak berkas tersebut secara kaku dan meminta satpam mengarahkannya keluar karena mencoba melanggar prosedur standar operasional kantor.",
+      "E": "Memproses berkasnya dengan syarat ia harus menandatangani surat pernyataan kesanggupan melengkapi dokumen Amdal dalam jangka waktu maksimal satu bulan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Integritas dan Antigratifikasi Pelayanan",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Waktu operasional pelayanan tersisa 2 menit dan Anda bersiap menghadiri pernikahan anak kandung Anda. Seorang warga miskin dari desa terpencil yang menempuh perjalanan 8 jam datang membawa berkas jaminan kesehatan darurat yang salah satu format suratnya keliru. Jika tidak selesai hari ini, penjaminan rumah sakitnya hangus. Tindakan Anda...",
+    "opsi": {
+      "A": "Memeriksa dokumen, berkoordinasi instan via telepon dengan instansi penerbit surat yang keliru untuk konfirmasi keabsahan data, membantu memperbaikinya di tempat, dan menyelesaikan proses penjaminan hari itu juga.",
+      "B": "Meminta rekan kerja yang sedang luang untuk mengambil alih kasus tersebut, memberikan catatan lengkap penanganannya, lalu Anda segera pergi agar tidak terlambat.",
+      "C": "Meminta maaf dan menjelaskan bahwa jam layanan sudah habis serta berkasnya keliru, namun berjanji akan memprosesnya paling pertama keesokan pagi.",
+      "D": "Menerima berkas apa adanya untuk mempercepat waktu, memasukkannya ke sistem, dan membiarkan proses verifikasi lanjutan berjalan otomatis di tingkat pusat.",
+      "E": "Memberikan nomor kontak pribadi Anda agar warga tersebut dapat mengirimkan perbaikan berkas lewat aplikasi pesan singkat malam nanti untuk Anda proses esok hari."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Empati Pelayanan vs Kepentingan Pribadi",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda dihujat secara masif di media sosial karena kesalahan input data sertifikat tanah oleh petugas shift malam, yang mengakibatkan sengketa lahan warga. Hari ini Anda yang bertugas di loket pengaduan dan menjadi sasaran kemarahan pemilik tanah yang datang membawa pengacara dengan nada mengintimidasi. Respons Anda...",
+    "opsi": {
+      "A": "Menjelaskan bahwa kesalahan tersebut dilakukan oleh oknum petugas shift sebelumnya, serta menyarankan pengacara warga untuk membuat laporan formal ke bagian investigasi internal.",
+      "B": "Mendengarkan seluruh keluhan tanpa memotong kalimat mereka, menyampaikan permohonan maaf resmi atas kelalaian institusi, membuka data pembanding, dan memimpin langsung perbaikan akta sertifikat tersebut dalam target waktu yang disepakati.",
+      "C": "Meminta pengacara warga menahan diri, menyatakan bahwa instansi akan melakukan audit internal terlebih dahulu, dan meminta mereka kembali 14 hari kerja kemudian.",
+      "D": "Segera menghubungi tim hukum instansi Anda untuk menghadapi pengacara tersebut agar posisi hukum kantor Anda aman dari tuntutan.",
+      "E": "Menerima pengaduan mereka dengan dingin, mencatatnya di buku kendali krisis, dan meminta mereka menunggu konfirmasi tertulis dari bagian humas."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Komunikasi Efektif dan Akuntabilitas Loket Pengaduan",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saat Anda melakukan wawancara sensitif terkait bantuan modal usaha dengan seorang warga, seorang tokoh masyarakat setempat tiba-tiba menerobos masuk ke ruangan Anda, menggebrak meja, dan menuntut agar kelompok binaannya didaftarkan sebagai penerima tanpa melalui seleksi wawancara. Tindakan Anda adalah...",
+    "opsi": {
+      "A": "Menjaga ketenangan diri, meminta tokoh tersebut duduk di area tunggu, menyelesaikan wawancara warga yang sedang berlangsung, lalu menemuinya secara khusus untuk menjelaskan transparansi kriteria seleksi.",
+      "B": "Menghentikan wawancara sementara, mendengarkan tuntutan tokoh tersebut demi menghormati status sosialnya di wilayah itu, lalu meminta rekan kerja mencatat datanya.",
+      "C": "Menegur balik tindakan intimidasi tokoh tersebut dengan keras, memanggil petugas keamanan untuk mengeluarkannya dari ruangan agar tidak mengganggu jalannya pelayanan.",
+      "D": "Menyetujui tuntutan tokoh tersebut secara lisan demi meredakan situasi operasional yang memanas, namun merencana menggugurkannya pada tahap verifikasi sistem.",
+      "E": "Meminta warga yang sedang diwawancarai untuk mengalah sebentar memberi waktu kepada tokoh tersebut bicara agar urusan cepat selesai tanpa keributan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Keadilan Pelayanan dan Ketegasan terhadap Intimidasi",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda memimpin tim pelayanan kesehatan keliling di wilayah terdampak gempa bumi. Saat melayani di tenda darurat, terjadi gempa susulan berkekuatan sedang yang merusak tiang penyangga tenda, memicu kepanikan warga cedera yang sedang mengantre obat. Apa tindakan taktis Anda?",
+    "opsi": {
+      "A": "Menghentikan aktivitas sesaat, memimpin evakuasi warga secara tenang ke lapangan terbuka bebas bangunan, mengamankan logistik obat-obatan esensial, and mendirikan posko darurat terbuka untuk melanjutkan pelayanan.",
+      "B": "Meminta seluruh staf medis menyelamatkan diri masing-masing terlebih dahulu ke area aman, baru kemudian kembali untuk mengevaluasi kondisi logistik medis.",
+      "C": "Mempertahankan posisi di dalam tenda seraya menenangkan warga agar tidak panik, karena perpindahan lokasi akan membuat pencatatan medis menjadi kacau.",
+      "D": "Membubarkan pelayanan hari itu demi keselamatan bersama, lalu meminta warga datang ke rumah sakit pusat di kota yang jaraknya 3 jam dari lokasi.",
+      "E": "Mengarahkan satpam untuk menahan tiang tenda yang rusak sementara Anda mempercepat pemberian obat kepada sisa warga yang mengantre."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Keselamatan Kerja dan Keberlanjutan Layanan Krisis",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah LSM lokal merilis laporan investigasi yang menuduh bahwa proses antrean online di kantor Anda sengaja diperlambat oleh oknum internal agar masyarakat beralih menggunakan jasa calo berbayar. Berita ini memicu gelombang aksi protes di depan kantor. Langkah awal yang Anda ambil selaku penanggung jawab pelayanan...",
+    "opsi": {
+      "A": "Mengundang perwakilan LSM dan demonstran ke ruang rapat, menyajikan log data transparansi antrean digital secara real-time, membuka investigasi internal bersama, dan berkomitmen menindak tegas jika terbukti ada oknum.",
+      "B": "Membuat bantahan tertulis melalui siaran pers humas yang menyatakan bahwa tuduhan LSM tersebut adalah fitnah tidak berdasar tanpa bukti konkret.",
+      "C": "Menutup layanan antrean online sementara waktu dan mengembalikan seluruh proses ke sistem manual demi meredakan kecurigaan masyarakat.",
+      "D": "Melaporkan LSM tersebut ke pihak kepolisian atas tuduhan pencemaran nama baik institusi negara berdasarkan UU ITE.",
+      "E": "Menginstruksikan staf untuk mempercepat semua jenis layanan hari itu tanpa melakukan verifikasi dokumen standar agar masyarakat merasa puas."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Keterbukaan Informasi dan Transparansi Tata Kelola",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda sedang menyelesaikan laporan kinerja instansi tahunan yang wajib diserahkan besok pagi ke Kementerian. Tiba-tiba, atasan Anda menugaskan Anda malam ini juga untuk menyusun naskah pidato dadakan beliau untuk acara kedatangan Gubernur. Kondisi fisik Anda sudah sangat lelah. Sikap profesional Anda...",
+    "opsi": {
+      "A": "Menolak tugas pembuatan pidato dengan memperlihatkan tumpukan berkas laporan kementerian di meja Anda agar atasan memahami batasan kapasitas kerja Anda.",
+      "B": "Menerima tugas pidato tersebut, memetakan sisa poin kritis laporan tahunan, berkoordinasi dengan rekan setim untuk membagi porsi pengetikan naskah pidato berdasarkan draf yang Anda rancang, sehingga kedua dokumen selesai berkualitas.",
+      "C": "Menerima naskah pidato tersebut, mengerjakannya dengan menggunakan teknologi AI secara instan tanpa pemeriksaan ulang agar Anda bisa fokus menyelesaikan laporan tahunan.",
+      "D": "Menyelesaikan naskah pidato pimpinan terlebih dahulu hingga larut malam, lalu meminta izin menunda penyerahan laporan tahunan kementerian hingga lusa.",
+      "E": "Mendelegasikan seluruh sisa laporan tahunan kementerian kepada staf magang tanpa pengawasan, agar Anda bisa fokus menyusun naskah pidato atasan secara personal."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Tugas di Bawah Tekanan Tinggi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang kontraktor yang memenangkan tender pembangunan gedung kantor menitipkan sebuah amplop tebal berisi dokumen teknis di rumah Anda melalui anggota keluarga Anda. Saat dibuka, di dalam dokumen tersebut tersisip kartu debit atas nama Anda dengan saldo ratusan juta rupiah sebagai 'hadiah kemitraan'. Tindakan Anda...",
+    "opsi": {
+      "A": "Segera mendatangi kantor kontraktor tersebut untuk mengembalikan amplop dan kartu debit secara langsung tanpa membuat kehebohan, demi menjaga hubungan baik antarlembaga.",
+      "B": "Menerima kartu tersebut namun berkomitmen tidak akan menggunakannya sama sekali, serta menyimpannya di brankas kantor sebagai dana cadangan sosial staf.",
+      "C": "Menghubungi inspektorat internal secara lisan untuk meminta nasihat apakah dana tersebut aman digunakan jika dialokasikan untuk pembangunan rumah ibadah.",
+      "D": "Membuat laporan resmi kronologi kejadian kepada Unit Pengendalian Gratifikasi (UPG) instansi, memblokir nomor kontak kontraktor tersebut, dan menyerahkan kartu debit tersebut kepada pihak berwenang sesuai koridor hukum.",
+      "E": "Mengembalikan kartu debit tersebut lewat kurir ojek daring tanpa memberikan catatan atau laporan apa pun agar masalah selesai dengan cepat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Integritas dan Penolakan Gratifikasi",
+      "skor_opsi": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menyadari adanya kesalahan formula dalam algoritma makro yang Anda buat pada sistem database kepegawaian internal. Kesalahan ini mengakibatkan salah hitung tunjangan kinerja ratusan pegawai selama 3 bulan terakhir, namun belum ada audit yang mendeteksinya. Tindakan Anda...",
+    "opsi": {
+      "A": "Menyusun rincian data deviasi selisih bayar tunjangan, melaporkan galat sistem tersebut secara tertulis kepada kepala biro keuangan beserta draf perbaikan algoritma, dan menyatakan kesiapan memandu proses penyesuaian saldo nominal.",
+      "B": "Memperbaiki formula algoritma tersebut secara diam-diam pada server database pada malam hari, dan membiarkan selisih bayar 3 bulan lalu dianggap sebagai fluktuasi pajak.",
+      "C": "Membuat laporan anonim ke bagian pengawasan internal mengenai kegagalan sistem database, agar tim eksternal mengaudit dan Anda terhindar dari sanksi disiplin langsung.",
+      "D": "Menghapus seluruh baris kode makro yang salah tersebut dan menyatakan kepada tim bahwa server mengalami serangan siber eksternal yang merusak data.",
+      "E": "Mendiamkan hal tersebut sampai ada pegawai yang melakukan komplain resmi, baru kemudian Anda mengajukan perbaikan sistem."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Tanggung Jawab Terhadap Kesalahan Kerja",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda didera gejala demam berdarah tinggi pada hari pelaksanaan paparan investasi strategis di hadapan konsorsium internasional, di mana Anda adalah satu-satunya konseptor teknis yang menguasai data modelnya. Pembatalan sepihak akan menggagalkan investasi wilayah. Sikap Anda...",
+    "opsi": {
+      "A": "Mengkonsumsi obat penurun panas dosis tinggi agar bisa tetap datang ke ruang rapat internasional, terlepas dari risiko kolaps fisik di hadapan para investor asing.",
+      "B": "Mengabarkan kondisi medis darurat Anda kepada pimpinan, menyerahkan seluruh berkas enkripsi data beserta rekaman panduan audio penjelasan poin kritis per salindia, dan bersiap memberikan asistensi via panggilan video dari rumah sakit jika dibutuhkan.",
+      "C": "Mengirimkan seluruh file presentasi kepada rekan kerja sesama staf via email tanpa memberikan arahan atau catatan teknis tambahan karena kondisi tubuh Anda sudah terlalu lemas.",
+      "D": "Meminta pimpinan untuk menunda rapat konsorsium tersebut hingga minggu depan ketika Anda diproyeksikan sudah sembuh total dari perawatan medis.",
+      "E": "Menghubungi pihak panitia konsorsium secara langsung secara pribadi untuk menyatakan bahwa instansi Anda belum siap memaparkan data hari ini."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Mitigasi Risiko dan Komitmen Tugas",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai pegawai yang baru lulus diklat, Anda ditempatkan di unit kerja dinas yang memiliki kultur korosif: mayoritas pegawai senior sering memanipulasi absensi digital dengan metode fake GPS dan membolos massal pasca-makan siang. Sikap etis yang Anda pertahankan adalah...",
+    "opsi": {
+      "A": "Mengikuti ritme senior untuk memanipulasi absen sesekali agar tidak dianggap sebagai musuh dalam selimut yang dapat mengancam keselamatan karir Anda.",
+      "B": "Mengambil foto dan video rekan senior yang membolos secara rahasia, lalu mengunggahnya ke media sosial hingga viral agar instansi pusat melakukan pembersihan korps.",
+      "C": "Tetap melakukan presensi secara valid di lokasi kantor, menyelesaikan seluruh target volume kerja harian Anda secara disiplin, and mendokumentasikan performa kinerja Anda secara berkala pada sistem pelaporan resmi.",
+      "D": "Menolak bertegur sapa dengan rekan kerja yang melanggar aturan dan menceramahi mereka di ruang rapat tentang bahaya memakan gaji buta dari uang rakyat.",
+      "E": "Melaporkan hal tersebut secara lisan ke kepala dinas, namun jika tidak ada tindakan, Anda ikut berbaur dengan kultur tersebut demi ketenangan psikologis."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Konsistensi Integritas di Lingkungan Kerja Negatif",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menemukan bukti dokumen otentik bahwa kepala instansi Anda mengalokasikan anggaran pemeliharaan gedung operasional untuk merenovasi rumah dinas pribadinya secara berlebihan. Anda menyadari pelaporan hal ini berisiko mematikan karir Anda. Langkah profesional Anda...",
+    "opsi": {
+      "A": "Menyimpan dokumen tersebut sebagai jaminan posisi tawar pribadi jika suatu saat atasan mencoba memberikan sanksi mutasi kerja kepada Anda.",
+      "B": "Menyusun laporan pelanggaran penyerapan anggaran berbasis data otentik tersebut, lalu mengirimkannya melalui platform Whistleblowing System (WBS) resmi internal Kementerian yang menjamin kerahasiaan identitas pelapor.",
+      "C": "Menghadap pimpinan secara langsung di ruangannya untuk mengingatkan beliau mengenai risiko hukum korupsi anggaran, dan meminta beliau menghentikan renovasi tersebut.",
+      "D": "Mengabaikan temuan tersebut karena Anda berprinsip bahwa urusan anggaran pimpinan tertinggi adalah hak mutlak kebijakan pimpinan yang tidak boleh dicampuri staf.",
+      "E": "Membagikan salinan dokumen tersebut ke grup percakapan anonim pegawai kantor untuk melihat bagaimana reaksi dan solidaritas rekan kerja lainnya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Penegakan Aturan Hukum Melalui Jalur Resmi (WBS)",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda memenangkan beasiswa penuh S3 ke luar negeri dari jalur prestasi instansi. Sehari sebelum keberangkatan, terjadi bencana kebakaran besar pada pusat arsip kantor Anda, dan Anda adalah mantan kepala arsip yang paling tahu skema restorasi fisik dokumen. Atasan meminta Anda membatalkan keberangkatan. Pilihan Anda...",
+    "opsi": {
+      "A": "Meminta izin penundaan keberangkatan akademik (defer) selama satu semester kepada universitas luar negeri, berkomitmen penuh memimpin rekonstruksi blueprints arsip kritis instansi dalam beberapa bulan, baru kemudian berangkat studi.",
+      "B": "Tetap berangkat sesuai jadwal penerbangan karena urusan administrasi beasiswa internasional sangat kaku dan tidak bisa ditunda demi urusan internal kantor.",
+      "C": "Berangkat studi namun berjanji akan memberikan konsultasi restorasi dokumen via Zoom setiap akhir pekan dari negara tempat Anda menempuh kuliah.",
+      "D": "Membatalkan beasiswa S3 tersebut secara permanen sebagai wujud loyalitas mutlak dan pengorbanan jiwa raga Anda bagi kejayaan instansi.",
+      "E": "Menolak permintaan atasan secara kasar karena menganggap hal tersebut adalah upaya menjatuhkan karir akademik Anda yang sudah di depan mata."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Keseimbangan Loyalitas Organisasi dan Karir Pribadi",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam rapat pleno evaluasi triwulan terbuka, atasan Anda keliru membaca data infografis dan menuduh proyek yang Anda pimpin sebagai pemicu utama kerugian anggaran operasional, di hadapan jajaran direksi. Padahal kerugian disebabkan divisi lain. Reaksi emosional profesional Anda...",
+    "opsi": {
+      "A": "Langsung memotong kalimat atasan saat itu juga untuk meluruskan bahwa data yang beliau baca keliru, agar reputasi profesional Anda tidak jatuh di mata direksi.",
+      "B": "Menerima kesalahan tersebut dalam rapat demi menjaga muka atasan, namun segera mengirimkan surat pengunduran diri dari posisi ketua proyek setelah rapat selesai.",
+      "C": "Mendengarkan paparan pimpinan hingga selesai, meminta izin bicara secara santun, menyajikan data audit real-time berbasis dasbor sistem untuk meluruskan fakta secara objektif, dan menawarkan analisis perbaikan.",
+      "D": "Diam selama rapat berlangsung, tetapi setelahnya menyebarkan dokumen data keuangan yang asli ke grup internal kantor untuk membuktikan ketidakkompetenan analisa atasan.",
+      "E": "Melakukan interupsi dengan nada tinggi dan meminta direktur utama untuk melakukan audit ulang terhadap kompetensi analisis data atasan Anda."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri dan Komunikasi Berbasis Data",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditunjuk sebagai manajer proyek integrasi sistem lintas sektoral. Salah satu kepala sub-tim Anda adalah mantan rekan seangkatan yang memiliki dendam pribadi masa lalu dengan Anda terkait perebutan posisi jabatan. Ia sengaja memperlambat pasokan data timnya. Langkah manajemen konflik Anda...",
+    "opsi": {
+      "A": "Melaporkan kemacetan data tersebut langsung kepada direktur utama agar rekan tersebut diberikan teguran tertulis atau mutasi keluar dari proyek Anda.",
+      "B": "Mengajaknya berdiskusi empat mata di ruang netral, menegaskan komitmen profesional bahwa kesuksesan proyek ini adalah indikator kinerja bersama, mendengarkan hambatannya tanpa menghakimi, dan menyepakati jadwal pasokan data baru yang mengikat.",
+      "C": "Mengambil alih paksa fungsi sub-tim tersebut dan memindahkan otoritas akses datanya kepada staf junior yang lebih kooperatif agar proyek tidak terhambat.",
+      "D": "Membalas tindakannya dengan cara mempersulit pencairan dana operasional untuk sub-tim miliknya agar dia merasakan konsekuensi dari ketidakkooperatifannya.",
+      "E": "Mendiamkan masalah tersebut dan mengerjakan porsi data timnya sendirian bersama staf inti Anda demi menghindari konfrontasi fisik dengan ybs."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Manajemen Konflik Interpersonal dalam Tim",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menghadiri Konferensi Tingkat Tinggi Pembangunan Internasional sebagai delegasi teknis. Di sela-sela waktu rehat kopi, Anda melihat sekelompok pakar dari lembaga donor dunia (World Bank) sedang mendiskusikan transformasi digital yang relevan dengan masalah instansi Anda. Apa yang Anda lakukan?",
+    "opsi": {
+      "A": "Berdiri di dekat mereka seraya mendengarkan isi diskusi dengan cermat dan mencatat poin-poin penting di buku saku Anda tanpa melakukan interupsi interaksi.",
+      "B": "Menunggu sesi tanya jawab resmi di dalam aula konferensi untuk mengajukan pertanyaan formal agar seluruh peserta melihat kompetensi instansi Anda.",
+      "C": "Mendekati lingkaran diskusi secara sopan, memperkenalkan diri dan posisi instansi Anda, menyampaikan satu studi kasus tantangan digitalisasi di Indonesia, meminta pandangan mereka, serta bertukar kontak profesional/LinkedIn.",
+      "D": "Mengajak rekan sesama delegasi Indonesia untuk mendekati mereka dan meminta berfoto bersama sebagai laporan dokumentasi kegiatan perjalanan dinas.",
+      "E": "Mengabaikan lingkaran tersebut karena merasa kompetensi berbahasa Inggris Anda belum setara dengan para pakar tingkat internasional."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Membangun Relasi Strategis dan Networking Global",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda merancang cetak biru (blueprint) restrukturisasi birokrasi penanganan stunting yang mampu memotong jalur dari 12 tahap menjadi 3 tahap. Namun, dalam rapat koordinasi, rancangan Anda ditolak oleh perwakilan dinas-dinas karena dinilai mematikan fungsi pengawasan beberapa pejabat. Sikap Anda...",
+    "opsi": {
+      "A": "Menyatakan ketidakpuasan Anda dalam rapat, menuduh dinas-dinas tersebut mempertahankan ego sektoral yang mengorbankan nyawa anak-anak penderita stunting.",
+      "B": "Menarik draf blueprint tersebut sepenuhnya dan memutuskan untuk tidak akan lagi mengajukan ide inovasi apa pun dalam forum lintas dinas.",
+      "C": "Menerima penolakan tersebut dengan tenang, meminta waktu untuk membedah titik kekhawatiran mereka, lalu mengusulkan kompromi berupa penambahan instrumen audit digital terotomatisasi pada 3 tahap baru agar fungsi kontrol tetap terjaga.",
+      "D": "Mengabaikan penolakan forum rapat dan langsung mengirimkan draf tersebut ke meja Kepala Daerah agar beliau mengeluarkan instruksi pemaksaan sistem.",
+      "E": "Mengubah kembali draf tersebut menjadi 12 tahap seperti semula agar rapat cepat selesai dan semua pihak merasa senang tanpa ada perdebatan teknis."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Negosiasi dan Kompromi Konstruktif Antarlembaga",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang staf ahli baru yang direkrut dari jalur korporasi multinasional masuk ke unit kerja kementerian Anda. Dia memiliki kompetensi analitik tinggi tetapi gaya bicaranya yang ceplas-ceplos dinilai tidak sopan oleh para pegawai senior, sehingga dia mulai dikucilkan dalam pembagian tugas tim. Sikap Anda...",
+    "opsi": {
+      "A": "Menasihati pegawai baru tersebut secara tertulis agar segera mengubah total kepribadiannya jika ingin bertahan hidup di lingkungan birokrasi pemerintahan.",
+      "B": "Tetap bersikap netral dan profesional dengan hanya berinteraksi terkait dokumen dinas resmi, tanpa ikut campur dalam dinamika sosial pengucilannya.",
+      "C": "Mengajaknya bergabung dalam proyek analisis data Anda, membantu menjembatani gaya komunikasinya agar lebih adaptif dengan kultur birokrasi, dan memperlihatkan kepada tim senior nilai kontribusi keahliannya.",
+      "D": "Menyarankan kepada kepala divisi untuk memindahkan pegawai baru tersebut ke unit riset mandiri yang tidak memerlukan interaksi kelompok intensif.",
+      "E": "Ikut menjaga jarak dengannya demi menjaga solidaritas hubungan baik Anda dengan para pegawai senior yang sudah lama bekerja di kantor."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Inklusivitas Kolaborasi dan Sinergi Talenta Baru",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Konsorsium proyek infrastruktur yang Anda kelola gagal total memenuhi tenggat waktu audit BPK akibat kelalaian fatal mitra sub-kontraktor BUMN yang terlambat menyusun laporan keuangan. Direksi instansi Anda panik karena ancaman opini WTP terdegradasi. Sebagai koordinator utama, tindakan Anda...",
+    "opsi": {
+      "A": "Menyusun nota pembelaan resmi kepada BPK yang melampirkan kronologi tertulis dan bukti surat kelalaian pihak BUMN, untuk menegaskan bahwa instansi Anda tidak bersalah.",
+      "B": "Memimpin gugus tugas darurat gabungan instansi dan BUMN tersebut, melakukan isolasi rekonsiliasi data keuangan 24 jam penuh, menyajikan draf laporan restrukturisasi kepada BPK, dan melakukan evaluasi kontrak kemitraan.",
+      "C": "Meminta perpanjangan waktu audit kepada BPK dengan alasan terjadinya kendala keadaan memaksa (force majeure) politik yang tidak bisa dihindari tim proyek.",
+      "D": "Menerahkan seluruh berkas kasus keterlambatan ini kepada aparat penegak hukum agar mereka segera memproses pidana jajaran manajemen BUMN tersebut.",
+      "E": "Mengundurkan diri dari posisi koordinator utama proyek sebagai bentuk pertanggungjawaban moral atas kegagalan pencapaian tenggat waktu audit."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Tanggung Jawab Bersama Kemitraan dan Solusi Krisis",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda di Jakarta wajib melakukan sinkronisasi data aset nasional dengan dinas perbatasan di Papua dalam waktu 3 hari. Perwakilan dinas Papua menyatakan bahwa pemadaman listrik berkala dan jaringan internet satelit yang buruk membuat mereka mustahil mengunggah data. Langkah sinergis Anda...",
+    "opsi": {
+      "A": "Mengirimkan nota peringatan resmi dari kementerian pusat ke kepala dinas Papua agar mereka mencari genset mandiri dan modem komersial demi kepatuhan tenggat waktu.",
+      "B": "Berkoordinasi dengan unit Telkom/PLN lokal Papua untuk prioritas jaringan area dinas, meminta staf Papua mengirimkan raw-data ringkas via SMS/WhatsApp teks khusus, dan menugaskan tim Jakarta melakukan input manual pararel ke sistem pusat.",
+      "C": "Meminta pimpinan kementerian mengecualikan data dari wilayah Papua dalam laporan sinkronisasi tahun ini demi menjaga validitas rata-rata kecepatan wilayah lain.",
+      "D": "Mengirimkan tim teknis dari Jakarta langsung terbang ke Papua menggunakan anggaran darurat untuk mengambil data fisik menggunakan diska lepas.",
+      "E": "Menunggu pasrah sampai jaringan internet di Papua kembali normal sembari mempersiapkan surat penundaan laporan kepada menteri koordinasi."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Koordinasi Lintas Wilayah dengan Keterbatasan Teknis",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dua divisi di kantor Anda sedang berkonflik tajam terkait pembagian alokasi dana insentif lembur, menyebabkan proses penyusunan draf kebijakan strategis kantor terhenti total. Anda berada di divisi ketiga yang netral namun membutuhkan draf tersebut selesai segera. Tindakan kolaboratif Anda...",
+    "opsi": {
+      "A": "Melaporkan kemacetan kerja kedua divisi tersebut kepada inspektorat agar dilakukan audit disiplin atas pemogokan penyusunan draf kebijakan kantor.",
+      "B": "Mengambil alih penyusunan draf kebijakan strategis tersebut secara mandiri bersama tim divisi Anda tanpa melibatkan kedua divisi yang sedang bertikai.",
+      "C": "Menunggu sampai salah satu divisi mengalah atau hingga ada intervensi instruksi langsung dari kepala instansi untuk mendamaikan mereka.",
+      "D": "Berinisiatif mengundang kepala kedua divisi untuk forum diskusi informal di luar kantor, menyajikan simulasi formula pembagian insentif berbasis proporsi beban kerja riil yang adil, dan memfasilitasi kesepakatan damai.",
+      "E": "Mendukung salah satu divisi yang Anda nilai memiliki argumen hukum lebih kuat agar peta konflik segera bergeser dan cepat selesai."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Mediasi Konflik Antardivisi demi Target Organisasi",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda berencana membangun aliansi strategis dengan sebuah LSM lingkungan internasional untuk program pemulihan mangrove. Namun, beberapa pejabat senior internal menolak karena khawatir LSM asing tersebut akan memata-matai data demografi wilayah pesisir sensitif. Selaku manajer kemitraan, sikap Anda...",
+    "opsi": {
+      "A": "Membatalkan rencana aliansi tersebut demi menjaga keamanan nasional dan ketenangan internal korps pejabat kementerian.",
+      "B": "Melanjutkan kerja sama secara diam-diam tanpa melibatkan pejabat senior yang menolak agar proyek pemulihan mangrove tetap berjalan.",
+      "C": "Menyusun draf Perjanjian Kerjasama (PKS) yang membatasi ketat hak akses data, mewajibkan audit sistem informasi bersama, dan mengadakan forum internal untuk memaparkan mekanisme perlindungan data tersebut kepada pejabat senior.",
+      "D": "Meminta LSM internasional tersebut memberikan dana hibah secara langsung saja kepada instansi tanpa perlu melakukan aktivitas fisik di lapangan pesisir.",
+      "E": "Menuduh para pejabat senior bersikap paranoid dan ketinggalan zaman dalam hal pengelolaan kemitraan lingkungan global modern."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Manajemen Risiko Kemitraan dan Edukasi Stakeholder",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi Anda mewajibkan seluruh staf menyumbang dana dalam jumlah besar untuk perayaan ulang tahun kedinasan mewah di hotel bintang lima. Anda sedang mengalami krisis keuangan keluarga akibat biaya perawatan medis orang tua. Sikap Anda dalam mengelola adaptasi sosial ini...",
+    "opsi": {
+      "A": "Meminjam dana dari penyedia pinjaman online ilegal demi menjaga gengsi sosial dan status kepatuhan Anda di mata rekan-rekan kerja dan atasan.",
+      "B": "Menolak secara agresif di grup WhatsApp kantor, menuduh panitia tidak berempati pada kondisi ekonomi staf bawah, dan mengajak pegawai lain memboikot acara.",
+      "C": "Mengajukan izin sakit fiktif pada hari pelaksanaan acara agar terhindar dari kewajiban membayar iuran dan keharusan menghadiri pesta tersebut.",
+      "D": "Menghadap ketua panitia perayaan secara tertutup, menjelaskan kondisi darurat keuangan keluarga dengan jujur, menawarkan diri untuk berkontribusi tenaga penuh sebagai koordinator teknis acara sebagai pengganti partisipasi finansial.",
+      "E": "Membayar iuran tersebut dengan menggunakan dana kas operasional kantor yang Anda pegang sementara waktu, dan berjanji menggantinya saat gajian bulan depan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Komunikasi Asertif Finansial vs Tekanan Sosial Kelompok",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditugaskan memimpin satgas pembangunan desa adat terpencil di pedalaman yang mempercayai bahwa pengeboran sumur air tanah modern akan mengundang murka roh bumi. Akibatnya, warga mengalami krisis air bersih kronis dan penyakit kulit. Pendekatan adaptasi budaya Anda...",
+    "opsi": {
+      "A": "Membawa pasukan keamanan pamong praja untuk mengawal proses pengeboran sumur demi menegakkan program kesehatan negara, terlepas dari protes keras warga adat.",
+      "B": "Mengadakan seminar ilmiah modern di balai desa dengan menghadirkan ahli geologi untuk membuktikan secara rasional bahwa mitos roh bumi tersebut adalah keliru.",
+      "C": "Tinggal bersama warga, mendekati tetua adat melalui prosesi minum kopi bersama, mendengarkan kosmologi budaya mereka, lalu mengusulkan metode penyaringan air sungai alami (bio-sand filter) luring tanpa mengebor tanah adat.",
+      "D": "Melaporkan kepada kementerian bahwa masyarakat adat tersebut menolak pembangunan, lalu mengusulkan pengalihan anggaran dana desa ke wilayah lain yang lebih modern.",
+      "E": "Mengabaikan kepercayaan mereka dan melakukan pengeboran sumur secara sembunyi-sembunyi pada malam hari saat seluruh warga desa sedang tidur nyenyak."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Akomodasi Kepercayaan Lokal dan Solusi Teknis Alternatif",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang staf senior di ruangan Anda memiliki kebiasaan menyetel gending/musik tradisional daerahnya dengan volume tinggi melalui pengeras suara komputer sepanjang jam kerja, yang memicu migrain bagi Anda dan mengganggu konsentrasi staf dari suku lain. Langkah asertif kultural Anda...",
+    "opsi": {
+      "A": "Membalas dengan menyetel musik modern barat dengan volume yang lebih keras dari komputer Anda agar senior tersebut menyadari kesalahannya secara mandiri.",
+      "B": "Melaporkan tindakan senior tersebut ke biro kepegawaian atas tuduhan pelanggaran disiplin kerja dan tindakan pemaksaan budaya etnis secara sepihak.",
+      "C": "Menahan rasa sakit kepala Anda setiap hari dan memilih bekerja dari selasar koridor kantor demi menghindari ketegangan hubungan interpersonal dengan senior.",
+      "D": "Mengajaknya makan siang bersama secara personal, mengapresiasi keindahan musik daerahnya, menyampaikan keluhan migrain Anda secara sopan, dan menghadiahi beliau sebuah headphone nirkabel untuk digunakan di kantor.",
+      "E": "Menegur senior tersebut di depan rapat divisi agar dia merasa malu dan segera mematikan pengeras suara komputernya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Resolusi Konflik Kebiasaan Budaya di Ruang Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pada hari raya keagamaan minoritas yang diakui negara, instansi Anda tetap menjadwalkan rapat evaluasi anggaran krusial yang dipimpin direktur. Rekan setim Anda yang merayakan hari raya tersebut mengalami dilema batin mendalam antara tugas negara dan ibadah keluarga. Sikap toleransi konkret Anda...",
+    "opsi": {
+      "A": "Menasihati rekan tersebut untuk mengutamakan tugas negara terlebih dahulu karena urusan anggaran kementerian menyangkut hajat hidup orang banyak di atas urusan ritual pribadi.",
+      "B": "Menawarkan diri secara sukarela untuk mengambil alih seluruh porsi pemaparan data rekan tersebut dalam rapat, meminta izin pimpinan agar rekan Anda diizinkan hadir via daring pasca-ibadah, dan mendokumentasikan hasil rapat untuknya.",
+      "C": "Mengajak seluruh staf untuk melakukan demonstrasi damai di depan ruangan direktur guna menuntut pembatalan rapat evaluasi pada hari libur keagamaan tersebut.",
+      "D": "Menyarankan rekan tersebut untuk mengajukan surat izin sakit palsu dari dokter agar posisi karirnya aman dari penilaian negatif direktur utama.",
+      "E": "Mendiamkan hal tersebut karena Anda merasa itu adalah urusan pribadi keagamaan masing-masing pegawai yang tidak boleh dicampuri orang lain."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Toleransi Beragama Subtansial dalam Dunia Kerja",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai panitia pelaksana pelantikan pejabat eselon kementerian, Anda menghadapi fakta bahwa tamu undangan terdiri dari pimpinan lintas iman, penganut aliran kepercayaan lokal, kelompok disabilitas netra-rungu, serta katering VIP harus memenuhi standar keagamaan berbeda. Langkah inklusivitas komprehensif Anda...",
+    "opsi": {
+      "A": "Menggunakan standar protokoler agama mayoritas nasional untuk efisiensi waktu, namun menyediakan ruang pojok ibadah khusus bagi tamu undangan non-mayoritas di luar aula.",
+      "B": "Menyusun protokoler pembacaan doa bersama lintas iman secara bergantian/universal, menyediakan juru bahasa isyarat di panggung utama, jalur pemandu lantai taktil, serta memisahkan dapur katering bersertifikasi halal, vegetarian, dan bebas alergen.",
+      "C": "Meminta setiap kelompok perwakilan tamu untuk membawa pendamping dan konsumsi mandiri sesuai kebutuhan spesifik masing-masing demi menghindari kekeliruan panitia.",
+      "D": "Menghilangkan seluruh sesi ritual keagamaan dan membatasi jenis konsumsi hanya pada air mineral dan buah-buahan netral agar tidak memicu kontroversi perbedaan.",
+      "E": "Menyerahkan pengaturan protokoler acara sepenuhnya kepada vendor eksternal tanpa memberikan panduan keragaman budaya dan fisik tamu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Tata Kelola Acara Inklusif Multikultural dan Disabilitas",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah delegasi kebudayaan adat dari suku pedalaman terasing datang ke kantor pelayanan Anda untuk mendaftarkan hak kekayaan intelektual kain tenun mereka. Mereka tidak beralas kaki, berpakaian adat minim, dan tidak memahami bahasa Indonesia. Beberapa staf loket lain tampak risi dan berbisik mengejek. Tindakan Anda...",
+    "opsi": {
+      "A": "Meminta mereka untuk mengenakan pakaian formal perkotaan dan alas kaki terlebih dahulu di luar kantor sebelum diperbolehkan masuk ke area loket pelayanan publik.",
+      "B": "Menginstruksikan bagian keamanan untuk mengarahkan delegasi tersebut ke ruang tertutup di bagian belakang kantor agar tidak menimbulkan kegaduhan pandangan bagi warga lain.",
+      "C": "Menerima berkas pendaftaran mereka dengan cepat tanpa banyak interaksi komunikasi, lalu menyuruh mereka menunggu hasil keputusan yang akan dikirim via pos.",
+      "D": "Menyambut mereka dengan hangat, mempersilakan duduk di area khusus, menegur staf lain yang berbisik, menggunakan alat bantu visual/penerjemah gambar, dan mendampingi pengisian formulir hingga tuntas dengan penuh hormat.",
+      "E": "Meminta perwakilan dinas sosial untuk mengambil alih rombongan tersebut karena kantor Anda hanya melayani masyarakat umum yang memenuhi standar kesopanan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Perlakuan Setara dan Hormat Terhadap Masyarakat Adat",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di ruang istirahat kantor, terjadi perdebatan panas antara dua pegawai senior dari etnis berbeda mengenai sistem kekerabatan adat (patrilineal vs matrilineal) yang berujung pada lontaran stereotip rasial yang merendahkan harga diri suku masing-masing. Suasana menjadi sangat tegang. Peran penengah Anda...",
+    "opsi": {
+      "A": "Mendokumentasikan argumen rasis mereka menggunakan ponsel sebagai bukti otentik untuk dilaporkan ke Komnas HAM atas dugaan pelanggaran diskriminasi ras.",
+      "B": "Menginterupsi perdebatan secara tegas namun tenang, mengingatkan komitmen netralitas ASN dan sumpah korps Korpri, meredakan emosi keduanya, dan mengalihkan fokus pada keunikan komplementer kedua sistem adat dalam bingkai Bhinneka Tunggal Ika.",
+      "C": "Memihak kepada salah satu pegawai yang memiliki argumen secara ilmiah lebih logis berdasarkan literatur sosiologi antropologi yang pernah Anda baca.",
+      "D": "Meninggalkan ruang istirahat segera dan meminta seluruh staf junior lain ikut keluar agar tidak terlibat dalam pusaran konflik suku para senior.",
+      "E": "Menertawakan perdebatan mereka dan menganggapnya sebagai hiburan segar di tengah kejenuhan menyelesaikan dokumen target kinerja bulanan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Peran ASN Sebagai Perekat Bangsa dalam Konflik Primordial",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Instansi pusat menerapkan sistem kecerdasan buatan (AI) untuk mengotomatisasi penilaian kinerja, penentuan mutasi, dan kenaikan pangkat pegawai berdasarkan analisis aktivitas digital big data. Mayoritas pegawai senior frustrasi dan berencana melakukan aksi mogok kerja massal. Sikap Anda...",
+    "opsi": {
+      "A": "Ikut bergabung dalam aksi mogok kerja demi solidaritas korps pegawai daerah, karena sistem AI tersebut dianggap merenggut sisi kemanusiaan penilaian kinerja.",
+      "B": "Memanfaatkan situasi frustrasi senior untuk bekerja lebih keras di depan sistem AI agar nilai algoritma Anda meroket dan mempercepat promosi jabatan pribadi Anda.",
+      "C": "Mengajukan mutasi keluar dari instansi tersebut menuju dinas konvensional di daerah terpencil yang belum tersentuh oleh sistem otomatisasi AI.",
+      "D": "Menolak ikut mogok kerja, mempelajari mendalam metrik algoritma AI tersebut, membuat kelas tutorial literasi digital mandiri bagi para senior pasca-jam kerja, dan menyusun draf aspirasi perbaikan parameter AI yang objektif untuk diajukan ke pusat.",
+      "E": "Mendiamkan situasi tersebut dan memilih bekerja dari rumah (WFH) secara ilegal agar terhindar dari ketegangan sosial antara pegawai senior dan sistem baru."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Adaptasi Teknologi Baru dan Edukasi Literasi Digital Kelompok",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda menerima pesan pesan instan terenkripsi yang berisi tautan draf mutasi rahasia eselon kementerian dari nomor tak dikenal yang mengaku sebagai sekretaris jenderal. Pesan tersebut meminta Anda mengunduh file berekstensi '.APK' untuk memverifikasi nama Anda. Tindakan keamanan siber Anda...",
+    "opsi": {
+      "A": "Mengunduh file APK tersebut menggunakan komputer kantor yang memiliki antivirus premium untuk memastikan apakah draf mutasi tersebut asli atau palsu.",
+      "B": "Meneruskan (forward) pesan tersebut ke grup WhatsApp internal kantor untuk menanyakan kepada rekan-rekan lain apakah mereka juga menerima pesan serupa.",
+      "C": "Menolak mengklik tautan atau mengunduh file tersebut, melakukan isolasi perangkat digital, melaporkan indikasi serangan siber phising ini kepada tim CSIRT (Computer Security Incident Response Team) instansi, dan melakukan konfirmasi via jalur resmi.",
+      "D": "Membalas pesan tersebut dengan makian keras karena menganggap nomor asing tersebut mencoba melakukan penipuan murahan kepada seorang aparatur negara.",
+      "E": "Menghapus pesan tersebut segera dan memblokir nomornya tanpa melakukan laporan ke tim IT karena merasa diri Anda sudah aman dari jebakan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Keamanan Siber Informasi dan Penanganan Phishing APK",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Divisi Anda mengelola ribuan data keluhan masyarakat secara manual yang menumpuk di gudang fisik. Anda memiliki keahlian coding Python dan berniat membangun skrip otomatisasi analisis sentimen keluhan berbasis open-source untuk memetakan prioritas masalah wilayah. Langkah efisiensi inovasi Anda...",
+    "opsi": {
+      "A": "Langsung mengunggah seluruh database keluhan masyarakat tersebut ke platform AI gratisan di internet secara mandiri agar pekerjaan analisis Anda cepat selesai.",
+      "B": "Menyusun draf proposal teknis inovasi (termasuk arsitektur keamanan data anonimisasi), mempresentasikan simulasinya di depan pimpinan divisi, dan menawarkan diri melatih staf lain untuk mengoperasikan skrip tersebut secara kolektif.",
+      "C": "Menjalankan skrip Python tersebut secara diam-diam hanya untuk menyelesaikan porsi tugas pribadi Anda, agar Anda memiliki banyak waktu luang untuk bersantai di kantor.",
+      "D": "Menjual skrip otomatisasi tersebut kepada vendor rekanan kantor agar mereka yang mengajukannya ke instansi sebagai proyek pengadaan komersial mahal.",
+      "E": "Mengabaikan keahlian coding Anda dan tetap melakukan analisis secara manual semata-mata demi mematuhi kebiasaan kerja lama divisi yang bebas risiko teknologi."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Invasi Efisiensi TIK dan Tata Kelola Data Pemerintahan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda sedang memandu jalannya ujian seleksi CASN berbasis Computer Assisted Test (CAT) mandiri di wilayah kepulauan terluar secara live-streaming ke pusat. Tiba-tiba gardu listrik wilayah meledak akibat petir, mematikan seluruh komputer ujian dan koneksi internet satelit terputus. Apa tindakan penyelesaian masalah teknis Anda?",
+    "opsi": {
+      "A": "Membatalkan sesi ujian hari itu, meminta maaf kepada ratusan peserta, and menjadwalkan ulang ujian ketika jaringan listrik negara selesai diperbaiki total oleh PLN.",
+      "B": "Menyuruh para peserta untuk melanjutkan pengisian soal ujian menggunakan lembar kertas folio manual yang tersedia di ruang panitia agar waktu tidak terbuang.",
+      "C": "Menghidupkan genset cadangan server, menginstruksikan peserta tetap tenang di kursi, mengaktifkan tethering modem enkripsi satelit darurat, melakukan sinkronisasi data lokal berkala, dan melaporkan status force majeure via telepon satelit ke pusat.",
+      "D": "Membiarkan kondisi gelap gulita seraya menunggu perbaikan teknis dari petugas PLN lokal tanpa memberikan kejelasan instruksi waktu kepada para peserta ujian.",
+      "E": "Melarikan diri keluar ruangan untuk mencari bantuan teknisi listrik keliling terdekat dan meninggalkan ruang ujian tanpa pengawasan panitia lain."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Contingency Plan Infastruktur TIK Konten Ujian Negara",
+      "skor_opsi": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang pejabat tinggi senior yang dihormati di kementerian Anda meminta Anda menghapus jejak digital rekaman video keluhan masyarakat mengenai pungutan liar di unit kerjanya dari server pusat data humas. Beliau beralasan demi menjaga stabilitas politik kementerian. Tindakan Anda...",
+    "opsi": {
+      "A": "Menuruti perintah tersebut karena menganggap instruksi lisan dari pejabat tinggi senior setara dengan perintah kedinasan yang wajib diamankan staf bawah.",
+      "B": "Menolak permintaan tersebut secara tegas, menjelaskan bahwa sistem log server memiliki audit-trail otomatis yang tidak dapat diubah tanpa pelanggaran hukum, mengunci akses keamanan video, dan melaporkannya ke inspektorat utama.",
+      "C": "Memindahkan video tersebut ke dalam diska lepas pribadi Anda terlebih dahulu, menghapusnya dari server utama kantor, dan menjadikannya kartu as perlindungan karir Anda.",
+      "D": "Menyarankan pejabat tersebut untuk menyewa peretas luar guna meretas sistem server kementerian agar penghapusan data terlihat seperti insiden eksternal.",
+      "E": "Mendelegasikan perintah penghapusan tersebut kepada staf junior yang tidak paham aturan agar jika terjadi masalah hukum di kemudian hari, Anda bersih dari tuduhan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Perlindungan Jejak Digital Hukum dan Penolakan Intervensi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kantor kementerian Anda menerapkan kebijakan pembatasan penggunaan jaringan internet Wi-Fi kantor hanya untuk domain berakhiran '.go.id' demi keamanan siber nasional. Kebijakan ini membuat Anda kesulitan mengakses jurnal penelitian internasional berbayar yang dibutuhkan untuk draf naskah akademik undang-undang. Solusi Anda...",
+    "opsi": {
+      "A": "Mengakali pembatasan sistem keamanan jaringan Wi-Fi kantor dengan memasang aplikasi VPN ilegal pada komputer kerja Anda secara mandiri.",
+      "B": "Mengajukan permohonan tertulis penyediaan akses khusus terbatas (whitelisting) untuk domain jurnal ilmiah resmi kepada Direktorat TIK instansi dengan melampirkan urgensi dokumen kajian hukum undang-undang.",
+      "C": "Menghentikan proses penyusunan draf naskah akademik undang-undang dan menulis surat kepada atasan bahwa riset tidak dapat dilanjutkan akibat kaku-nya aturan internet.",
+      "D": "Menggunakan kuota internet seluler pribadi pada laptop pribadi di luar area kantor sepanjang hari, tanpa melakukan koordinasi tim penyusun.",
+      "E": "Memprotes kebijakan keamanan siber tersebut di forum rapat umum kementerian dan menuntut agar internet kantor dibuka bebas tanpa enkripsi pembatasan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Prosedur Akses Data Terbatas vs Regulasi Keamanan Siber",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebagai admin akun media sosial resmi instansi, Anda menerima gelombang komentar rasis, provokatif, dan ancaman kekerasan terhadap simbol negara dari akun anonim terorganisir (buzzers) pada kolom komentar unggahan sosialisasi kebijakan subsidi energi. Langkah profesional digital Anda...",
+    "opsi": {
+      "A": "Membalas satu per satu komentar akun anonim tersebut dengan argumen sarkasme yang tajam agar mereka jera melakukan penghinaan di akun negara.",
+      "B": "Menutup total kolom komentar seluruh akun media sosial instansi secara permanen agar ruang digital kementerian bersih dari segala bentuk kritik masyarakat.",
+      "C": "Mengabaikan seluruh komentar tersebut karena menganggap kebebasan berpendapat di media sosial adalah hak mutlak warga net yang dijamin alam demokrasi digital.",
+      "D": "Melakukan tangkapan layar bukti ancaman kekerasan untuk laporan hukum, menyembunyikan (hide) komentar provokatif rasis agar tidak memicu konflik horizontal netizen, melaporkan ke tim siber Polri, dan merilis narasi edukasi data subsidi.",
+      "E": "Menggerakkan jaringan rekan sesama ASN untuk melakukan pelaporan massal (mass-report) terhadap akun-akun tersebut agar diblokir oleh platform."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Manajemen Komunikasi Krisis Media Sosial Negara",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam kelompok diskusi internal dinas kebudayaan, Anda mendengar rekan kerja Anda (seorang analis kebijakan) menyatakan secara terbuka bahwa aksi ekstremisme kekerasan kelompok separatis adalah konsekuensi logis yang wajar akibat ketidakadilan ekonomi pemerintah pusat. Sikap deteksi dini radikalisme Anda...",
+    "opsi": {
+      "A": "Mengabaikan pernyataan tersebut karena menganggapnya hanya sebagai analisis sosiologis akademik biasa dalam ruang diskusi santai staf kantor.",
+      "B": "Menolak pembenaran tersebut secara asertif berbasis nilai konstitusi negara, mencatat poin pernyataannya, dan secara rahasia membuat laporan deteksi dini komprehensif kepada Tim Penanganan Radikalisme ASN di bagian Kepegawaian.",
+      "C": "Langsung meneriakinya sebagai teroris di tengah kantor, memukulnya sebagai wujud pembelaan fisik terhadap kehormatan ideologi negara Pancasila.",
+      "D": "Merekam percakapan tersebut secara video tersembunyi lalu menyebarkannya ke grup jurnalis televisi nasional agar ybs langsung dihakimi oleh opini publik.",
+      "E": "Menyetujui pendapatnya secara sebagian kecil demi menjaga keharmonisan hubungan pertemanan sesama rekan kerja satu ruangan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Deteksi Dini dan Pelaporan Penyebaran Paham Ekstremisme Kantor",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Adik kandung Anda yang sedang kuliah semester 2 memperlihatkan sebuah aplikasi grup chat eksklusif yang diikutinya. Di dalamnya, terdapat tokoh karismatik yang rutin membagikan modul strategi penggantian sistem demokrasi Pancasila dengan sistem teokrasi mutlak melalui gerakan revolusi senyap. Sikap Anda...",
+    "opsi": {
+      "A": "Memarahi adik Anda secara keras, menyita seluruh perangkat ponselnya, dan melarangnya pergi ke kampus selamanya agar tidak terpapar paham radikal lebih jauh.",
+      "B": "Menghargai ketertarikan intelektual adik Anda terhadap pemikiran alternatif, seraya mengingatkannya agar tidak ikut dalam aksi demonstrasi fisik di jalanan.",
+      "C": "Segera menghubungi aparat kepolisian khusus terorisme untuk menangkap adik kandung Anda di rumahnya sebagai wujud kepatuhan mutlak hukum.",
+      "D": "Mengajak adik Anda berdiskusi komparatif sejarah pembentukan bangsa secara mendalam, membeberkan manipulasi doktrin kelompok tersebut, memintanya keluar dari grup, dan melaporkan nomor kontak tokoh pembuat modul ke platform AduanKonten.id.",
+      "E": "Mendiamkan hal tersebut karena merasa urusan pemikiran mahasiswa adalah fase pencarian jati diri yang akan sembuh dengan sendirinya seiring kedewasaan waktu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Proteksi dan Edukasi Ideologi Keluarga Inti",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pasca-keputusan sengketa Pemilu oleh Mahkamah Konstitusi, terjadi polarisasi etnis dan agama yang sangat tajam di lingkungan perumahan Anda. Beredar selebaran hoaks yang menuduh salah satu etnis rumah ibadah lokal melakukan sabotase air bersih warga. Massa mulai berkumpul membawa senjata tajam. Peran Anda sebagai ASN...",
+    "opsi": {
+      "A": "Mengungsikan seluruh anggota keluarga Anda ke hotel di pusat kota demi keselamatan, dan memilih tidak ikut campur urusan pertikaian politik warga sekitar rumah.",
+      "B": "Ikut bergabung dengan kelompok warga mayoritas perumahan untuk mengamankan wilayah gerbang utama dari potensi serangan balasan etnis lain.",
+      "C": "Menghubungi Kapolsek dan Ketua RT segera, menemui kerumunan massa bersama tokoh lintas agama, menyajikan data uji laboratorium air bersih yang asli untuk mematahkan hoaks, dan menenangkan warga agar membubarkan diri secara dalam damai.",
+      "D": "Membuat siaran langsung di media sosial pribadi Anda mengenai situasi mencekam massa membawa senjata tajam agar mendapatkan atensi bantuan dari netizen nasional.",
+      "E": "Menyarankan pengurus rumah ibadah lokal yang dituduh untuk segera meminta maaf secara terbuka kepada massa walaupun mereka tidak melakukan kesalahan tersebut."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "ASN Sebagai Stabilisator Sosial dan Penangkal Hoaks SARA",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang tokoh pemuda di desa binaan Anda (seorang mantan narapidana kasus terorisme yang telah menyatakan setia pada NKRI melalui program deradikalisasi) dikucilkan oleh masyarakat dan ditolak saat ingin membuka usaha koperasi sembako. Karakteristik sosial lokal mulai kembali menjauhinya. Sikap responsif Anda...",
+    "opsi": {
+      "A": "Menyarankan kepada mantan napiter tersebut untuk pindah ke kota lain yang masyarakatnya tidak mengetahui rekam jejak masa lalu hukumnya agar bisa hidup tenang.",
+      "B": "Mengadakan forum dialog inklusif bersama kepala desa dan warga, menghadirkan perwakilan BNPT untuk menjelaskan status valid deradikalisasi ybs, memberikan garansi sosial, dan meluncurkan koperasi tersebut sebagai proyek percontohan reintegrasi nasional.",
+      "C": "Memberikan bantuan dana tunai pribadi secara tertutup kepadanya agar dia tidak perlu membuka koperasi yang berpotensi memicu demonstrasi penolakan dari warga desa.",
+      "D": "Meminta pihak polres untuk melakukan pengawasan melekat 24 jam terhadap tokoh pemuda tersebut karena penolakan warga bisa memicu kekecewaan yang mengaktifkan kembali sel terornya.",
+      "E": "Menyetujui sikap warga desa karena kewaspadaan terhadap mantan pelaku teror jauh lebih penting daripada memberikan ruang pemulihan ekonomi ekonomi."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Mendukung Reintegrasi Sosial Eks-Napiter yang Sudah Tobat",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Biro kepegawaian kementerian Anda mengeluarkan surat edaran yang mewajibkan seluruh ASN mengikuti tes wawasan kebangsaan ulang secara berkala. Rekan-rekan kerja senior di ruangan Anda mengoyak surat edaran tersebut dan menyatakan bahwa nasionalisme mereka tidak perlu diuji oleh sistem komputer bodoh. Sikap nasionalisme Anda...",
+    "opsi": {
+      "A": "Ikut menandatangani petisi penolakan bersama yang digalang para senior untuk dikirimkan kepada Menteri Kepegawaian agar tes tersebut dibatalkan demi marwah pegawai.",
+      "B": "Mengerjakan tes tersebut secara asal-asalan sekadar untuk menggugurkan kewajiban administratif sistem, tanpa memedulikan bobot substansi nilai wawasan kebangsaan Anda.",
+      "C": "Melaporkan secara tertulis nama-nama senior yang mengoyak surat edaran tersebut kepada Badan Intelijen Negara atas tuduhan indikasi makar anti-kebijakan pemerintah.",
+      "D": "Mengisi tes wawasan kebangsaan berkala tersebut dengan sungguh-sungguh secara mandiri, mengajak rekan senior berdiskusi santai mengenai pentingnya instrumen evaluasi ideologi sebagai benteng pencegahan infiltrasi radikalisme birokrasi.",
+      "E": "Mendiamkan tindakan para senior tersebut dan memilih mengisi tes secara sembunyi-sembunyi dari komputer rumah agar tidak ketahuan kelompok penolak."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Kepatuhan Terhadap Sistem Penguatan Ideologi Negara",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang warganet berakun centang biru dengan pengikut jutaan melakukan perundungan digital secara agresif terhadap institusi tempat Anda bekerja pada kolom komentar akun pribadi Anda. Ia menyindir status Anda sebagai 'beban pajaknya' dan menantang debat terbuka mengenai keabsahan ideologi kedaulatan negara sekuler vs keagamaan. Sikap digital Anda...",
+    "opsi": {
+      "A": "Tidak terpancing emosi, menolak melayani debat ideologi di ruang publik digital personal, mengunci privasi komentar akun pribadi Anda, dan menyerahkan akun provokator tersebut kepada Biro Hukum Kementerian untuk tindak lanjut.",
+      "B": "Melayani tantangan debat tersebut dengan menulis esai tanggapan panjang yang menggunakan data statistik kinerja instansi secara rinci agar warganet tersebut dipermalukan secara intelektual.",
+      "C": "Meminta maaf secara terbuka di kolom komentar atas ketidaknyamanan warganet tersebut, dan membenarkan kritiknya bahwa birokrasi negara memang masih buruk.",
+      "D": "Menggerakkan jaringan rekan sesama ASN dan keluarga untuk melakukan pelaporan massal terhadap akun influencer tersebut agar akunnya diblokir permanen oleh platform.",
+      "E": "Menantang balik warganet tersebut untuk bertemu secara fisik di dunia nyata guna menyelesaikan perdebatan ideologi kedaulatan negara lewat jalur hukum adat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Kebijaksanaan Ruang Digital dan Penolakan Provokasi Ideologis",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda ditugaskan memberikan materi wawasan kebangsaan di sebuah universitas swasta terkenal. Di tengah pemaparan Pancasila, seorang perwakilan mahasiswa mengajukan argumen akademis sosiologis yang sangat terstruktur mengenai keunggulan sistem khilafah transnasional dalam menghapus batas kemiskinan global dibanding sistem NKRI. Jawaban edukatif Anda...",
+    "opsi": {
+      "A": "Menghentikan sesi kuliah saat itu juga, menyatakan bahwa mahasiswa tersebut telah terpapar paham terorisme terlarang, dan meminta rektorat untuk mengeluarkan mahasiswa tersebut dari kampus.",
+      "B": "Menolak menjawab pertanyaan tersebut dengan alasan bahwa topik mengenai penggantian ideologi negara adalah hal tabu dan ilegal untuk didiskusikan di dalam forum kampus.",
+      "C": "Menyetujui beberapa poin analisis ekonominya tentang kegagalan kapitalisme pemerintah saat ini, demi menjaga keakraban sosial interaksi dialog dengan audiens mahasiswa.",
+      "D": "Mengapresiasi struktur logika pertanyaannya, memberikan konfirmasi historis fungsional bahwa Pancasila adalah konsensus jenius yang paling kompatibel merajut kemajemukan Indonesia, membeberkan kegagalan empiris sistem khilafah transnasional, dan mengarahkan idealisme mahasiswa pada penguatan ekonomi domestik.",
+      "E": "Meminta forum mahasiswa lainnya untuk menyoraki dan mendepak mahasiswa penanya tersebut keluar dari aula seminar karena dinilai merusak marwah materi kebangsaan Anda."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Edukasi Wawasan Kebangsaan Secara Saintifik-Empiris",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      }
+    }
+  }
+]

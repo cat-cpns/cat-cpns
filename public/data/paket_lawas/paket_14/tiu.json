@@ -1,0 +1,597 @@
+[
+  {
+    "gambar": "",
+    "soal": "SINGA : RUSA = ANTISEPTIK : ...",
+    "opsi": {
+      "A": "Obat",
+      "B": "Hama",
+      "C": "Penyakit",
+      "D": "Kuman",
+      "E": "Kotoran"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "PANGGUNG : AKTOR = ____ : ____",
+    "opsi": {
+      "A": "Perpustakaan : Dosen",
+      "B": "Keamanan : Polisi",
+      "C": "Ring : Petinju",
+      "D": "Musik : Konduktor",
+      "E": "Uang : Mesin"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "KONTRAKTOR : BETON = ____ : ____",
+    "opsi": {
+      "A": "Pengacara : Hukum",
+      "B": "Sopir : Kendaraan",
+      "C": "Guru : Murid",
+      "D": "Tukang : Kayu",
+      "E": "Penjual : Pedagang"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "RATA : MULUS = ____ : ____",
+    "opsi": {
+      "A": "Perahu : Tenggelam",
+      "B": "Jari-Jari : Lingkaran",
+      "C": "Kapak : Pengasah",
+      "D": "Bengkok : Liku",
+      "E": "Terjal : Jurang"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua gunung berbatu dan menjulang. Anda berada di tempat yang tidak berbatu dan tidak menjulang. Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Anda berada di gunung berbatu.",
+      "B": "Anda berada di gunung yang tidak menjulang.",
+      "C": "Anda bukan berada di gunung.",
+      "D": "Anda berada di gunung yang tidak berbatu.",
+      "E": "Anda berada di gunung yang tidak berbatu dan tidak menjulang."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sepatu merah lebih bagus dari sepatu hitam. Sepatu yang lebih bagus harganya lebih mahal dan banyak dibeli orang. Kesimpulan yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Ada sepatu hitam yang lebih mahal dan lebih banyak dibeli orang.",
+      "B": "Sepatu merah yang tidak lebih bagus dari sepatu hitam harganya murah.",
+      "C": "Sepatu yang lebih banyak dibeli orang belum tentu lebih bagus.",
+      "D": "Sepatu merah lebih banyak dibeli orang walaupun harganya lebih mahal.",
+      "E": "Ada sepatu merah yang harganya lebih mahal tidak banyak dibeli orang."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua negara berkembang masih bermasalah dengan tingkat pengangguran dan kemiskinan yang tinggi. Indonesia adalah negara berkembang. Kesimpulan yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Indonesia tidak bermasalah dengan tingkat pengangguran yang tinggi tapi bermasalah dengan kemiskinan.",
+      "B": "Indonesia bermasalah dengan tingkat kemiskinan yang tinggi tetapi tidak dengan tingkat pengangguran.",
+      "C": "Indonesia tidak bermasalah dengan tingkat pengangguran yang tinggi dan juga tidak dengan kemiskinan.",
+      "D": "Bisa jadi Indonesia masih bermasalah dengan tingkat pengangguran dan kemiskinan yang tinggi.",
+      "E": "Indonesia masih bermasalah dengan tingkat pengangguran dan kemiskinan yang tinggi."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua karyawan yang rajin mendapat bonus. Beberapa karyawan divisi A tidak mendapat bonus. Manakah kesimpulan yang paling tepat?",
+    "opsi": {
+      "A": "Semua karyawan divisi A rajin.",
+      "B": "Beberapa karyawan divisi A tidak rajin.",
+      "C": "Semua karyawan yang dapat bonus berasal dari divisi A.",
+      "D": "Tidak ada karyawan divisi A yang rajin.",
+      "E": "Beberapa karyawan divisi A mendapat bonus."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sebuah lomba lari, A lebih cepat dari B. C lebih lambat dari D. D lebih cepat dari A. E lebih cepat dari C namun lebih lambat dari B. Urutan yang benar dari yang tercepat adalah ...",
+    "opsi": {
+      "A": "D – A – B – E – C",
+      "B": "D – B – A – E – C",
+      "C": "D – B – E – A – C",
+      "D": "A – D – B – E – C",
+      "E": "B – D – A – E – C"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima orang, P, Q, R, S, dan T duduk melingkar. P duduk di antara Q dan T. R duduk di sebelah kanan S. Q tidak duduk di sebelah R. Siapa yang duduk di sebelah kanan P?",
+    "opsi": {
+      "A": "Q",
+      "B": "R",
+      "C": "S",
+      "D": "T",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Enam buku dengan warna berbeda: merah, biru, hijau, kuning, putih, hitam, disusun di rak. Merah di sebelah kiri biru. Hijau tidak bersebelahan dengan merah. Kuning berada di ujung kanan. Putih berada tepat di kiri hitam. Biru berada di posisi ke-4 dari kiri. Warna apakah yang berada di posisi ke-2?",
+    "opsi": {
+      "A": "Hijau",
+      "B": "Merah",
+      "C": "Putih",
+      "D": "Hitam",
+      "E": "Hijau atau Putih"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang manajer harus memilih 3 dari 5 kandidat: A, B, C, D, E. Syarat: Jika A dipilih maka B harus dipilih. Jika C dipilih maka D tidak boleh dipilih. B dan D tidak boleh dipilih bersamaan. Pilihan mana yang memenuhi semua syarat?",
+    "opsi": {
+      "A": "A, B, C",
+      "B": "A, B, E",
+      "C": "B, C, E",
+      "D": "C, D, E",
+      "E": "A, C, E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di sebuah kompetisi, ada 6 peserta: 1, 2, 3, 4, 5, 6. Peserta 1 tidak berhadapan dengan peserta 6. Peserta 3 selalu berhadapan dengan peserta yang bernomor tepat dua lebih tinggi darinya. Peserta 2 berhadapan dengan peserta 5. Siapakah yang berhadapan dengan peserta 1?",
+    "opsi": {
+      "A": "Peserta 3",
+      "B": "Peserta 4",
+      "C": "Peserta 5",
+      "D": "Peserta 6",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari: 2.576 + 1.248 × 3 – 4.512 ÷ 6 = ...",
+    "opsi": {
+      "A": "5.068",
+      "B": "5.168",
+      "C": "5.268",
+      "D": "5.368",
+      "E": "5.468"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari: (3/4 × 2/5) ÷ (9/20) + 1/6 = ...",
+    "opsi": {
+      "A": "1/2",
+      "B": "2/3",
+      "C": "3/4",
+      "D": "5/6",
+      "E": "1"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika -102x + 17y = 136, maka nilai 66x – 11y = ...",
+    "opsi": {
+      "A": "-88",
+      "B": "-48",
+      "C": "48",
+      "D": "84",
+      "E": "88"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah perusahaan mengurangi jam kerja pegawainya dari 40 jam per minggu menjadi 36 jam per minggu tanpa mengurangi gaji. Jika seorang pegawai tadinya dibayar Rp90.000 per jam, berapa gaji per jamnya sekarang?",
+    "opsi": {
+      "A": "Rp90.000",
+      "B": "Rp95.000",
+      "C": "Rp100.000",
+      "D": "Rp110.000",
+      "E": "Rp120.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Berdasarkan suatu tes, kelas A, B, dan C memperoleh nilai rata-rata berturut 7,2; 7,5; dan 8,0. Jika jumlah siswa A, B, dan C berturut-turut 35, 40, dan 50 orang, maka nilai rata-rata seluruh siswa adalah ...",
+    "opsi": {
+      "A": "7,560",
+      "B": "7,575",
+      "C": "7,600",
+      "D": "7,628",
+      "E": "7,268"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret berikut: A – C – C – E – ? – G – G – I – I – K. Huruf yang tepat untuk mengisi tanda tanya adalah ...",
+    "opsi": {
+      "A": "E dan G",
+      "B": "G dan H",
+      "C": "H dan I",
+      "D": "G dan J",
+      "E": "E dan J"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka/Huruf",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret angka: 8, 12, 10, 15, 12, 18, ?, ?. Dua angka berikutnya adalah ...",
+    "opsi": {
+      "A": "21 dan 18",
+      "B": "18 dan 14",
+      "C": "14 dan 21",
+      "D": "12 dan 14",
+      "E": "18 dan 21"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka/Huruf",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret angka: 3, 6, 5, 10, 9, 18, 17, ?, ?. Dua angka berikutnya adalah ...",
+    "opsi": {
+      "A": "16 dan 34",
+      "B": "34 dan 33",
+      "C": "33 dan 66",
+      "D": "34 dan 68",
+      "E": "32 dan 64"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka/Huruf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret angka: 2, 3, 5, 8, 13, 21, ?, ?. Dua angka berikutnya adalah ...",
+    "opsi": {
+      "A": "28 dan 44",
+      "B": "34 dan 55",
+      "C": "32 dan 53",
+      "D": "30 dan 51",
+      "E": "33 dan 54"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka/Huruf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Deret angka: 100, 98, 94, 88, 80, ?, ?. Dua angka berikutnya adalah ...",
+    "opsi": {
+      "A": "70 dan 58",
+      "B": "72 dan 60",
+      "C": "70 dan 56",
+      "D": "68 dan 56",
+      "E": "70 dan 60"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka/Huruf",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika x = -(2)^8 dan y = (-2)^8, manakah pernyataan berikut yang benar?",
+    "opsi": {
+      "A": "x > y",
+      "B": "x = y",
+      "C": "x < y",
+      "D": "Hubungan x dan y tidak dapat ditentukan",
+      "E": "x = 2y"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Diketahui p = 2^10 dan q = 4^5. Pernyataan yang benar adalah ...",
+    "opsi": {
+      "A": "p > q",
+      "B": "p < q",
+      "C": "p = q",
+      "D": "2p = q",
+      "E": "Hubungan p dan q tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika a = 0,75 dan b = 3/4, maka ...",
+    "opsi": {
+      "A": "a > b",
+      "B": "a < b",
+      "C": "a = b",
+      "D": "a = 2b",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sebuah toko, setelah diskon pertama 20%, kemudian diskon kedua 15%, harga akhir suatu barang menjadi Rp340.000. Berapa harga asli barang tersebut sebelum diskon?",
+    "opsi": {
+      "A": "Rp450.000",
+      "B": "Rp480.000",
+      "C": "Rp500.000",
+      "D": "Rp520.000",
+      "E": "Rp540.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pada produksi pabrik bulan Januari, 7% produk rusak; bulan Februari, 8% produk rusak. Jika persentase gabungan adalah 7,8%, berapakah perbandingan produksi Januari terhadap Februari?",
+    "opsi": {
+      "A": "1/6",
+      "B": "6/5",
+      "C": "1/8",
+      "D": "1/4",
+      "E": "1/3"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tuan kaya membeli 50 ekor sapi seharga Rp600.000/ekor, dan 25 ekor seharga Rp560.000/ekor. Jika ia ingin harga rata-rata Rp580.000/ekor, berapa harga per ekor yang harus dibayar untuk 25 ekor tambahan?",
+    "opsi": {
+      "A": "Rp530.000",
+      "B": "Rp540.000",
+      "C": "Rp550.000",
+      "D": "Rp560.000",
+      "E": "Rp520.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dodi meninggalkan kota A pukul 6:20 dan tiba di kota B pukul 11:20. Ia mengendarai dengan kecepatan 35 km/jam dan berhenti di jalan selama 1 jam. Berapa jarak dari kota A ke kota B?",
+    "opsi": {
+      "A": "150 km",
+      "B": "130 km",
+      "C": "125 km",
+      "D": "140 km",
+      "E": "154 km"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sekelompok warga ingin menanam pohon palem botol dengan jarak yang sama sepanjang jalan boulevard 1560 m dari ujung ke ujung. Berapa banyak pohon yang harus ditanam dengan jarak 12 m?",
+    "opsi": {
+      "A": "130",
+      "B": "131",
+      "C": "132",
+      "D": "133",
+      "E": "134"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang siswa memperoleh nilai 91, 88, 86, dan 78 untuk 4 mata pelajaran. Berapa nilai yang harus diperoleh untuk mata pelajaran kelima agar nilai rata-ratanya 85?",
+    "opsi": {
+      "A": "84",
+      "B": "86",
+      "C": "85",
+      "D": "82",
+      "E": "83"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_14/img/1_a.png",
+    "soal": "Jawaban yang benar adalah ...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Analogi Gambar",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_14/img/2_b.png",
+    "soal": "Jawaban yang benar adalah ...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Ketidaksamaan Gambar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_14/img/3_c.png",
+    "soal": "Jawaban yang benar adalah ...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Serial Gambar",
+      "jawaban_benar": "C"
+    }
+  }
+]

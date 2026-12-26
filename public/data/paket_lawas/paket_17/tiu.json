@@ -1,0 +1,597 @@
+[
+  {
+    "gambar": "",
+    "soal": "Semua pegawai yang lulus uji kompetensi mendapat sertifikat. Sebagian pegawai unit ini tidak mendapat sertifikat.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Semua pegawai unit ini lulus uji kompetensi",
+      "B": "Sebagian pegawai unit ini tidak lulus uji kompetensi",
+      "C": "Semua pemegang sertifikat lulus uji kompetensi",
+      "D": "Tidak ada pegawai unit ini yang lulus uji kompetensi",
+      "E": "Sebagian yang lulus tidak mendapat sertifikat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika sistem diperbarui, maka layanan terhenti sementara. Layanan tidak terhenti.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Sistem diperbarui",
+      "B": "Sistem tidak diperbarui",
+      "C": "Sistem diperbarui sebagian",
+      "D": "Layanan akan terhenti nanti",
+      "E": "Tidak dapat disimpulkan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua pemohon yang menyertakan bukti bayar diproses. Sebagian pemohon hari ini menyertakan bukti bayar.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Semua pemohon hari ini diproses",
+      "B": "Sebagian pemohon hari ini diproses",
+      "C": "Tidak ada pemohon hari ini yang diproses",
+      "D": "Semua yang diproses menyertakan bukti bayar",
+      "E": "Sebagian yang menyertakan bukti bayar tidak diproses"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tidak ada kendaraan dinas yang boleh dipakai untuk keperluan pribadi. Mobil yang dipakai Pak Anto untuk mudik adalah kendaraan dinas.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Pak Anto tidak melanggar aturan",
+      "B": "Pak Anto melanggar ketentuan penggunaan kendaraan dinas",
+      "C": "Mudik termasuk keperluan dinas",
+      "D": "Kendaraan dinas boleh dipakai saat libur",
+      "E": "Tidak dapat disimpulkan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua kegiatan yang melewati batas anggaran memerlukan persetujuan khusus. Kegiatan pelatihan tidak memerlukan persetujuan khusus.\n\nKesimpulan yang tepat adalah...",
+    "opsi": {
+      "A": "Kegiatan pelatihan melewati batas anggaran",
+      "B": "Kegiatan pelatihan tidak melewati batas anggaran",
+      "C": "Kegiatan pelatihan tidak dianggarkan",
+      "D": "Semua kegiatan memerlukan persetujuan khusus",
+      "E": "Tidak dapat disimpulkan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima orang antre di loket. Rudi tepat di depan Sari. Tono di posisi terakhir. Umi tepat di belakang Vina. Vina di posisi pertama.\n\nPosisi ketiga ditempati oleh...",
+    "opsi": {
+      "A": "Rudi",
+      "B": "Sari",
+      "C": "Tono",
+      "D": "Umi",
+      "E": "Vina"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Empat berkas berbeda warna disusun dari kiri ke kanan. Berkas hijau di sebelah kiri berkas merah. Berkas biru paling kanan. Berkas kuning tidak bersebelahan dengan berkas hijau.\n\nUrutan dari kiri ke kanan adalah...",
+    "opsi": {
+      "A": "Hijau, merah, kuning, biru",
+      "B": "Kuning, hijau, merah, biru",
+      "C": "Hijau, kuning, merah, biru",
+      "D": "Merah, hijau, kuning, biru",
+      "E": "Kuning, merah, hijau, biru"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Enam pegawai mengikuti pelatihan pada tiga sesi, masing-masing sesi diisi dua orang. Adi dan Beni tidak dalam sesi yang sama. Citra selalu satu sesi dengan Adi. Dina di sesi ketiga.\n\nJika Beni di sesi pertama, maka Adi berada di sesi...",
+    "opsi": {
+      "A": "Pertama",
+      "B": "Kedua",
+      "C": "Ketiga",
+      "D": "Kedua atau ketiga",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tiga kota dihubungkan jalan. Jarak kota A ke B adalah 120 km. Jarak kota B ke C adalah 80 km. Jarak kota A ke C melalui jalan langsung adalah 150 km.\n\nSelisih jarak antara rute A-B-C dan rute langsung A-C adalah...",
+    "opsi": {
+      "A": "30 km",
+      "B": "40 km",
+      "C": "50 km",
+      "D": "60 km",
+      "E": "70 km"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam satu tim, setiap anggota menguasai tepat dua keterampilan dari tiga keterampilan yang ada. Ada 3 anggota dan setiap keterampilan dikuasai tepat dua orang.\n\nJumlah pasangan keterampilan yang berbeda dalam tim tersebut adalah...",
+    "opsi": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "6"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Analitis",
+      "topik": "Analitis",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan berikutnya: 8, 12, 20, 36, 68, ...",
+    "opsi": {
+      "A": "100",
+      "B": "116",
+      "C": "124",
+      "D": "132",
+      "E": "140"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan berikutnya: 2, 4, 12, 48, ...",
+    "opsi": {
+      "A": "144",
+      "B": "192",
+      "C": "240",
+      "D": "288",
+      "E": "336"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan berikutnya: 45, 39, 34, 30, 27, ...",
+    "opsi": {
+      "A": "23",
+      "B": "24",
+      "C": "25",
+      "D": "26",
+      "E": "22"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan dua bilangan berikutnya: 3, 9, 6, 18, 15, 45, ...",
+    "opsi": {
+      "A": "42, 126",
+      "B": "40, 120",
+      "C": "42, 120",
+      "D": "44, 132",
+      "E": "40, 126"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan bilangan yang hilang: 7, 14, 28, ..., 112",
+    "opsi": {
+      "A": "42",
+      "B": "48",
+      "C": "56",
+      "D": "64",
+      "E": "70"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan huruf berikutnya: A, B, D, H, ...",
+    "opsi": {
+      "A": "L",
+      "B": "M",
+      "C": "N",
+      "D": "O",
+      "E": "P"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Deret Angka",
+      "topik": "Deret Angka",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari 24 x 25 adalah...",
+    "opsi": {
+      "A": "560",
+      "B": "580",
+      "C": "600",
+      "D": "620",
+      "E": "640"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari 5/6 dikurangi 3/8 adalah...",
+    "opsi": {
+      "A": "9/24",
+      "B": "10/24",
+      "C": "11/24",
+      "D": "12/24",
+      "E": "13/24"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika 3(2x - 1) = 21, maka nilai x adalah...",
+    "opsi": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari 30% dari 20% dari 500 adalah...",
+    "opsi": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "35",
+      "E": "40"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Akar kuadrat dari 3.136 adalah...",
+    "opsi": {
+      "A": "54",
+      "B": "56",
+      "C": "58",
+      "D": "62",
+      "E": "64"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Berhitung",
+      "topik": "Berhitung",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah instansi menyalurkan bantuan kepada 250 keluarga. Sebanyak 36% menerima bantuan pangan, 24% menerima bantuan pendidikan, dan sisanya bantuan kesehatan. Berapa keluarga yang menerima bantuan kesehatan?",
+    "opsi": {
+      "A": "90",
+      "B": "100",
+      "C": "110",
+      "D": "120",
+      "E": "130"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah kendaraan menempuh 90 km dengan 6 liter bahan bakar. Berapa liter yang dibutuhkan untuk menempuh 240 km?",
+    "opsi": {
+      "A": "14 liter",
+      "B": "15 liter",
+      "C": "16 liter",
+      "D": "18 liter",
+      "E": "20 liter"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Harga sebuah barang setelah diskon 15% adalah Rp204.000. Berapa harga sebelum diskon?",
+    "opsi": {
+      "A": "Rp228.000",
+      "B": "Rp234.000",
+      "C": "Rp240.000",
+      "D": "Rp246.000",
+      "E": "Rp250.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rata-rata nilai 12 peserta adalah 75. Jika ditambah tiga peserta dengan nilai rata-rata 85, berapa rata-rata seluruh peserta?",
+    "opsi": {
+      "A": "76",
+      "B": "77",
+      "C": "78",
+      "D": "79",
+      "E": "80"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah pekerjaan dapat diselesaikan 15 orang dalam 8 hari. Jika ingin selesai dalam 5 hari, berapa tambahan pekerja yang diperlukan?",
+    "opsi": {
+      "A": "6 orang",
+      "B": "8 orang",
+      "C": "9 orang",
+      "D": "10 orang",
+      "E": "12 orang"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Soal Cerita",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola berikut, lalu tentukan gambar yang tepat untuk mengisi tanda tanya.",
+    "opsi": {
+      "A": "□■□",
+      "B": "■□■",
+      "C": "□□□",
+      "D": "■■■",
+      "E": "□■■"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lengkapi analogi gambar berikut.",
+    "opsi": {
+      "A": "⬓",
+      "B": "⬒",
+      "C": "◧",
+      "D": "◨",
+      "E": "⬛"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Data pengaduan layanan selama empat triwulan berturut-turut adalah 180, 168, 154, dan 142 pengaduan. Simpulan yang paling didukung data tersebut adalah ...",
+    "opsi": {
+      "A": "Jumlah pengaduan pada triwulan berikutnya tepat 120",
+      "B": "Data tersebut tidak menunjukkan pola apa pun",
+      "C": "Jumlah pengaduan menurun konsisten sekitar 12–13 per triwulan dan berpotensi terus menurun bila pola berlanjut",
+      "D": "Penurunan terjadi semata-mata karena jumlah pegawai berkurang",
+      "E": "Jumlah pengaduan akan naik tajam pada triwulan berikutnya"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Penalaran Induktif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tiga desa yang mengikuti pelatihan pemasaran digital mencatat kenaikan penjualan UMKM 20–30%, sedangkan desa serupa yang tidak mengikuti pelatihan relatif stagnan. Simpulan paling hati-hati adalah ...",
+    "opsi": {
+      "A": "Pelatihan digital cenderung berkaitan dengan kenaikan penjualan, tetapi hubungan sebab-akibatnya perlu diuji lebih lanjut",
+      "B": "Pelatihan digital pasti meningkatkan penjualan semua desa sebesar 30%",
+      "C": "Kenaikan penjualan hanya mungkin terjadi karena pelatihan digital",
+      "D": "Desa yang tidak mengikuti pelatihan pasti mengalami penurunan penjualan",
+      "E": "Pelatihan digital tidak berpengaruh terhadap penjualan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Penalaran Induktif",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jumlah kunjungan perpustakaan tercatat Januari 1.200, Februari 1.350, Maret 1.500, dan April 1.650. Perkiraan paling masuk akal untuk Mei bila pola tersebut berlanjut adalah ...",
+    "opsi": {
+      "A": "Tidak dapat diperkirakan sama sekali",
+      "B": "Sekitar 1.800",
+      "C": "Tepat 2.500",
+      "D": "Sekitar 1.200",
+      "E": "Tepat 900"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Penalaran Induktif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Fakta: (1) kebijakan antrean daring mengurangi waktu tunggu di tiga kantor; (2) keluhan tatap muka turun di kantor yang menerapkannya; (3) kantor yang belum menerapkan tidak mengalami perubahan berarti. Generalisasi yang paling didukung adalah ...",
+    "opsi": {
+      "A": "Antrean daring selalu menghilangkan seluruh keluhan",
+      "B": "Antrean daring tidak berguna karena keluhan masih ada",
+      "C": "Semua kantor wajib menerapkannya tanpa perlu evaluasi",
+      "D": "Antrean daring berpotensi memperbaiki pengalaman layanan, meski hasilnya dapat berbeda di tiap kantor",
+      "E": "Penurunan keluhan pasti disebabkan oleh faktor lain"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Penalaran Induktif",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tiga sekolah yang menerapkan kelas coding mengalami kenaikan nilai matematika. Namun, sekolah tersebut juga menambah dua jam pelajaran matematika per pekan. Simpulan yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Kelas coding pasti satu-satunya penyebab kenaikan nilai",
+      "B": "Tambahan jam belajar dipastikan tidak berpengaruh",
+      "C": "Kelas coding tidak bermanfaat bagi siswa",
+      "D": "Semua sekolah harus segera menerapkan kelas coding",
+      "E": "Kenaikan nilai dapat berkaitan dengan kelas coding atau tambahan jam belajar, sehingga perlu penelitian lanjutan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Penalaran Induktif",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>○ ● ◐<br>● ◐ ○<br>◐ ○ ?<br><br>Simbol yang tepat untuk mengisi tanda tanya adalah ...",
+    "opsi": {
+      "A": "◐",
+      "B": "○",
+      "C": "●",
+      "D": "◑",
+      "E": "◒"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Penalaran Matriks",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>● ■ ▲<br>◐ ◪ △<br>○ □ ?<br><br>Simbol yang tepat untuk mengisi tanda tanya adalah ...",
+    "opsi": {
+      "A": "▲",
+      "B": "○",
+      "C": "□",
+      "D": "△",
+      "E": "◭"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Penalaran Matriks",
+      "jawaban_benar": "D"
+    }
+  }
+]

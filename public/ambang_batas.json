@@ -1,0 +1,56 @@
+{
+  "seleksi": "SKD CPNS",
+  "periode": "2026/2027",
+  "metode": "CAT BKN",
+  "durasi_menit": 100,
+  "catatan_durasi": "130 menit untuk penyandang disabilitas sensorik netra pada formasi disabilitas",
+  "subtes": [
+    {
+      "kode": "TWK",
+      "nama": "Tes Wawasan Kebangsaan",
+      "jumlah_soal": 30,
+      "skor_maksimal": 150,
+      "ambang_batas": 65,
+      "bobot_penilaian": {
+        "tipe": "benar_salah",
+        "benar": 5,
+        "salah": 0,
+        "kosong": 0,
+        "keterangan": "Benar: 5, Salah/Kosong: 0"
+      }
+    },
+    {
+      "kode": "TIU",
+      "nama": "Tes Intelegensia Umum",
+      "jumlah_soal": 35,
+      "skor_maksimal": 175,
+      "ambang_batas": 80,
+      "bobot_penilaian": {
+        "tipe": "benar_salah",
+        "benar": 5,
+        "salah": 0,
+        "kosong": 0,
+        "keterangan": "Benar: 5, Salah/Kosong: 0"
+      }
+    },
+    {
+      "kode": "TKP",
+      "nama": "Tes Karakteristik Pribadi",
+      "jumlah_soal": 45,
+      "skor_maksimal": 225,
+      "ambang_batas": 166,
+      "bobot_penilaian": {
+        "tipe": "skala",
+        "min": 1,
+        "max": 5,
+        "kosong": 0,
+        "keterangan": "Skala 1-5, Kosong: 0"
+      }
+    }
+  ],
+  "total": {
+    "jumlah_soal": 110,
+    "skor_maksimal": 550,
+    "ambang_batas": null
+  }
+}

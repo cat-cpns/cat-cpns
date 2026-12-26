@@ -1,0 +1,597 @@
+[
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>3, 6, 12, 24, 48, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "72",
+      "B": "84",
+      "C": "96",
+      "D": "108",
+      "E": "120"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>5, 8, 14, 23, 35, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "47",
+      "B": "48",
+      "C": "49",
+      "D": "50",
+      "E": "52"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan Bertingkat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>2, 3, 5, 9, 17, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "25",
+      "B": "31",
+      "C": "33",
+      "D": "35",
+      "E": "41"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>81, 27, 9, 3, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "6",
+      "E": "9"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>2, 6, 12, 20, 30, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "36",
+      "B": "40",
+      "C": "42",
+      "D": "44",
+      "E": "48"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan Bertingkat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>3, 4, 6, 9, 13, 18, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "21",
+      "B": "22",
+      "C": "23",
+      "D": "24",
+      "E": "26"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan Bertingkat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>1, 2, 6, 24, 120, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "240",
+      "B": "360",
+      "C": "480",
+      "D": "600",
+      "E": "720"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Perkalian",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>7, 10, 16, 25, 37, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "49",
+      "B": "50",
+      "C": "51",
+      "D": "52",
+      "E": "54"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan Bertingkat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>4, 9, 16, 25, 36, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "42",
+      "B": "45",
+      "C": "47",
+      "D": "48",
+      "E": "49"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan Kuadrat",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>1, 1, 2, 3, 5, 8, 13, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "18",
+      "B": "19",
+      "C": "20",
+      "D": "21",
+      "E": "23"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Fibonacci",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola bilangan berikut.<br><br>2, 5, 11, 23, 47, ...<br><br>Bilangan selanjutnya adalah...",
+    "opsi": {
+      "A": "91",
+      "B": "93",
+      "C": "94",
+      "D": "95",
+      "E": "97"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Bilangan",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola huruf berikut.<br><br>B, D, G, K, P, ...<br><br>Huruf selanjutnya adalah...",
+    "opsi": {
+      "A": "S",
+      "B": "T",
+      "C": "U",
+      "D": "V",
+      "E": "W"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Huruf",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola huruf berikut.<br><br>A, C, F, J, O, ...<br><br>Huruf selanjutnya adalah...",
+    "opsi": {
+      "A": "S",
+      "B": "T",
+      "C": "U",
+      "D": "V",
+      "E": "W"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Huruf",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola berikut.<br><br>AZ, BY, CX, DW, ...<br><br>Pola selanjutnya adalah...",
+    "opsi": {
+      "A": "EV",
+      "B": "EU",
+      "C": "FV",
+      "D": "DV",
+      "E": "EW"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Pola Huruf Berpasangan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola berikut.<br><br>11 &times; 11 = 121<br>111 &times; 111 = 12321<br>1111 &times; 1111 = 1234321<br><br>Maka 11111 &times; 11111 = ...",
+    "opsi": {
+      "A": "12344321",
+      "B": "123454321",
+      "C": "1234554321",
+      "D": "1234543211",
+      "E": "12345654321"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Generalisasi Pola",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan pola berikut.<br><br>1 &times; 9 + 2 = 11<br>12 &times; 9 + 3 = 111<br>123 &times; 9 + 4 = 1111<br><br>Maka 1234 &times; 9 + 5 = ...",
+    "opsi": {
+      "A": "1111",
+      "B": "11110",
+      "C": "11111",
+      "D": "111111",
+      "E": "1111111"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Generalisasi Pola",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekap kunjungan layanan selama empat bulan: Januari 120, Februari 145, Maret 170, April 195. Jika pola kenaikan yang sama berlanjut, perkiraan kunjungan bulan Mei adalah...",
+    "opsi": {
+      "A": "205",
+      "B": "210",
+      "C": "215",
+      "D": "220",
+      "E": "225"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Prediksi Berdasarkan Data",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekap keluhan layanan satu bulan: waktu tunggu 60%, persyaratan berbelit 25%, sikap petugas 10%, lain-lain 5%. Kesimpulan yang paling didukung data tersebut adalah...",
+    "opsi": {
+      "A": "Petugas layanan tidak kompeten",
+      "B": "Persyaratan layanan perlu dihapus seluruhnya",
+      "C": "Perbaikan prioritas adalah mempersingkat waktu tunggu",
+      "D": "Semua keluhan berasal dari masalah yang sama",
+      "E": "Jumlah keluhan tidak dapat dikurangi"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Induktif",
+      "topik": "Simpulan Data",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>2 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; 5<br>4 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 9<br>6 &nbsp;|&nbsp; 7 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "11",
+      "B": "12",
+      "C": "13",
+      "D": "14",
+      "E": "15"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Aritmetika",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>3 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 12<br>5 &nbsp;|&nbsp; 2 &nbsp;|&nbsp; 10<br>7 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "18",
+      "B": "20",
+      "C": "21",
+      "D": "24",
+      "E": "28"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Aritmetika",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>8 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 2<br>12 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; 4<br>20 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "6"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Aritmetika",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>1 &nbsp;|&nbsp; 2 &nbsp;|&nbsp; 3<br>4 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 6<br>7 &nbsp;|&nbsp; 8 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12",
+      "E": "13"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Berurutan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>3 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 25<br>4 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 41<br>5 &nbsp;|&nbsp; 6 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "51",
+      "B": "55",
+      "C": "61",
+      "D": "65",
+      "E": "71"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Kuadrat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>10 &nbsp;|&nbsp; 6 &nbsp;|&nbsp; 4<br>15 &nbsp;|&nbsp; 9 &nbsp;|&nbsp; 6<br>20 &nbsp;|&nbsp; 13 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8",
+      "E": "9"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Aritmetika",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>2 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; 8<br>4 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 24<br>6 &nbsp;|&nbsp; 7 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "36",
+      "B": "42",
+      "C": "48",
+      "D": "54",
+      "E": "56"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Perkalian",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks huruf berikut.<br><br>A &nbsp;|&nbsp; C &nbsp;|&nbsp; E<br>G &nbsp;|&nbsp; I &nbsp;|&nbsp; K<br>M &nbsp;|&nbsp; O &nbsp;|&nbsp; ?<br><br>Huruf yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S",
+      "E": "T"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Huruf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>2 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 16<br>3 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 45<br>4 &nbsp;|&nbsp; 6 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "72",
+      "B": "84",
+      "C": "90",
+      "D": "96",
+      "E": "108"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Perkalian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>9 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; 6<br>16 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 12<br>25 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "15",
+      "B": "18",
+      "C": "20",
+      "D": "22",
+      "E": "25"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Aritmetika",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>1 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 9<br>2 &nbsp;|&nbsp; 6 &nbsp;|&nbsp; 10<br>3 &nbsp;|&nbsp; 7 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12",
+      "E": "13"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Berurutan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>2 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; 7<br>3 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 13<br>4 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "17",
+      "B": "19",
+      "C": "20",
+      "D": "21",
+      "E": "23"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Perkalian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>2 &nbsp;|&nbsp; 7 &nbsp;|&nbsp; 6<br>9 &nbsp;|&nbsp; 5 &nbsp;|&nbsp; 1<br>4 &nbsp;|&nbsp; 3 &nbsp;|&nbsp; ?<br><br>Jika setiap baris memiliki jumlah yang sama, bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9",
+      "E": "10"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Jumlah Tetap",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>1 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 9<br>16 &nbsp;|&nbsp; 25 &nbsp;|&nbsp; 36<br>49 &nbsp;|&nbsp; 64 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "72",
+      "B": "81",
+      "C": "90",
+      "D": "100",
+      "E": "121"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Kuadrat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>5 &nbsp;|&nbsp; 25 &nbsp;|&nbsp; 6<br>7 &nbsp;|&nbsp; 49 &nbsp;|&nbsp; 8<br>9 &nbsp;|&nbsp; 81 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12",
+      "E": "13"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Kuadrat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>2 &nbsp;|&nbsp; 4 &nbsp;|&nbsp; 8<br>3 &nbsp;|&nbsp; 9 &nbsp;|&nbsp; 27<br>4 &nbsp;|&nbsp; 16 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "32",
+      "B": "48",
+      "C": "54",
+      "D": "64",
+      "E": "72"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Perkalian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan matriks berikut.<br><br>4 &nbsp;|&nbsp; 6 &nbsp;|&nbsp; 5<br>8 &nbsp;|&nbsp; 10 &nbsp;|&nbsp; 9<br>12 &nbsp;|&nbsp; 14 &nbsp;|&nbsp; ?<br><br>Bilangan yang tepat menggantikan tanda tanya adalah...",
+    "opsi": {
+      "A": "11",
+      "B": "12",
+      "C": "13",
+      "D": "14",
+      "E": "15"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Matriks Rata-rata",
+      "jawaban_benar": "C"
+    }
+  }
+]

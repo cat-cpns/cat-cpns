@@ -1,0 +1,1037 @@
+[
+  {
+    "gambar": "",
+    "soal": "Jika saya memiliki bawahan yang kompetensinya rendah, maka ...",
+    "opsi": {
+      "A": "Saya menuntutnya untuk meningkatkan kemampuannya",
+      "B": "Saya menegaskan bila dia tidak meningkatkan kemampuannya, maka saya tidak segan akan memberhentikannya",
+      "C": "Saya akan memberhentikannya dengan segera",
+      "D": "Saya meminta atasan saya untuk memindahkannya ke unit lain",
+      "E": "Saya membimbing dan memintanya untuk meningkatkan kemampuannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kepemimpinan Demokratis",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seluruh pekerjaan telah selesai saya kerjakan namun jam kerja hari ini masih tersisa sekitar 2 jam lebih. Maka saya ...",
+    "opsi": {
+      "A": "Mumpung masih di kantor dengan fasilitas internet, maka saya pergunakan untuk mengakses situs jaringan sosial Facebook",
+      "B": "Setelah lelah bekerja hari ini, saya rasa tak ada salahnya saya mengobrol dengan rekan-rekan kerja lain untuk sekedar mengisi waktu",
+      "C": "Saya lebih suka membaca tabloid infotainment",
+      "D": "Saya pergunakan untuk chatting dengan kawan lama",
+      "E": "Saya pergunakan untuk membaca buku-buku pengembangan diri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengembangan Diri Mandiri",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menurut rekan-rekan saya, saya ini orang yang ...",
+    "opsi": {
+      "A": "Tidak memiliki ketekunan dalam mengerjakan pekerjaan rutin",
+      "B": "Memiliki ketekunan rendah",
+      "C": "Terkadang tekun",
+      "D": "Terkadang mudah jengkel dan kurang tekun mengerjakan sesuatu",
+      "E": "Cukup tekun"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Setelah menyelesaikan pekerjaan tertentu, saya ...",
+    "opsi": {
+      "A": "Langsung melakukan aktifitas lain",
+      "B": "Istirahat sejenak",
+      "C": "Mengakses situs jejaring sosial semacam facebook untuk mengetahui kabar terbaru dari kerabat dan kawan saya",
+      "D": "Membaca koran",
+      "E": "Meneliti pekerjaan tersebut apakah masih ada kekeliruan, lalu melakukan aktifitas lain"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 3,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah seorang anggota unit biasa. Saat ini unit anda dihadapkan pada situasi rumit yang membutuhkan pengambilan keputusan saat ini juga dari pimpinan unit, padahal pimpinan unit baru tiba di kantor 4 jam lagi. Sikap anda adalah ...",
+    "opsi": {
+      "A": "Tetap menunggu pimpinan unit untuk datang",
+      "B": "Meminta rekan lain saja yang mengambil keputusan",
+      "C": "Bagaimanapun juga, saya tidak bersedia mengambil keputusan karena hal itu berisiko tinggi bagi karier saya",
+      "D": "Saya akan mengambil keputusan untuk menyelamatkan kondisi rumit tersebut",
+      "E": "Saya menelpon dulu pimpinan lalu mengambil keputusan sesuai arahan pimpinan dan berdasarkan kondisi saat itu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kepemimpinan Demokratis",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hari ini rekan kerja di kantor Anda, ayahnya sakit keras dan rekan anda tak punya biaya untuk membawanya ke Rumah Sakit. Tindakan anda ...",
+    "opsi": {
+      "A": "Saya menasehatinya untuk lain kali mencari fasilitas Jamkesmas",
+      "B": "Saya menganjurkannya untuk mengikuti asuransi kesehatan",
+      "C": "Saya memberinya bantuan semampu saya",
+      "D": "Saya mengkoordinir rekan-rekan lain untuk turut membantu",
+      "E": "Saya melaporkan kepada atasan tentang hal ini"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Empati Sosial",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ayah sahabat anda mengalami serangan jantung dan masuk Rumah Sakit. Sikap anda ...",
+    "opsi": {
+      "A": "Saya percaya dokter RS mampu menangani dengan baik",
+      "B": "Saya akan menjenguknya ketika ada waktu yang benar-benar longgar",
+      "C": "Saya akan menjenguknya",
+      "D": "Saya menanyakan apakah kondisinya memang parah",
+      "E": "Saya berharap semoga lekas sembuh"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Empati Sosial",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang kawan di kantor sering meminta untuk diajari hal-hal seputar pekerjaan yang belum diketahuinya, maka saya ...",
+    "opsi": {
+      "A": "Mengajarinya cukup sekali saja",
+      "B": "Mengajari dan menyarankannya membaca buku yang dapat membantu peningkatan profesional pekerjaan",
+      "C": "Mengajari kalau memang saya memiliki waktu yang sangat longgar",
+      "D": "Memintanya agar belajar mandiri",
+      "E": "Memintanya dengan tegas agar belajar sendiri, karena itulah inti tanggung jawab"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Kerjasama Tim",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika saya bepergian dengan bis kota, ...",
+    "opsi": {
+      "A": "Saya selalu mengajak bicara orang yang duduk di samping saya",
+      "B": "Saya takut mengajak bicara orang yang duduk di samping saya",
+      "C": "Saya ingin orang yang duduk di samping saya mengajak saya bicara",
+      "D": "Saya diam saja",
+      "E": "Saya tak mau mengajak bicara karena itu bukan urusan saya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam keseharian, ...",
+    "opsi": {
+      "A": "Saya sering curhat kepada orang lain",
+      "B": "Orang lain sering curhat kepada saya",
+      "C": "Tak perlu saya curhat, biarlah masalah itu saya tanggung sendiri",
+      "D": "Saya tak ingin menjadi tempat curhat orang lain karena hanya membebani pikiran saya",
+      "E": "Mungkin curhat itu diperlukan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menurut rekan-rekan saya, saya termasuk orang yang ...",
+    "opsi": {
+      "A": "Memiliki toleransi tinggi",
+      "B": "Terkadang kurang toleran terhadap kesulitan rekan",
+      "C": "Memiliki toleransi sedang",
+      "D": "Memiliki toleransi rendah",
+      "E": "Tidak memiliki toleransi sama sekali"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Setelah melaksanakan tugas tertentu yang diberikan atasan, ternyata ada instruksi yang salah dari atasan sehingga anda harus mengulangi tugas tersebut. Bagaimana sikap anda?",
+    "opsi": {
+      "A": "Saya tetap mengulanginya meskipun sambil sedikit melampiaskan kekesalan kepada atasan",
+      "B": "Meskipun dia atasan saya, saya menegurnya dengan keras atas kesalahan yang merugikan orang lain tersebut",
+      "C": "Saya mengulanginya meskipun dalam hati terasa sangat marah",
+      "D": "Saya tidak bersedia mengulanginya karena kesalahan bukan dari pihak saya",
+      "E": "Saya bersedia mengulanginya dan saya juga memintanya untuk lebih berhati-hati dalam memberikan instruksi di kemudian hari"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di kantor Anda ada beberapa peralatan yang tidak berfungsi (rusak), namun hanya anda yang mengetahuinya. Apa tindakan anda?",
+    "opsi": {
+      "A": "Saya akan diam saja, karena jika saya melaporkan hal ini ke bagian perlengkapan, maka akan dikira saya yang telah merusaknya",
+      "B": "Saya beritahu rekan kerja terdekat saya",
+      "C": "Saya menginvestigasi siapa yang merusaknya",
+      "D": "Saya laporkan kepada bagian perlengkapan",
+      "E": "Saya diam saja karena tugas saya sendiri pun masih banyak"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas Pribadi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Apa yang anda lakukan bila terjadi bencana alam di wilayah anda?",
+    "opsi": {
+      "A": "Saya akan menyumbangkan seluruh gaji saya bulan ini untuk korban bencana alam tersebut",
+      "B": "Saya akan menyumbangkan sebagian gaji saya karena saya pun membutuhkan biaya hidup untuk diri sendiri dan keluarga",
+      "C": "Saya mengajak rekan-rekan kerja di kantor, kerabat dan siapapun untuk menyumbang sesuai dengan kemampuannya bagi korban bencana alam",
+      "D": "Saya laporkan kepada atasan di kantor agar menyalurkan sumbangan",
+      "E": "Saya percaya pengelolaan sumbangan bagi korban bencana alam seperti itu akan diatur oleh pemerintah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Bela Negara",
+      "topik": "Etika Pelayanan Publik",
+      "skor_opsi": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di lingkungan kerja yang baru, ...",
+    "opsi": {
+      "A": "Saya perlu waktu untuk mengenal rekan-rekan kerja",
+      "B": "Saya menunggu rekan kerja yang ingin berkenalan",
+      "C": "Saya langsung mampu akrab dengan rekan kerja",
+      "D": "Jika saya membutuhkan bantuan baru saya akan berkenalan",
+      "E": "Jika ada yang ingin berkenalan tentunya saya senang sekali"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saya baru saja dimutasikan ke unit lain yang sama sekali baru bagi saya. Sikap saya adalah ...",
+    "opsi": {
+      "A": "Berusaha memahami mekanisme kerja unit melalui arsip dan aturan kebijakan",
+      "B": "Jarang masuk karena belum jelas apa yang harus dikerjakan",
+      "C": "Duduk-duduk saja sambil menunggu perintah atasan",
+      "D": "Berusaha mempelajari dan memahami mekanisme kerja unit melalui rekan sejawat",
+      "E": "Mengamati proses pekerjaan yang dilakukan rekan sejawat"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Adaptasi Perubahan Organisasi",
+      "skor_opsi": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sikap saya terhadap perubahan-perubahan, ide-ide baru dan cara-cara baru dalam melaksanakan suatu pekerjaan adalah ...",
+    "opsi": {
+      "A": "Stabilitas dalam bekerja lebih penting",
+      "B": "Perubahan adalah sesuatu yang pasti",
+      "C": "Perubahan bukan jaminan keberhasilan pekerjaan",
+      "D": "Dengan adanya perubahan, kondisi kerja pasti lebih baik",
+      "E": "Keberhasilan pekerjaan tergantung jenis perubahan, ide, dan cara-cara baru tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Inovasi Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Terjadi pergantian pimpinan di unit kerja saya. Sikap saya adalah ...",
+    "opsi": {
+      "A": "Tidak peduli",
+      "B": "Berusaha mengenal dan memahami visi dan misi pimpinan baru",
+      "C": "Tidak berusaha mendekati pimpinan baru karena takut dicap penjilat",
+      "D": "Berusaha mengenal pribadi pimpinan baru",
+      "E": "Pergantian pimpinan itu sesuatu yang biasa"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Adaptasi Perubahan Organisasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saya diutus mengikuti suatu Diklat. Oleh panitia penyelenggara saya ditempatkan sekamar dengan orang yang tidak saya kenal yang berasal dari kota lain. Sikap saya adalah ...",
+    "opsi": {
+      "A": "Mengajukan keberatan tetapi akhirnya menerima aturan panitia",
+      "B": "Protes keras dan minta ditempatkan sendiri saja",
+      "C": "Mengajukan keberatan dan minta ditempatkan dengan minimal orang yang dikenal",
+      "D": "Menerima aturan panitia dan berusaha mengenal dan memahami teman sekamar",
+      "E": "Menerima aturan panitia"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Adaptasi Sosial",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Prediksi pengamat ekonomi bahwa bulan depan akan terjadi inflasi besar di Indonesia membuat saya ...",
+    "opsi": {
+      "A": "Susah tidur",
+      "B": "Depresi berat, karena inflasi berarti harga barang naik",
+      "C": "Mengambil langkah hati-hati dalam membelanjakan uang",
+      "D": "Biarlah yang akan terjadi terjadilah",
+      "E": "Tidak percaya dengan prediksi yang menyusahkan itu"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika rencana saya melakukan inovasi pekerjaan ditentang oleh rekan kerja saya, maka ...",
+    "opsi": {
+      "A": "Saya merasa kecewa",
+      "B": "Saya marah, karena bagaimanapun juga inovasi tersebut untuk kebaikan bersama",
+      "C": "Saya sedih karena inovasi tersebut terhambat",
+      "D": "Saya meminta penjelasan dari rekan tersebut dan mencari solusi terbaik",
+      "E": "Saya berani berdebat dengan rekan tersebut karena saya yakin bahwa rencana inovasi itu membawa angin perubahan yang positif"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Karena ruang kantor sempit maka penambahan sekat untuk karyawan baru terpaksa mempersempit seluruh sekat yang sudah ada termasuk sekat anda ...",
+    "opsi": {
+      "A": "Saya perlu waktu beberapa bulan untuk penyesuaian diri terhadap sempitnya sekat saya saat ini",
+      "B": "Seharusnya tak perlu ada karyawan baru, karena hanya mempersempit ruang sekat yang sudah sempit",
+      "C": "Apa mau dikata, saya harus menerima kondisi ini",
+      "D": "Saya menerima perubahan ini",
+      "E": "Saya mengajak rekan kerja lain untuk protes dan berdemo kepada atasan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kemampuan Adaptasi",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bila ada rekan kerja yang salah memanggil nama saya, ...",
+    "opsi": {
+      "A": "Saya sedikit tersinggung, karena nama adalah kehormatan seseorang",
+      "B": "Saya tak boleh tersinggung",
+      "C": "Saya mengingatkannya",
+      "D": "Saya mengingatkannya dengan keras agar tidak diulang",
+      "E": "Itu tidak menjadi masalah"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rekan kali ini lupa belum mengembalikan bolpoin yang dipinjamnya ...",
+    "opsi": {
+      "A": "Saya akan menegurnya dengan keras agar tidak terulang lagi",
+      "B": "Saya membiarkannya terlebih dulu sebab ini yang pertama kalinya dia lupa",
+      "C": "Saya mengikhlaskan bolpoin tersebut, toh harganya murah",
+      "D": "Saya mengingatkannya",
+      "E": "Saya menyindirnya agar ingat kelalaiannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saya sudah berusaha untuk memperbaiki kelemahan diri, tetapi belum juga menampakkan hasilnya. Sehingga saya ...",
+    "opsi": {
+      "A": "Menerimanya dengan terpaksa",
+      "B": "Menerimanya, meski tentu saja dengan sedikit kekecewaan",
+      "C": "Menerimanya dengan lapang dada",
+      "D": "Membenci diri saya sendiri",
+      "E": "Meratapi diri sendiri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Semangat Berprestasi",
+      "skor_opsi": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ketika sedang melakukan presentasi, saya menerima pesan singkat (SMS) yang mengabarkan bahwa anak saya diopname di rumah sakit. Reaksi saya adalah ...",
+    "opsi": {
+      "A": "Menghentikan presentasi dan langsung menuju rumah sakit",
+      "B": "Mencari tahu kondisi anak saya kemudian memutuskan apakah tetap presentasi atau ke rumah sakit",
+      "C": "Membalas SMS dan melanjutkan presentasi",
+      "D": "Melanjutkan presentasi",
+      "E": "Menghentikan presentasi dan mencari tahu kondisi anak saya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Krisis Profesional",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 4
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika hal-hal kecil merusak rencana besar saya, ...",
+    "opsi": {
+      "A": "Saya sangat sedih dan marah kenapa hal kecil mampu merusak rencana besar",
+      "B": "Saya marah",
+      "C": "Saya melakukan evaluasi menyeluruh",
+      "D": "Saya akan melakukan teguran kepada pihak pelaksana",
+      "E": "Saya perlu waktu untuk menenangkan diri"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Manajemen Kegagalan",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pengumuman pemenang tender akan diumumkan besok ...",
+    "opsi": {
+      "A": "Malam ini saya tidak bisa tidur",
+      "B": "Malam ini saya melakukan refreshing terlebih dulu, agar besok tidak terlalu tertekan bila bukan saya pemenangnya",
+      "C": "Biarlah takdir yang menentukan",
+      "D": "Saya berharap menang, namun jika kalah, saya siap",
+      "E": "Pokoknya saya yakin dan harus menang"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika saya sedang marah kepada orang lain, ...",
+    "opsi": {
+      "A": "Saya susah memberitahukannya",
+      "B": "Saya marah dengan diam mengacuhkannya",
+      "C": "Saya memberitahukan kesalahannya",
+      "D": "Saya tampar wajahnya",
+      "E": "Kalau memang keterlaluan baru saya tampar wajahnya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dibandingkan dengan rekan-rekan kerja saya yang lain, gaya kemarahan saya adalah ...",
+    "opsi": {
+      "A": "Saya sering marah seperti lazimnya rekan lain",
+      "B": "Kemarahan saya lebih dahsyat dari rekan lain",
+      "C": "Saya tidak pernah marah",
+      "D": "Saya marah jika memang diperlukan untuk perbaikan kondisi agar lebih baik",
+      "E": "Saya cenderung lebih pemarah dari rekan lain"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Apa pendapat anda tentang marah?",
+    "opsi": {
+      "A": "Marah itu buruk",
+      "B": "Marah itu buruk sekali",
+      "C": "Marah itu tidak baik",
+      "D": "Marah itu bisa baik bisa buruk",
+      "E": "Marah itu tidak diperlukan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Kematangan Emosional",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pendapat saya tentang kesabaran, ...",
+    "opsi": {
+      "A": "Sabar itu memang mudah diucapkan namun sulit dilakukan",
+      "B": "Bersabar adalah hal paling sulit dalam hidup saya",
+      "C": "Saya terus berusaha menjadi lebih sabar",
+      "D": "Sabar itu ada batasnya",
+      "E": "Mustahil ada orang yang selalu bisa bersabar terhadap semua kasus kehidupan"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Menurut rekan-rekan saya, kesabaran saya ...",
+    "opsi": {
+      "A": "Rendah sekali",
+      "B": "Sedang",
+      "C": "Rendah",
+      "D": "Terkadang sabar terkadang tidak",
+      "E": "Cukup tinggi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Pengendalian Diri",
+      "skor_opsi": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Saya telah mempersiapkan diri dengan baik sebelum melakukan presentasi di kantor besok pagi ...",
+    "opsi": {
+      "A": "Saya yakin besok presentasi saya berjalan dengan baik, namun saya tetap mempersiapkan dengan maksimal",
+      "B": "Meski begitu saya cemas kalau-kalau ternyata besok presentasi saya kurang lancar",
+      "C": "Saya pasrah jika ada kendala",
+      "D": "Tak mungkin presentasi saya tidak lancar",
+      "E": "Tapi mungkin saja presentasi saya terganggu hal lain"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Ketahanan Kerja",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Andi adalah seorang karyawan yang rajin. Namun apa yang akan terjadi pada masa mendatang tak ada yang tahu ...",
+    "opsi": {
+      "A": "Andi tetap saja akan terkena PHK jika ekonomi nasional lesu",
+      "B": "Mustahil karyawan serajin Andi kena PHK",
+      "C": "Karakter Andi sebagai karyawan rajin dapat membantu kenaikan karirnya kelak",
+      "D": "Pemecatan banyak karyawan tidaklah terlalu berpengaruh terhadap citra perusahaan",
+      "E": "Harusnya karyawan rajin tak boleh kena PHK"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Orientasi Hasil",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mengetahui bahwa rekan satu tim sedang mengerjakan laporan dengan data yang tidak akurat, namun deadline tinggal 2 jam lagi dan rekan tersebut tidak menyadarinya. Apa yang anda lakukan?",
+    "opsi": {
+      "A": "Membiarkannya karena itu bukan tanggung jawab saya",
+      "B": "Segera memberitahu rekan tersebut tentang kesalahan data dan menawarkan bantuan untuk memperbaikinya bersama",
+      "C": "Melaporkan kesalahan tersebut langsung kepada atasan tanpa memberitahu rekan terlebih dahulu",
+      "D": "Menunggu setelah laporan diserahkan baru kemudian memberitahunya",
+      "E": "Diam saja karena takut rekan tersebut tersinggung"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Kerjasama Tim",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Atasan anda meminta anda untuk memalsukan data laporan kinerja unit agar terlihat lebih baik di depan pimpinan pusat. Respons anda adalah ...",
+    "opsi": {
+      "A": "Mengikuti perintah atasan karena atasan pasti tahu yang terbaik",
+      "B": "Menolak dengan tegas dan menjelaskan risiko hukum dan etika dari tindakan tersebut kepada atasan",
+      "C": "Berpura-pura menurut tetapi diam-diam tidak melaksanakan perintah tersebut",
+      "D": "Langsung melaporkan atasan ke inspektorat tanpa konfirmasi terlebih dahulu",
+      "E": "Meminta rekan kerja lain yang melaksanakannya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas Finansial",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di tengah-tengah rapat penting, tiba-tiba anda menyadari bahwa solusi yang sedang diusulkan oleh pimpinan rapat justru akan menimbulkan masalah baru yang lebih besar berdasarkan data yang anda miliki. Apa yang anda lakukan?",
+    "opsi": {
+      "A": "Diam saja karena tidak ingin memalukan pimpinan di depan orang banyak",
+      "B": "Langsung memotong pembicaraan dan menyatakan bahwa solusi tersebut salah",
+      "C": "Menunggu sesi tanya jawab lalu menyampaikan temuan anda secara profesional dengan data pendukung",
+      "D": "Bisik-bisik kepada rekan sebelah anda tentang masalah tersebut",
+      "E": "Keluar dari rapat dan mengirimkan email kepada pimpinan setelah rapat selesai"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Komunikasi Efektif",
+      "skor_opsi": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mendapat tugas mendadak dari atasan baru yang menggantikan posisi senior anda, padahal tugas tersebut terasa kurang relevan dengan kompetensi anda. Sikap anda adalah ...",
+    "opsi": {
+      "A": "Menolak tugas tersebut karena tidak sesuai dengan kompetensi saya",
+      "B": "Menerima tugas sambil menyampaikan kondisi kompetensi saya secara terbuka dan mengusulkan pendekatan yang lebih optimal",
+      "C": "Menerima dan mengerjakannya semampu mungkin tanpa memberi tahu atasan tentang keterbatasan kompetensi",
+      "D": "Meminta rekan yang lebih kompeten untuk mengerjakan tugas tersebut atas nama saya",
+      "E": "Mengeluh kepada rekan-rekan kerja tentang ketidaktepatan penugasan ini"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Loyalitas Organisasi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda sedang menangani pengaduan masyarakat yang kompleks. Warga tersebut datang dengan emosi tinggi dan menuntut penyelesaian instan atas masalah yang sebenarnya memerlukan proses birokrasi beberapa minggu. Cara anda menghadapinya ...",
+    "opsi": {
+      "A": "Meminta warga untuk tenang dulu, baru saya layani",
+      "B": "Langsung menolak tuntutan warga karena tidak realistis",
+      "C": "Mendengarkan dengan empati, menjelaskan prosedur yang berlaku secara transparan, dan memberikan kepastian langkah selanjutnya yang konkret",
+      "D": "Meminta warga mengisi formulir pengaduan tertulis dan menunggu antrian",
+      "E": "Menyerahkan penanganan kepada atasan karena kasus ini terlalu kompleks"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Etika Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda mengetahui bahwa seorang rekan kerja secara konsisten mengambil kredit atas hasil kerja tim di hadapan atasan tanpa menyebut kontribusi anggota lainnya termasuk anda. Apa yang anda lakukan?",
+    "opsi": {
+      "A": "Membalas dengan melaporkan semua kesalahannya kepada atasan",
+      "B": "Mendokumentasikan setiap kontribusi tim dan membicarakan permasalahan ini secara langsung dengan rekan tersebut terlebih dahulu",
+      "C": "Diam saja karena tidak ingin menciptakan konflik di tempat kerja",
+      "D": "Meminta atasan untuk menegur rekan tersebut tanpa menyebut nama anda",
+      "E": "Mulai bekerja sendiri tanpa berkolaborasi dengan rekan tersebut"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Prinsip dan Komitmen Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lembaga tempat anda bekerja baru saja menerapkan sistem digitalisasi penuh yang mengharuskan semua pegawai beralih dari sistem manual. Beberapa rekan senior menolak perubahan ini dan mengajak anda ikut protes. Sikap anda ...",
+    "opsi": {
+      "A": "Ikut menolak karena solidaritas dengan rekan senior lebih penting",
+      "B": "Mempelajari sistem baru secara mandiri, membantu rekan yang kesulitan beradaptasi, dan mendorong diskusi konstruktif tentang implementasi perubahan",
+      "C": "Diam dan menunggu situasi membaik dengan sendirinya",
+      "D": "Menolak sistem baru sampai ada pelatihan resmi dari institusi",
+      "E": "Hanya mengikuti sistem baru di depan atasan, tetapi tetap menggunakan sistem lama saat tidak diawasi"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "TIK",
+      "topik": "Inovasi Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda baru saja menyelesaikan sebuah proyek strategis dengan hasil yang sangat memuaskan. Namun kemudian anda menemukan bahwa ada satu aspek kecil dari proyek tersebut yang terlewat dan berpotensi menimbulkan masalah di kemudian hari meski saat ini belum terlihat dampaknya. Apa yang anda lakukan?",
+    "opsi": {
+      "A": "Membiarkannya karena proyek sudah selesai dan hasilnya memuaskan",
+      "B": "Secara proaktif melaporkan temuan tersebut kepada pihak terkait dan mengusulkan langkah mitigasi sebelum masalah benar-benar muncul",
+      "C": "Menunggu hingga masalah benar-benar muncul baru kemudian melapor",
+      "D": "Menutupi temuan tersebut agar reputasi proyek tetap terjaga",
+      "E": "Menyimpan informasi ini untuk diri sendiri sebagai bahan antisipasi jika suatu saat masalah muncul"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Dedikasi dan Komunikasi",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda diminta menjadi anggota panitia seleksi internal untuk promosi jabatan. Salah satu kandidat adalah sahabat dekat anda yang menurut penilaian objektif anda sedikit lebih rendah dibanding kandidat lain. Anda akan ...",
+    "opsi": {
+      "A": "Memberikan nilai tertinggi kepada sahabat karena persahabatan lebih penting",
+      "B": "Memberikan penilaian secara objektif sesuai kriteria yang ditetapkan, meski hasilnya tidak menguntungkan sahabat",
+      "C": "Mengundurkan diri dari panitia untuk menghindari konflik kepentingan",
+      "D": "Memberikan nilai sama kepada semua kandidat agar tidak ada yang merasa dirugikan",
+      "E": "Meminta anggota panitia lain yang menilai sahabat saya"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas Pribadi",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      }
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Anda adalah ketua tim proyek yang sedang menghadapi tekanan waktu sangat ketat. Salah satu anggota tim mengajukan izin sakit selama 3 hari di tengah-tengah fase kritis proyek. Sikap anda sebagai ketua tim adalah ...",
+    "opsi": {
+      "A": "Menolak izin sakit anggota tersebut karena proyek sedang dalam fase kritis",
+      "B": "Menyetujui izin sakit, lalu segera mereorganisasi pembagian tugas agar proyek tetap berjalan dengan melibatkan seluruh anggota tim yang ada",
+      "C": "Menyetujui izin sakit namun meminta anggota tersebut tetap mengerjakan tugasnya dari rumah",
+      "D": "Menyetujui izin sakit dan meminta atasan menugaskan orang baru",
+      "E": "Mengerjakan tugas anggota yang sakit sendiri tanpa memberitahu tim"
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Kepemimpinan Demokratis",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 3
+      }
+    }
+  }
+]

@@ -1,0 +1,598 @@
+[
+  {
+    "gambar": "",
+    "soal": "DEPRESIASI : RUPIAH = DEVALUASI : ...",
+    "opsi": {
+      "A": "Ekspor Negara",
+      "B": "Mata Uang Pemerintah",
+      "C": "Inflasi Domestik",
+      "D": "Suku Bunga Acuan",
+      "E": "Cadangan Devisa"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "NILAI TUKAR : KURS = KETAHANAN PANGAN : ...",
+    "opsi": {
+      "A": "Logistik",
+      "B": "Swasembada",
+      "C": "Agrikultur",
+      "D": "Komoditas",
+      "E": "Distribusi"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "STUNTING : GIZI BURUK = STAGFLASI : ...",
+    "opsi": {
+      "A": "Resesi Perdagangan",
+      "B": "Pertumbuhan Lambat",
+      "C": "Deflasi Berkelanjutan",
+      "D": "Krisis Likuiditas",
+      "E": "Pengangguran Tinggi"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "DIET : KALORI = ANGGARAN : ...",
+    "opsi": {
+      "A": "Defisit",
+      "B": "Pengeluaran",
+      "C": "Pendapatan",
+      "D": "Subsidi",
+      "E": "Surplus"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua bahan pangan yang diimpor menggunakan transaksi mata uang asing USD. Beberapa komoditas program Makan Bergizi Gratis (MBG) adalah bahan pangan yang diimpor.",
+    "opsi": {
+      "A": "Semua komoditas program MBG tidak menggunakan transaksi mata uang asing USD.",
+      "B": "Sebagian komoditas program MBG menggunakan transaksi mata uang asing USD.",
+      "C": "Semua bahan pangan yang menggunakan transaksi USD adalah komoditas program MBG.",
+      "D": "Beberapa komoditas program MBG tidak membutuhkan bahan pangan sama sekali.",
+      "E": "Tidak ada komoditas program MBG yang bertransaksi dengan mata uang asing USD."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika nilai tukar USD terhadap IDR melemah, maka biaya impor bahan baku susu akan turun. Jika biaya impor bahan baku susu turun, maka alokasi dana program Makan Bergizi Gratis (MBG) per porsi dapat dihemat. Saat ini alokasi dana program MBG per porsi tidak dapat dihemat.",
+    "opsi": {
+      "A": "Nilai tukar USD terhadap IDR menguat atau tetap stabil.",
+      "B": "Biaya impor bahan baku susu tetap mengalami penurunan.",
+      "C": "Nilai tukar USD terhadap IDR dipastikan melemah tajam.",
+      "D": "Pemerintah meningkatkan porsi anggaran program MBG.",
+      "E": "Biaya impor produk domestik mengalami kenaikan signifikan."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua sekolah penerima manfaat program MBG wajib memiliki fasilitas dapur umum. Beberapa sekolah di wilayah pedalaman tidak memiliki fasilitas dapur umum.",
+    "opsi": {
+      "A": "Semua sekolah di wilayah pedalaman adalah penerima manfaat program MBG.",
+      "B": "Beberapa sekolah di wilayah pedalaman bukan penerima manfaat program MBG.",
+      "C": "Tidak ada sekolah di wilayah pedalaman yang menerima manfaat program MBG.",
+      "D": "Semua sekolah penerima manfaat program MBG berada di wilayah perkotaan.",
+      "E": "Beberapa sekolah yang memiliki fasilitas dapur umum bukan penerima manfaat program MBG."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika pasokan komoditas pangan lokal surplus, maka harga bahan pokok program MBG terkendali. Jika harga bahan pokok program MBG terkendali, maka target capaian nutrisi nasional terpenuhi secara optimal. Saat ini target capaian nutrisi nasional tidak terpenuhi secara optimal.",
+    "opsi": {
+      "A": "Pasokan komoditas pangan lokal mengalami surplus.",
+      "B": "Harga bahan pokok program MBG dipastikan tetap terkendali.",
+      "C": "Pasokan komoditas pangan lokal tidak surplus.",
+      "D": "Program MBG dihentikan sementara oleh otoritas terkait.",
+      "E": "Target capaian nutrisi nasional diturunkan skalanya."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima wilayah (P, Q, R, S, T) dijadwalkan menerima distribusi bahan makanan program MBG secara berurutan. Wilayah Q didistribusikan tepat setelah P. Wilayah S tidak boleh didistribusikan pada urutan pertama maupun terakhir. Wilayah R dikerjakan pada urutan ketiga. Jika T didistribusikan pada urutan keempat, wilayah manakah yang berada pada urutan terakhir?",
+    "opsi": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S",
+      "E": "T"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Pelajaran Analitis",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah panel ekonomi menganalisis pergerakan nilai tukar Kurs USD/IDR selama 5 hari (Senin sampai Jumat). Kenaikan tertinggi Kurs USD/IDR terjadi tepat setelah hari Rabu. Penurunan nilai tukar hanya terjadi pada hari Selasa. Hari Jumat mencatatkan nilai kurs yang lebih rendah dibanding hari Senin namun lebih tinggi dari hari Selasa. Pada hari apakah penguatan rupiah (penurunan Kurs USD/IDR) terjadi secara spesifik?",
+    "opsi": {
+      "A": "Senin",
+      "B": "Selasa",
+      "C": "Rabu",
+      "D": "Kamis",
+      "E": "Jumat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Pelajaran Analitis",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Terdapat 5 menu komponen protein dalam program MBG: Daging, Ayam, Telur, Ikan, dan Susu yang diurutkan berdasarkan biaya produksi per porsi. Daging memiliki biaya tertinggi. Susu lebih mahal daripada Ikan dan Telur. Biaya Ayam berada tepat di bawah Daging namun di atas Susu. Jika biaya Ikan lebih tinggi daripada Telur, menu manakah yang menempati posisi biaya terendah kedua?",
+    "opsi": {
+      "A": "Ayam",
+      "B": "Telur",
+      "C": "Ikan",
+      "D": "Susu",
+      "E": "Daging"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Pelajaran Analitis",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam evaluasi rantai pasok ketahanan pangan, performa logistik Wilayah A lebih baik dari Wilayah B dan C. Wilayah D lebih buruk dari Wilayah B namun lebih baik dari Wilayah E. Jika Wilayah C memiliki performa yang lebih baik daripada Wilayah B, manakah urutan wilayah dengan performa logistik dari yang terbaik ke yang terburuk?",
+    "opsi": {
+      "A": "A, C, B, D, E",
+      "B": "A, B, C, D, E",
+      "C": "C, A, B, D, E",
+      "D": "A, C, D, B, E",
+      "E": "C, B, A, D, E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Pelajaran Analitis",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima petugas verifikator anggaran MBG (Anwar, Beni, Chika, Dodi, Eka) memeriksa dokumen laporan belanja. Kecepatan kerja Anwar lebih tinggi dari Beni. Kecepatan Chika sama dengan Eka. Kecepatan Dodi berada di bawah Beni namun di atas Chika. Siapakah petugas yang memiliki kecepatan kerja paling lambat?",
+    "opsi": {
+      "A": "Anwar",
+      "B": "Beni",
+      "C": "Dodi",
+      "D": "Chika dan Eka",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Pelajaran Analitis",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika nilai tukar awal 1 USD = IDR 16.000, lalu rupiah mengalami pelemahan (depresiasi) sebesar 2,5%, berapakah nilai tukar USD terhadap IDR yang baru?",
+    "opsi": {
+      "A": "IDR 16.200",
+      "B": "IDR 16.400",
+      "C": "IDR 16.600",
+      "D": "IDR 16.800",
+      "E": "IDR 17.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Alokasi total dana untuk program Makan Bergizi Gratis (MBG) adalah Rp72 Miliar. Sebanyak 62,5% dialokasikan untuk belanja bahan baku utama, dan sisanya untuk biaya operasional distribusi logistik. Berapakah dana yang digunakan untuk biaya operasional distribusi logistik?",
+    "opsi": {
+      "A": "Rp25 Miliar",
+      "B": "Rp27 Miliar",
+      "C": "Rp29 Miliar",
+      "D": "Rp31 Miliar",
+      "E": "Rp33 Miliar"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Berapakah hasil akhir perhitungan dari matematika berikut: (2,5 x 4,8) + (1,75 x 3,2) - (0,45 : 0,09)?",
+    "opsi": {
+      "A": "11,2",
+      "B": "12,6",
+      "C": "13,4",
+      "D": "14,1",
+      "E": "15,2"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika akar kuadrat dari P = 14 dan Q = 3P - 188, maka nilai dari kuadrat Q dikurangi 350 adalah...",
+    "opsi": {
+      "A": "157",
+      "B": "167",
+      "C": "177",
+      "D": "187",
+      "E": "197"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil perhitungan nilai operasi bilangan pecahan campuran dari 4/7 dari 343 ditambah dengan 12,5% dari 800 adalah...",
+    "opsi": {
+      "A": "286",
+      "B": "296",
+      "C": "306",
+      "D": "316",
+      "E": "326"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan deret pola angka berikut: 4, 7, 13, 25, 49, ... Angka berikutnya yang tepat untuk mengisi kekosongan deret tersebut adalah...",
+    "opsi": {
+      "A": "93",
+      "B": "95",
+      "C": "97",
+      "D": "99",
+      "E": "101"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lanjutkan susunan pola angka berurutan pada deret berikut: 2, 3, 6, 11, 18, 27, ...",
+    "opsi": {
+      "A": "36",
+      "B": "38",
+      "C": "40",
+      "D": "42",
+      "E": "44"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tentukan nilai angka kelanjutan yang hilang pada deret angka ini: 1, 4, 13, 40, 121, ...",
+    "opsi": {
+      "A": "354",
+      "B": "358",
+      "C": "361",
+      "D": "364",
+      "E": "367"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Analisis deret angka dengan pola bertingkat berikut: 3, 6, 11, 20, 37, 70, ... Angka yang tepat untuk mengisi posisi selanjutnya adalah...",
+    "opsi": {
+      "A": "131",
+      "B": "133",
+      "C": "135",
+      "D": "137",
+      "E": "139"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Diberikan sebuah deret kombinasi melompat angka: 5, 12, 8, 10, 11, 8, 14, 6, ... Dua angka kelanjutan yang paling logis adalah...",
+    "opsi": {
+      "A": "17 dan 4",
+      "B": "16 dan 4",
+      "C": "17 dan 5",
+      "D": "16 dan 5",
+      "E": "18 dan 3"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Diketahui variabel X = 1/12 + 1/15, sedangkan variabel Y = 1/10 + 1/20. Hubungan kuantitatif matematika yang benar menyatakan bahwa...",
+    "opsi": {
+      "A": "X > Y",
+      "B": "X < Y",
+      "C": "X = Y",
+      "D": "2X = Y",
+      "E": "Hubungan tidak dapat ditentukan secara pasti"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika X menyatakan nilai selisih inflasi kuartalan sebesar 35% dari 400 dan 20% dari 500, sementara Y menyatakan hasil nilai operasi kuadrat dari 7. Manakah opsi pernyataan perbandingan di bawah ini yang paling tepat?",
+    "opsi": {
+      "A": "X > Y",
+      "B": "X < Y",
+      "C": "X = Y",
+      "D": "X = 2Y",
+      "E": "Hubungan nilai variabel X dan Y tidak dapat dihitung"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pemerintah menguji dua opsi skema efisiensi logistik pengiriman bahan baku MBG. Skema X menempuh rute sepanjang 120 km berkecepatan rata-rata konstan bus 45 km/jam. Skema Y menempuh rute sepanjang 160 km berkecepatan rata-rata konstan bus 60 km/jam. Jika waktu tempuh Skema X dinyatakan dengan variabel X dan waktu tempuh Skema Y dinyatakan dengan variabel Y, maka hubungan yang tepat adalah...",
+    "opsi": {
+      "A": "X > Y",
+      "B": "X < Y",
+      "C": "X = Y",
+      "D": "X = Y + 0,5 jam",
+      "E": "Hubungan waktu tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai tukar Kurs USD terhadap IDR pada bank sentral awal pekan adalah Rp16.200. Memasuki akhir pekan, Kurs X ditutup menguat (rupiah terapresiasi) sebesar 1,5% menjadi senilai X. Di sisi lain, nilai nominal Y ditetapkan konstan sebesar Rp15.950. Tentukan hubungan perbandingan matematis antara X dan Y!",
+    "opsi": {
+      "A": "X > Y",
+      "B": "X < Y",
+      "C": "X = Y",
+      "D": "X + Y = 0",
+      "E": "Hubungan kuantitatif tidak dapat ditentukan karena fluktuasi data"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Rata-rata biaya anggaran porsi Makan Bergizi Gratis (MBG) di wilayah Kluster Utama yang terdiri atas 40 sekolah adalah senilai X harian. Rata-rata biaya porsi di wilayah Kluster Pendukung yang mencakup 60 sekolah adalah senilai Y harian. Saat seluruh data digabungkan, nilai rata-rata nasional menjadi Z harian. Jika diketahui kondisi awal nilai X < Y, manakah kesimpulan kesetimbangan posisi rata-rata gabungan Z yang benar?",
+    "opsi": {
+      "A": "Z berada tepat di tengah-tengah rentang nilai X dan Y",
+      "B": "Z memiliki nilai posisi yang cenderung lebih dekat ke arah Y dibanding ke X",
+      "C": "Z memiliki nilai posisi yang cenderung lebih dekat ke arah X dibanding ke Y",
+      "D": "Nilai Z sama dengan penjumlahan mutlak X + Y",
+      "E": "Posisi kedekatan nilai Z tidak dapat ditentukan secara pasti tanpa angka rincian rupiah"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Suatu proyek penyediaan fasilitas dapur umum penunjang program Makan Bergizi Gratis (MBG) ditargetkan selesai dalam jangka waktu 45 hari operasional kerja dengan memberdayakan total 20 pekerja bangunan. Setelah proyek berjalan lancar selama 15 hari, pekerjaan terpaksa dihentikan total selama 6 hari akibat kendala teknis keterlambatan pengiriman material konstruksi dari pusat distribusi. Agar pengerjaan sarana fasilitas dapur umum tersebut tetap dapat diselesaikan tepat waktu sesuai jadwal awal, tentukan jumlah tambahan kuota pekerja bangunan yang wajib direkrut!",
+    "opsi": {
+      "A": "3 pekerja baru",
+      "B": "5 pekerja baru",
+      "C": "7 pekerja baru",
+      "D": "9 pekerja baru",
+      "E": "11 pekerja baru"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam perhitungan analisis anggaran belanja program kesejahteraan pangan nasional, instansi pemerintahan mengimpor komoditas suplemen nutrisi seharga USD 5.000 ketika kondisi nilai tukar asalnya berada pada tingkat 1 USD = IDR 16.000. Selang satu bulan kemudian, rupiah melemah secara signifikan sehingga tingkat kurs berubah menjadi 1 USD = IDR 16.400. Berapakah nilai kerugian selisih kurs konversi mata uang rupiah (IDR) yang harus ditanggung akibat adanya pelemahan nilai tukar tersebut?",
+    "options": null,
+    "opsi": {
+      "A": "IDR 1.000.000",
+      "B": "IDR 1.500.000",
+      "C": "IDR 2.000.000",
+      "D": "IDR 2.500.000",
+      "E": "IDR 3.000.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah truk logistik khusus pengangkut muatan bahan pangan program MBG tipe Alfa bergerak konstan dari Kota A menuju Kota B dengan batas kecepatan operasional rata-rata 60 km/jam tepat pada pukul 08.00 WIB. Tiga puluh menit kemudian (pukul 08.30 WIB), armada truk logistik tipe Beta menyusul bergerak searah dari titik keberangkatan yang sama dengan kecepatan rata-rata konstan melaju sebesar 80 km/jam. Tentukan pada jam berapakah armada truk logistik tipe Beta akan tepat menyusul posisi pergerakan truk tipe Alfa di perjalanan linier?",
+    "opsi": {
+      "A": "09.30 WIB",
+      "B": "10.00 WIB",
+      "C": "10.30 WIB",
+      "D": "11.00 WIB",
+      "E": "11.30 WIB"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Mesin produksi pengolah makanan otomatis tipe A mampu memproses kuota paket katering program MBG dalam kurun waktu 6 jam kerja mandiri, sedangkan mesin pengolah tipe B memerlukan durasi waktu 12 jam kerja mandiri untuk menyelesaikan kuota volume porsi yang sama. Jika kedua mesin pengolahan otomatis tersebut dioperasikan secara bersama-sama guna mempercepat target output produksi, berapakah total durasi waktu yang dibutuhkan untuk menyelesaikan pengolahan paket katering?",
+    "opsi": {
+      "A": "2 jam",
+      "B": "3 jam",
+      "C": "4 jam",
+      "D": "5 jam",
+      "E": "6 jam"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_8/img/analogi.png",
+    "soal": "Jawaban yang benar adalah...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Anologi Gambar",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_8/img/ketidaksamaan.png",
+    "soal": "Jawaban yang benar adalah...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Ketidaksamaan Gambar",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_8/img/serial.png",
+    "soal": "Jawaban yang benar adalah...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Serial Gambar",
+      "jawaban_benar": "D"
+    }
+  }
+]

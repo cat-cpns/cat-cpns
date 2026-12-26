@@ -1,0 +1,482 @@
+[
+  {
+    "soal": "Dalam sebuah naskah kuno, ditemukan kata 'GETIR' untuk menggambarkan kondisi masyarakat pada masa penjajahan. Berdasarkan konteks rasa, sinonim yang paling tepat untuk menggambarkan penderitaan tersebut adalah...",
+    "opsi": {
+      "A": "Manis",
+      "B": "Sakit",
+      "C": "Pedas",
+      "D": "Nyeri",
+      "E": "Pahit"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Petugas pelabuhan sedang mendata 'BANDELA' yang baru saja turun dari kapal kargo. Istilah lain yang secara teknis memiliki fungsi serupa dengan bandela dalam distribusi logistik adalah...",
+    "opsi": {
+      "A": "Peti kemas",
+      "B": "Bendera",
+      "C": "Lambang",
+      "D": "Simbol",
+      "E": "Umbul-umbul"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Sebuah dokumen resmi kenegaraan selalu diawali dengan 'MUKADIMAH'. Analisis struktur naskah menunjukkan bahwa bagian ini berfungsi sebagai...",
+    "opsi": {
+      "A": "Atas",
+      "B": "Isi",
+      "C": "Penutup",
+      "D": "Pengantar",
+      "E": "Pembukaan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Dua buah sistem dikatakan 'SINKRON' jika bekerja pada frekuensi yang sama. Lawan kata yang paling tepat untuk menggambarkan dua fenomena yang tidak memiliki kesesuaian satu sama lain adalah...",
+    "opsi": {
+      "A": "Selaras",
+      "B": "Serasi",
+      "C": "Berbeda",
+      "D": "Harmonis",
+      "E": "Sesuai"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Seorang pahlawan seringkali melakukan tindakan 'NEKAT' demi kemerdekaan tanpa memikirkan keselamatan diri. Secara psikologis, lawan dari dorongan impulsif yang tidak kenal takut tersebut adalah...",
+    "opsi": {
+      "A": "Niat",
+      "B": "Motif",
+      "C": "Maksud",
+      "D": "Berani",
+      "E": "Takut"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Gaya kepemimpinan yang 'ELEKTRIK' cenderung selektif dalam memilih masukan. Dalam konteks pengambilan keputusan yang inklusif, lawan kata dari perilaku selektif tersebut adalah...",
+    "opsi": {
+      "A": "Tunjuk",
+      "B": "Campur",
+      "C": "Kolot",
+      "D": "Pilih",
+      "E": "Tak pilih-pilih"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Analisis hubungan fungsi: BURUNG : SARANG memiliki hubungan yang setara dengan...",
+    "opsi": {
+      "A": "Orang : Rumah",
+      "B": "Murid : Sekolah",
+      "C": "Dompet : Uang",
+      "D": "Kandang : Kambing",
+      "E": "Rapat : Gedung"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Perhatikan pola urutan waktu berikut: SELASA : KAMIS memiliki keterkaitan urutan yang sama dengan...",
+    "opsi": {
+      "A": "Januari : Maret",
+      "B": "Menit : Jam",
+      "C": "Jam : Hari",
+      "D": "Mei : Agustus",
+      "E": "Gelap : Terang"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "DINIHARI : SENJA memiliki hubungan pertentangan waktu. Pasangan kata yang memiliki logika hubungan serupa adalah...",
+    "opsi": {
+      "A": "Kakak : Anak",
+      "B": "Barat : Selatan",
+      "C": "Siang : Malam",
+      "D": "Sepatu : Tas",
+      "E": "Menit : Detik"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "BURUNG : EKOR mengacu pada bagian belakang dari suatu subjek bergerak. Analogi yang tepat untuk objek transportasi adalah...",
+    "opsi": {
+      "A": "Gajah : Belalai",
+      "B": "Kapal : Buritan",
+      "C": "Kucing : Bulu",
+      "D": "Harimau : Taring",
+      "E": "Rusa : Tanduk"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Kartamarma menjual mobilnya seharga Rp 10.000.000 dan ternyata ia mengalami kerugian sebesar 66 2/3%. Berdasarkan data tersebut, berapakah harga awal saat Kartamarma membeli mobil tersebut?",
+    "opsi": {
+      "A": "Rp 30.000.000",
+      "B": "Rp 33.000.000",
+      "C": "Rp 34.000.000",
+      "D": "Rp 35.000.000",
+      "E": "Rp 12.000.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aritmetika Sosial",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Sebuah dinding setinggi 4 m dan panjang 13 m akan dicat total. Jika biaya pengerjaan ditetapkan sebesar Rp 4.500 per meter persegi, total anggaran yang harus disiapkan adalah...",
+    "opsi": {
+      "A": "Rp 207.000",
+      "B": "Rp 216.000",
+      "C": "Rp 225.000",
+      "D": "Rp 234.000",
+      "E": "Rp 243.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Dursasana memiliki jadwal kerja selama 6 jam setiap harinya. Jika ia memulai aktivitas pekerjaannya tepat pada pukul 08.00, maka pukul berapakah ia akan menyelesaikan seluruh pekerjaannya?",
+    "opsi": {
+      "A": "13.30",
+      "B": "14.00",
+      "C": "14.45",
+      "D": "12.00",
+      "E": "02.00"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pengukuran Waktu",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Sebuah selokan memiliki penampang trapesium dengan panjang sisi sejajar 3 m dan 1,5 m. Jika panjang selokan adalah 15 km dan tinggi selokan 0,2 m, berapakah volume air maksimum yang dapat ditampung?",
+    "opsi": {
+      "A": "6.750 m3",
+      "B": "675 m3",
+      "C": "67,5 m3",
+      "D": "6,75 m3",
+      "E": "0,675 m3"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Geometri/Bangun Ruang",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Dalam penyelesaian model matematika 3x - 4 > 5 + 2x, nilai variabel x yang memenuhi himpunan penyelesaian tersebut adalah...",
+    "opsi": {
+      "A": "x < 9",
+      "B": "x < 1",
+      "C": "x > -9",
+      "D": "x > 9",
+      "E": "x > -1"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aljabar",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Jika x didefinisikan sebagai hasil dari 2,4 - 1,98 + 0,009 dan nilai y adalah 5,08, maka hubungan komparasi yang paling tepat antara x dan y adalah...",
+    "opsi": {
+      "A": "x = y",
+      "B": "x < y",
+      "C": "x > y",
+      "D": "x ≈ y",
+      "E": "x ≅ y"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Kuantitatif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Dalam seleksi CPNS dengan 200 peserta, 120 adalah perempuan dan 80 laki-laki. Jika 5/6 perempuan masuk Kehutanan dan sisanya Pertanian, sementara 3/4 laki-laki masuk Pertanian dan sisanya Kehutanan, berapakah persentase laki-laki terhadap perempuan di Departemen Kehutanan?",
+    "opsi": {
+      "A": "10%",
+      "B": "15%",
+      "C": "20%",
+      "D": "34%",
+      "E": "41%"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita Kompleks",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Asumsikan durasi belajar mandiri berbanding lurus dengan nilai ujian. Jika siswa yang belajar 12 jam/hari mendapat nilai 90, maka siswa yang memiliki nilai 60 secara logika telah melakukan belajar mandiri selama...",
+    "opsi": {
+      "A": "112,5 jam/hari",
+      "B": "24 jam/hari",
+      "C": "18 jam/hari",
+      "D": "8 jam/hari",
+      "E": "6 jam/hari"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan Senilai",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Durna menempuh jarak total 8,7 km dalam 2 jam. Paruh jam pertama menempuh 3 km, paruh ke-2 menempuh 1 km, paruh ke-3 menempuh 4,5 km. Berapakah jarak yang ditempuh pada sisa paruh jam ke-4?",
+    "opsi": {
+      "A": "25 m",
+      "B": "50 m",
+      "C": "100 m",
+      "D": "150 m",
+      "E": "200 m"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pengukuran Jarak",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Sebuah mobil mampu menempuh jarak 7 km dalam waktu 15 menit. Jika kecepatan mobil tersebut konstan, berapakah rata-rata jarak tempuh mobil tersebut dalam waktu 1 jam?",
+    "opsi": {
+      "A": "20 km",
+      "B": "22 km",
+      "C": "26 km",
+      "D": "27 km",
+      "E": "28 km"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Kecepatan",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "100 siswa mengikuti tes dengan rata-rata skor 100. Jumlah siswa kelas I adalah 1,5 kali jumlah siswa kelas II. Jika rata-rata skor siswa kelas II adalah 1,5 kali rata-rata skor siswa kelas I, berapakah skor rata-rata siswa kelas II?",
+    "opsi": {
+      "A": "83,33",
+      "B": "125",
+      "C": "60",
+      "D": "40",
+      "E": "55"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Statistika/Rata-rata Gabungan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Berapakah nilai yang harus dikurangkan dari hasil penjumlahan 1/2 dan 1/3 agar menghasilkan nilai yang sama dengan rata-rata dari 1/6?",
+    "opsi": {
+      "A": "1/3",
+      "B": "1/4",
+      "C": "4/5",
+      "D": "1/2",
+      "E": "3/4"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pecahan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Perhatikan deret huruf berikut: A, C, E, G, I, ... . Dua huruf selanjutnya yang melengkapi pola tersebut secara konsisten adalah...",
+    "opsi": {
+      "A": "K dan M",
+      "B": "J dan L",
+      "C": "K dan N",
+      "D": "J dan N",
+      "E": "K dan J"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Deret Huruf",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "Perhatikan pola lompatan pada deret huruf: A, B, D, G, K, ... . Huruf ke-6 dan ke-7 yang sesuai dengan pola penambahan bertingkat tersebut adalah...",
+    "opsi": {
+      "A": "O dan V",
+      "B": "M dan O",
+      "C": "O dan N",
+      "D": "P dan V",
+      "E": "Q dan W"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Deret Huruf Bertingkat",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Analisis pola angka berikut: 212, 101, 111, 212, 101, 111, -212, 101, ... . Dua angka berikutnya yang paling logis untuk melanjutkan deret ini adalah...",
+    "opsi": {
+      "A": "111, -212",
+      "B": "-111, 101",
+      "C": "-101, 111",
+      "D": "-111, -212",
+      "E": "101, 111"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "Premis 1: Semua pohon bercabang dan berakar. Premis 2: Tanaman A berakar, tetapi tidak bercabang. Kesimpulan logis yang dapat ditarik dari kedua premis tersebut adalah...",
+    "opsi": {
+      "A": "Tanaman A adalah pohon yang berakar.",
+      "B": "Tanaman A adalah pohon yang tidak bercabang.",
+      "C": "Tanaman A adalah pohon yang berakar dan tidak bercabang.",
+      "D": "Tanaman A adalah bukan pohon bercabang.",
+      "E": "Tanaman A adalah bukan pohon."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Logika",
+      "topik": "Silogisme",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "soal": "Premis 1: Semua santri pandai berbahasa Arab. Premis 2: Santri yang pandai berbahasa Arab pandai pula berpidato. Premis 3: Sebagian santri yang pandai berpidato tidak suka matematika. Kesimpulan yang paling tepat adalah...",
+    "opsi": {
+      "A": "Sebagian santri tidak suka matematika dan tidak pandai berbahasa Arab.",
+      "B": "Sebagian santri suka matematika dan pandai berbahasa Arab.",
+      "C": "Sebagian santri suka matematika tetapi tidak pandai berbahasa Arab.",
+      "D": "Sebagian santri suka matematika dan tidak pandai berbahasa Arab.",
+      "E": "Sebagian santri suka matematika tetapi tidak suka berbahasa Arab."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Logika",
+      "topik": "Silogisme Kompleks",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Premis 1: Semua wanita senang perhiasan dan kosmetik. Premis 2: Subjek A tidak senang kosmetik, meskipun ia senang perhiasan. Berdasarkan hukum logika, pernyataan yang benar mengenai A adalah...",
+    "opsi": {
+      "A": "A wanita yang tidak senang kosmetik.",
+      "B": "A wanita yang senang perhiasan.",
+      "C": "A wanita yang tidak senang kosmetik, meskipun senang perhiasan.",
+      "D": "A bukan wanita, meskipun senang perhiasan.",
+      "E": "A bukan wanita, ia senang kosmetik."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Logika",
+      "topik": "Penarikan Kesimpulan",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "Peribahasa 'Asal ada, kecil pun pada' sering digunakan untuk menasihati seseorang agar memiliki sikap hidup tertentu. Makna filosofis yang terkandung di dalamnya adalah...",
+    "opsi": {
+      "A": "Harta benda bukanlah yang utama, tetapi kesehatan yang penting",
+      "B": "Bersenang hatilah dengan apa yang didapat walaupun sedikit",
+      "C": "Uang sedikit lebih baik daripada tidak ada",
+      "D": "Menjadi orang harus memberi manfaat, walaupun sedikit",
+      "E": "Orang harus bersyukur atas nikmat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Peribahasa",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "Perumpamaan 'Seperti anjing menggonggong tulang' digunakan untuk menggambarkan sifat manusia yang merugikan dirinya sendiri. Karakteristik utama yang digambarkan adalah...",
+    "opsi": {
+      "A": "Orang yang loba dan tamak tak pernah puas dengan apa yang ada",
+      "B": "Keserakahan akan membuat manusia menjadi seperti hewan",
+      "C": "Manusia selalu tidak merasa puas",
+      "D": "Manusia selalu berusaha mendapatkan apa yang ia inginkan",
+      "E": "Orang yang ingin menunjukkan kelebihan pada orang lain yang lebih daripada dirinya"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Peribahasa",
+      "jawaban_benar": "A"
+    }
+  }
+]

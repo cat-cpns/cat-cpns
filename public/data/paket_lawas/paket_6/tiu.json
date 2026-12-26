@@ -1,0 +1,482 @@
+[
+  {
+    "soal": "36. 13, 16, 19, 22, ...",
+    "opsi": {
+      "A": "24",
+      "B": "25",
+      "C": "26",
+      "D": "27",
+      "E": "28"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Deret Angka",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "37. 2, 4, 8, 16, ...",
+    "opsi": {
+      "A": "24",
+      "B": "28",
+      "C": "32",
+      "D": "36",
+      "E": "40"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Deret Angka",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "38. 80, 40, 20, 10, ...",
+    "opsi": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "6"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Deret Angka",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "39. 1, 4, 9, 16, ...",
+    "opsi": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "35",
+      "E": "36"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Deret Angka",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "40. 3, 6, 10, 15, ...",
+    "opsi": {
+      "A": "18",
+      "B": "19",
+      "C": "20",
+      "D": "21",
+      "E": "22"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Deret Angka",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "41. MATA : TELINGA = ...",
+    "opsi": {
+      "A": "Lidah : Hidung",
+      "B": "Tangan : Kaki",
+      "C": "Perut : Dada",
+      "D": "Jari : Kuku",
+      "E": "Lutut : Siku"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "42. API : BAKAR : PANAS = ...",
+    "opsi": {
+      "A": "Api : Lembab : Dingin",
+      "B": "Es : Beku : Dingin",
+      "C": "Kayu : Keras : Panjang",
+      "D": "Besi : Panas : Memuai",
+      "E": "Udara : Segar : Hangat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "43. PENGARANG : PENERBIT = ...",
+    "opsi": {
+      "A": "Pelukis : Galeri",
+      "B": "Penyanyi : Kaset",
+      "C": "Sutradara : Aktor",
+      "D": "Buruh : Pabrik",
+      "E": "Pramugari : Pesawat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "44. GIGI : KUNYAH = JARI : ...",
+    "opsi": {
+      "A": "Pegang",
+      "B": "Lentik",
+      "C": "Kuku",
+      "D": "Tangan",
+      "E": "Cincin"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "45. MATAHARI : BUMI = BUMI : ...",
+    "opsi": {
+      "A": "Planet",
+      "B": "Bulan",
+      "C": "Tata Surya",
+      "D": "Bintang",
+      "E": "Galaksi"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "46. Jika hujan turun, maka tanah basah. Jika tanah basah, maka jalan licin. Saat ini jalan tidak licin. Kesimpulannya adalah...",
+    "opsi": {
+      "A": "Hujan tidak turun.",
+      "B": "Hujan turun.",
+      "C": "Tanah basah.",
+      "D": "Jalan tidak licin tetapi hujan turun.",
+      "E": "Tidak dapat disimpulkan."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "soal": "47. Semua mahasiswa memakai kemeja. Sebagian mahasiswa memakai topi. Kesimpulannya adalah...",
+    "opsi": {
+      "A": "Semua yang memakai topi adalah mahasiswa.",
+      "B": "Sebagian mahasiswa memakai kemeja dan topi.",
+      "C": "Semua yang memakai kemeja adalah mahasiswa.",
+      "D": "Sebagian mahasiswa tidak memakai topi.",
+      "E": "Tidak ada mahasiswa yang memakai topi."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "48. Tidak ada pahlawan yang penakut. Beberapa pejuang adalah pahlawan. Kesimpulannya adalah...",
+    "opsi": {
+      "A": "Semua pejuang adalah pahlawan.",
+      "B": "Sebagian pejuang adalah penakut.",
+      "C": "Sebagian pejuang bukan penakut.",
+      "D": "Tidak ada pejuang yang penakut.",
+      "E": "Semua pahlawan adalah pejuang."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "49. Semua bunga berbau harum. Sebagian mawar adalah bunga. Kesimpulannya adalah...",
+    "opsi": {
+      "A": "Semua mawar berbau harum.",
+      "B": "Sebagian mawar berbau harum.",
+      "C": "Bunga yang harum adalah mawar.",
+      "D": "Semua yang berbau harum adalah bunga.",
+      "E": "Tidak ada mawar yang berbau harum."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "50. Jika seseorang berprestasi, maka ia dipromosikan. Seseorang tidak dipromosikan. Kesimpulannya adalah...",
+    "opsi": {
+      "A": "Ia berprestasi.",
+      "B": "Ia tidak berprestasi.",
+      "C": "Ia dipromosikan.",
+      "D": "Ia pernah berprestasi.",
+      "E": "Tidak dapat disimpulkan."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "51. Anton lebih tinggi dari Budi. Cici lebih pendek dari Budi. Dodi lebih tinggi dari Anton. Siapakah yang paling pendek?",
+    "opsi": {
+      "A": "Anton",
+      "B": "Budi",
+      "C": "Cici",
+      "D": "Dodi",
+      "E": "Tidak ada"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "52. Lima orang duduk berjajar. A di sebelah kiri B, C di sebelah kanan D, E di tengah-tengah. Jika B di ujung kanan, siapakah di urutan kedua dari kiri?",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Verbal",
+      "topik": "Analitis",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "53. Jika 3x + 5 = 20, maka nilai x adalah...",
+    "opsi": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6",
+      "E": "7"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Aljabar",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "54. Berapakah 25% dari 200?",
+    "opsi": {
+      "A": "40",
+      "B": "50",
+      "C": "60",
+      "D": "70",
+      "E": "80"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "55. Jika sebuah mobil menempuh 60 km dalam 1 jam, berapa km ditempuh dalam 2,5 jam?",
+    "opsi": {
+      "A": "120",
+      "B": "130",
+      "C": "140",
+      "D": "150",
+      "E": "160"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "56. 1/2 + 1/3 = ...",
+    "opsi": {
+      "A": "2/5",
+      "B": "3/5",
+      "C": "5/6",
+      "D": "1/5",
+      "E": "4/6"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "57. 0,5 x 0,2 = ...",
+    "opsi": {
+      "A": "0,01",
+      "B": "0,1",
+      "C": "1",
+      "D": "0,11",
+      "E": "0,02"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "58. Akar dari 144 adalah...",
+    "opsi": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "13",
+      "E": "14"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "59. Jika 2 kg apel seharga Rp20.000, berapa harga 5 kg apel?",
+    "opsi": {
+      "A": "Rp40.000",
+      "B": "Rp45.000",
+      "C": "Rp50.000",
+      "D": "Rp55.000",
+      "E": "Rp60.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Soal Cerita",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "60. Rata-rata dari 4, 6, 8 adalah...",
+    "opsi": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8",
+      "E": "9"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Statistika Dasar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "61. Berapakah 2³?",
+    "opsi": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "9",
+      "E": "10"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "soal": "62. Sebuah persegi memiliki sisi 5 cm. Berapakah luasnya?",
+    "opsi": {
+      "A": "10",
+      "B": "15",
+      "C": "20",
+      "D": "25",
+      "E": "30"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Geometri",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "63. 100 - 45 = ...",
+    "opsi": {
+      "A": "50",
+      "B": "55",
+      "C": "60",
+      "D": "65",
+      "E": "70"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "soal": "64. Jika x = 5, berapakah nilai x²?",
+    "opsi": {
+      "A": "10",
+      "B": "15",
+      "C": "20",
+      "D": "25",
+      "E": "30"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Aljabar",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "soal": "65. Berapakah 10% dari 500?",
+    "opsi": {
+      "A": "25",
+      "B": "40",
+      "C": "50",
+      "D": "60",
+      "E": "75"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "C"
+    }
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "gambar": "",
+    "soal": "Paham yang menetapkan agama sebagai hukum politik dalam dunia modern merupakan jenis ideologi ...",
+    "opsi": {
+      "A": "Liberalisme",
+      "B": "Fundamentalisme",
+      "C": "Monarkisme",
+      "D": "Kapitalisme",
+      "E": "Sosialisme"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Ideologi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kemampuan ideologi dalam mempengaruhi dan sekaligus menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya disebut dimensi ...",
+    "opsi": {
+      "A": "Realita",
+      "B": "Idealisme",
+      "C": "Fleksibilitas",
+      "D": "Kerohanian",
+      "E": "Dinamis"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Dimensi Ideologi",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Orang yang mengusulkan pertama kali agar Bhinneka Tunggal Ika dijadikan semboyan Bangsa adalah ...",
+    "opsi": {
+      "A": "Ir. Soekarno",
+      "B": "Moh. Hatta",
+      "C": "Muh. Yamin",
+      "D": "Mpu Tantular",
+      "E": "H.O.S. Tjokroaminoto"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Sejarah Nasional",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Wawasan Nusantara sebagai geopolitik Indonesia memiliki fungsi utama sebagai ...",
+    "opsi": {
+      "A": "Pedoman kebijakan luar negeri Indonesia",
+      "B": "Panduan dan rambu-rambu dalam penyelenggaraan kehidupan berbangsa dan bernegara",
+      "C": "Landasan hubungan diplomatik antarnegara",
+      "D": "Dasar pembagian wilayah administrasi pemerintahan",
+      "E": "Acuan pengembangan kekuatan militer nasional"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Wawasan Nusantara",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam konteks berbangsa dan bernegara, nasionalisme Indonesia bersifat terbuka karena ...",
+    "opsi": {
+      "A": "Tidak membedakan suku, agama, ras, dan antargolongan dalam membangun bangsa",
+      "B": "Menerima semua pengaruh budaya asing tanpa seleksi",
+      "C": "Mengutamakan kepentingan individu di atas kepentingan bangsa",
+      "D": "Mendukung semua bentuk kerja sama internasional tanpa syarat",
+      "E": "Mengakui superioritas bangsa lain dalam bidang ilmu pengetahuan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Nasionalisme Indonesia",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pada tanggal 22 Juni 1945, BPUPKI membentuk panitia kecil yang beranggotakan sembilan orang. Berikut ini termasuk anggota Panitia Sembilan, kecuali ...",
+    "opsi": {
+      "A": "Muh. Yamin",
+      "B": "Ahmad Subardjo",
+      "C": "A.A. Maramis",
+      "D": "Supomo",
+      "E": "Abikusno Cokrosuyoso"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Sejarah Perumusan Dasar Negara",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Suatu batas laut yang ditarik dari sebuah garis dasar dengan jarak 12 mil ke arah laut disebut batas ...",
+    "opsi": {
+      "A": "Landas Kontinen",
+      "B": "Zona Ekonomi Eksklusif",
+      "C": "Laut Teritorial",
+      "D": "Daerah Pabean",
+      "E": "Batas Kedaulatan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Wilayah NKRI",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Yang bukan merupakan Raja Kerajaan Singasari adalah ...",
+    "opsi": {
+      "A": "Ken Arok",
+      "B": "Anusapati",
+      "C": "Tohjaya",
+      "D": "Raden Wijaya",
+      "E": "Kertanegara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Sejarah Kerajaan Nusantara",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Komisi PBB yang membantu menyelesaikan perselisihan antara Indonesia dan Belanda atas wilayah Irian Barat adalah ...",
+    "opsi": {
+      "A": "UNTEA",
+      "B": "UNCI",
+      "C": "KTN",
+      "D": "AFNEI",
+      "E": "UNESCO"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Sejarah Perjuangan Kemerdekaan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Ancaman terhadap kedaulatan negara yang bersifat non-militer dan berasal dari dalam negeri, antara lain ...",
+    "opsi": {
+      "A": "Invasi militer negara asing",
+      "B": "Gerakan separatisme bersenjata",
+      "C": "Penyebaran paham radikalisme melalui media sosial",
+      "D": "Blokade angkatan laut",
+      "E": "Perang siber oleh negara asing"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Ancaman Pertahanan Negara",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perjanjian yang timbul dari Perang Dunia I, kecuali ...",
+    "opsi": {
+      "A": "Perjanjian Versailles",
+      "B": "Perjanjian St. Germain",
+      "C": "Perjanjian Neuilly",
+      "D": "Perjanjian Trianon",
+      "E": "Perjanjian Postdam"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Sejarah Dunia",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Salah satu contoh bentuk bela negara yang dapat dilakukan oleh warga sipil dalam kehidupan sehari-hari adalah ...",
+    "opsi": {
+      "A": "Mengikuti wajib militer",
+      "B": "Menjaga persatuan dan kesatuan bangsa dengan menghormati keberagaman",
+      "C": "Mengoperasikan alutsista pertahanan",
+      "D": "Memimpin operasi intelijen negara",
+      "E": "Menjadi anggota pasukan cadangan TNI"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara dalam Kehidupan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Upaya pemerintah dalam pemberantasan tindakan pidana korupsi diatur dalam ...",
+    "opsi": {
+      "A": "UU No. 20 Tahun 1971 jo UU No. 22 Tahun 1999",
+      "B": "UU No. 31 Tahun 1999 jo UU No. 20 Tahun 2001",
+      "C": "UU No. 3 Tahun 1971 jo UU No. 2 Tahun 2000",
+      "D": "UU No. 4 Tahun 1967 jo UU No. 1 Tahun 2001",
+      "E": "UU No. 4 Tahun 1967 jo UU No. 2 Tahun 2001"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Pemberantasan Korupsi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Asas dalam negara hukum yang mengutamakan landasan peraturan perundang-undangan, kepatuhan, dan keadilan dalam setiap kebijakan penyelenggaraan negara disebut asas ...",
+    "opsi": {
+      "A": "Akuntabilitas",
+      "B": "Profesionalitas",
+      "C": "Proporsionalitas",
+      "D": "Kepastian Hukum",
+      "E": "Tertib Penyelenggaraan Negara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Asas Negara Hukum",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang ASN menerima gratifikasi berupa uang dari pihak swasta yang memiliki urusan dengan instansinya. Tindakan yang benar sesuai peraturan perundang-undangan adalah ...",
+    "opsi": {
+      "A": "Menerima dan melaporkannya ke atasan",
+      "B": "Menolak dengan halus karena dianggap tidak sopan jika dilaporkan",
+      "C": "Menerima lalu menyumbangkannya ke yayasan sosial",
+      "D": "Menolak dan melaporkan pemberian tersebut ke KPK dalam waktu 30 hari kerja",
+      "E": "Menerimanya selama nilainya di bawah Rp 1.000.000"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Gratifikasi dan Antikorupsi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai-nilai dasar antikorupsi yang harus dimiliki oleh setiap ASN antara lain mencakup sembilan nilai. Yang bukan termasuk dalam sembilan nilai antikorupsi tersebut adalah ...",
+    "opsi": {
+      "A": "Jujur",
+      "B": "Disiplin",
+      "C": "Tanggung jawab",
+      "D": "Kompetitif",
+      "E": "Sederhana"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Nilai Antikorupsi",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Whistleblower atau pelapor pelanggaran di lingkungan instansi pemerintah dilindungi oleh ...",
+    "opsi": {
+      "A": "UU No. 13 Tahun 2006 tentang Perlindungan Saksi dan Korban",
+      "B": "UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik",
+      "C": "UU No. 25 Tahun 2009 tentang Pelayanan Publik",
+      "D": "UU No. 5 Tahun 2014 tentang ASN",
+      "E": "UU No. 30 Tahun 2002 tentang KPK"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Perlindungan Pelapor Pelanggaran",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Konflik kepentingan (conflict of interest) dalam pelayanan publik paling tepat didefinisikan sebagai ...",
+    "opsi": {
+      "A": "Perbedaan pendapat antara pejabat publik dan masyarakat",
+      "B": "Situasi di mana kepentingan pribadi seorang pejabat berpotensi memengaruhi pelaksanaan tugasnya secara objektif",
+      "C": "Persaingan antarlembaga pemerintah dalam memperebutkan anggaran",
+      "D": "Ketidaksepahaman antara atasan dan bawahan dalam pengambilan keputusan",
+      "E": "Perbedaan kepentingan antara pemerintah pusat dan daerah"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Konflik Kepentingan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pasal 29 UUD 1945 ayat (2) menyatakan negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing. Kebebasan beragama dalam konteks ini diartikan sebagai ...",
+    "opsi": {
+      "A": "Kebebasan yang bersumber pada martabat manusia sebagai makhluk ciptaan Tuhan",
+      "B": "Kebebasan untuk menentukan dan memilih agama yang dianut serta berpindah-pindah",
+      "C": "Kebebasan dalam menjalankan ibadah kapan saja dan di mana saja",
+      "D": "Kebebasan melakukan penyembahan dan membentuk aliran baru keagamaan",
+      "E": "Kebebasan untuk memeluk atau tidak memeluk salah satu agama resmi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "UUD 1945",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pancasila adalah sumber nilai. Nilai dalam Pancasila yang sifatnya abstrak dan umum sehingga memerlukan penafsiran ulang sesuai keadaan bangsa dan perkembangan zaman disebut nilai ...",
+    "opsi": {
+      "A": "Dasar",
+      "B": "Instrumental",
+      "C": "Praksis",
+      "D": "Dominan",
+      "E": "Yang mendarah daging"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Pancasila",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Pasal 18, Pasal 18A, dan Pasal 18B dalam perubahan UUD 1945 berisi tentang ...",
+    "opsi": {
+      "A": "Hak Asasi Manusia",
+      "B": "Kebebasan Beragama",
+      "C": "Pemerintah Daerah",
+      "D": "Demokrasi",
+      "E": "Kedaulatan Wilayah RI"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "UUD 1945",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sistem pemerintahan presidensial disebut juga sebagai fixed executive karena ...",
+    "opsi": {
+      "A": "Masa jabatan para menteri tidak ditentukan oleh kepercayaan parlemen",
+      "B": "Kabinet dapat dijatuhkan oleh parlemen melalui mosi tidak percaya",
+      "C": "Para menteri tidak bertanggung jawab kepada parlemen",
+      "D": "Para menteri bertanggung jawab kepada presiden",
+      "E": "Presiden sewaktu-waktu dapat membubarkan kabinet"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Sistem Pemerintahan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Otonomi Daerah diatur dalam Undang-Undang (UU) nomor ...",
+    "opsi": {
+      "A": "25 Tahun 1992",
+      "B": "25 Tahun 1999",
+      "C": "8 Tahun 2001",
+      "D": "23 Tahun 2004",
+      "E": "32 Tahun 2004"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Otonomi Daerah",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Berdasarkan paham yang dianut, demokrasi diklasifikasikan menjadi tiga bagian, yaitu ...",
+    "opsi": {
+      "A": "Demokrasi langsung, tidak langsung, dan demokrasi terpimpin",
+      "B": "Demokrasi Liberal, komunis, dan gabungan",
+      "C": "Demokrasi terpimpin, Pancasila, dan parlementer",
+      "D": "Demokrasi langsung, Pancasila, dan parlementer",
+      "E": "Demokrasi referendum, dengan pemisahan kekuasaan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Pilar Negara",
+      "topik": "Demokrasi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Di Yayasan Galuh, jumlah pasien usia remaja justru mendominasi, mulai dari remaja putus sekolah, remaja yang masih sekolah, remaja yang tidak diurusi keluarga, hingga remaja yang memiliki obsesi tinggi, tetapi tidak kesampaian. Kalimat inti dari kalimat luas tersebut adalah ...",
+    "opsi": {
+      "A": "Jumlah pasien usia remaja mendominasi.",
+      "B": "Pasien usia remaja memiliki obsesi tinggi.",
+      "C": "Obsesi remaja tidak kesampaian.",
+      "D": "Yayasan Galuh didominasikan oleh berbagai masalah remaja.",
+      "E": "Mulai remaja putus sekolah sampai remaja obsesi tinggi ada di Yayasan Galuh."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kalimat Inti",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Penulisan nama dan jabatan yang tepat terdapat pada kalimat ...",
+    "opsi": {
+      "A": "Ayahnya adalah seorang Gubernur.",
+      "B": "Siapa Bupati yang baru dilantik itu?",
+      "C": "Seminggu yang lalu Kolonel Haryono meninggal dunia.",
+      "D": "Brigjen Sumadi baru dilantik menjadi Mayor Jenderal.",
+      "E": "Presiden baru saja melantik beberapa menteri."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Ejaan dan Penulisan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bank Indonesia menilai bahwa gejolak harga minyak internasional yang terjadi saat ini tidak akan berpengaruh yang signifikan terhadap nilai tukar rupiah. Kata 'signifikan' pada kalimat tersebut mengandung makna yang sama dengan kata ...",
+    "opsi": {
+      "A": "Secara berlebihan",
+      "B": "Secara bermakna",
+      "C": "Besar",
+      "D": "Secara kuat",
+      "E": "Secara merata"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Makna Kata",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Otak manusia ibarat sebuah pisau. Otak manusia yang cerdas tidak akan berprestasi tinggi bila tidak belajar dan berlatih. Otak manusia yang IQ-nya sedang-sedang saja akan mendapat prestasi gemilang bila belajar terus-menerus. Hal yang dianalogikan dalam paragraf di atas adalah ...",
+    "opsi": {
+      "A": "Prestasi dan pisau.",
+      "B": "Otak manusia dengan pisau.",
+      "C": "Berlatih dengan diasah.",
+      "D": "Manusia dengan pisau.",
+      "E": "Kepandaian dengan ketajaman."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Analogi dalam Paragraf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perhatikan kalimat berikut: 'Para hadirin dimohon untuk berdiri.' Kalimat tersebut mengandung kesalahan karena ...",
+    "opsi": {
+      "A": "Kata 'dimohon' tidak baku dalam ragam formal",
+      "B": "Kata 'para' dan 'hadirin' bermakna jamak sehingga terjadi pleonasme",
+      "C": "Kata 'berdiri' seharusnya diganti dengan 'bangkit'",
+      "D": "Penggunaan kata 'untuk' tidak tepat dalam kalimat pasif",
+      "E": "Kalimat tersebut tidak memiliki subjek yang jelas"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesalahan Berbahasa",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kalimat yang menggunakan kata penghubung antarkalimat dengan tepat adalah ...",
+    "opsi": {
+      "A": "Dia tidak hadir dalam rapat, namun demikian keputusan tetap diambil.",
+      "B": "Kami sudah berusaha keras, tetapi namun hasilnya belum memuaskan.",
+      "C": "Meskipun demikian, akan tetapi ia tetap bersemangat bekerja.",
+      "D": "Oleh karena itu maka masalah ini harus segera diselesaikan.",
+      "E": "Walaupun begitu, meskipun ia tidak setuju, ia tetap diam."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kata Penghubung",
+      "jawaban_benar": "A"
+    }
+  }
+]

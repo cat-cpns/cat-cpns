@@ -1,0 +1,597 @@
+[
+  {
+    "gambar": "",
+    "soal": "Bacaan: \"Pemerintah berencana membangun infrastruktur transportasi massal di lima kota besar Indonesia. Studi kelayakan teknis telah selesai, namun pembahasan anggaran masih berlangsung. Menurut Menteri PUPR, proyek ini akan menyerap tenaga kerja lokal hingga 200.000 orang dan ditargetkan rampung dalam tiga tahun.\"\n\nBerdasarkan teks di atas, pernyataan yang PALING TEPAT adalah ...",
+    "opsi": {
+      "A": "Proyek infrastruktur sudah dimulai di semua lima kota sekaligus",
+      "B": "Studi kelayakan teknis dan anggaran sama-sama belum selesai",
+      "C": "Proyek ini dijamin akan selesai dalam tiga tahun",
+      "D": "Studi kelayakan teknis sudah selesai tetapi kepastian anggaran masih dibahas",
+      "E": "Tenaga kerja lokal akan mendapatkan prioritas lebih tinggi dari tenaga asing"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analisis Informasi Teks",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Bacaan: \"Transformasi digital di sektor pemerintahan membutuhkan sinergi antara kesiapan infrastruktur, kompetensi sumber daya manusia, dan kerangka regulasi yang adaptif. Tanpa ketiganya berjalan simultan, upaya digitalisasi layanan publik hanya akan menjadi proyek setengah hati.\"\n\nKata 'simultan' dalam teks di atas bermakna ...",
+    "opsi": {
+      "A": "Berurutan",
+      "B": "Sendiri-sendiri",
+      "C": "Bersamaan",
+      "D": "Terpadu",
+      "E": "Terencana"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Makna Kata",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Kalimat yang paling logis untuk melengkapi paragraf berikut: 'Korupsi merupakan masalah sistemik yang tidak bisa diselesaikan hanya dengan menghukum pelaku individual. Diperlukan reformasi menyeluruh mencakup sistem pengawasan, transparansi anggaran, dan _______.'",
+    "opsi": {
+      "A": "peningkatan gaji pegawai negeri semata",
+      "B": "penguatan budaya integritas di seluruh lini birokrasi",
+      "C": "pemberlakuan hukuman mati bagi koruptor",
+      "D": "pembatasan jumlah pejabat di setiap instansi",
+      "E": "pembubaran lembaga-lembaga pemerintah yang bermasalah"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Melengkapi Kalimat",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "EKUIVALEN = ______",
+    "opsi": {
+      "A": "Berlawanan",
+      "B": "Sejenis",
+      "C": "Setara",
+      "D": "Berbeda",
+      "E": "Serupa"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "APROPOS = ______",
+    "opsi": {
+      "A": "Tidak relevan",
+      "B": "Berkaitan/sesuai",
+      "C": "Mendadak",
+      "D": "Terpisah",
+      "E": "Menentang"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Sinonim",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "AKSELERASI >< ______",
+    "opsi": {
+      "A": "Kecepatan",
+      "B": "Perlambatan",
+      "C": "Percepatan",
+      "D": "Pergerakan",
+      "E": "Kemajuan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "KOMPROMISTIS >< ______",
+    "opsi": {
+      "A": "Fleksibel",
+      "B": "Negosiatif",
+      "C": "Keras kepala/Intransigen",
+      "D": "Kooperatif",
+      "E": "Lunak"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Antonim",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "VAKSIN : PENYAKIT = ____ : ____",
+    "opsi": {
+      "A": "Dokter : Rumah Sakit",
+      "B": "Pelampung : Tenggelam",
+      "C": "Obat : Apotek",
+      "D": "Asuransi : Premi",
+      "E": "Helm : Pengendara"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "PUISI : BAIT = ____ : ____",
+    "opsi": {
+      "A": "Novel : Kata",
+      "B": "Film : Adegan",
+      "C": "Prosa : Paragraf",
+      "D": "Drama : Dialog",
+      "E": "Lagu : Not"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "ENDEMIK : EPIDEMI = ____ : ____",
+    "opsi": {
+      "A": "Lokal : Nasional",
+      "B": "Cepat : Lambat",
+      "C": "Panas : Dingin",
+      "D": "Besar : Kecil",
+      "E": "Parah : Ringan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Analogi",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah perusahaan memiliki modal awal Rp 120.000.000,00. Setelah satu tahun mengalami kerugian 15%, kemudian pada tahun kedua mendapatkan keuntungan 20% dari modal akhir tahun pertama. Modal perusahaan tersebut pada akhir tahun kedua adalah ...",
+    "opsi": {
+      "A": "Rp 110.400.000,00",
+      "B": "Rp 120.000.000,00",
+      "C": "Rp 122.400.000,00",
+      "D": "Rp 124.800.000,00",
+      "E": "Rp 108.000.000,00"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aritmetika Sosial",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Seorang pedagang membeli 50 kg mangga dengan harga Rp 8.000/kg. Sebanyak 10 kg busuk dan tidak dapat dijual. Agar pedagang mendapat keuntungan 25% dari total modal, berapa harga jual per kg mangga yang tersisa?",
+    "opsi": {
+      "A": "Rp 10.000,00",
+      "B": "Rp 12.500,00",
+      "C": "Rp 13.000,00",
+      "D": "Rp 12.000,00",
+      "E": "Rp 11.500,00"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aritmetika Sosial",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Peta suatu provinsi menggunakan skala 1 : 500.000. Jarak antara dua kota pada peta adalah 7,4 cm. Jika sebuah mobil melaju dengan kecepatan rata-rata 74 km/jam, berapa lama waktu tempuh perjalanan dua kota tersebut?",
+    "opsi": {
+      "A": "3 jam",
+      "B": "3,5 jam",
+      "C": "4 jam",
+      "D": "4,5 jam",
+      "E": "5 jam"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Pengukuran Jarak dan Kecepatan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Tiga orang dapat menyelesaikan sebuah proyek dalam 12 hari. Setelah bekerja 4 hari, satu orang mengundurkan diri. Berapa hari lagi yang dibutuhkan dua orang sisanya untuk menyelesaikan proyek?",
+    "opsi": {
+      "A": "10 hari",
+      "B": "12 hari",
+      "C": "14 hari",
+      "D": "16 hari",
+      "E": "8 hari"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita Kompleks",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika p = 3 dan q = √2, maka nilai dari (p² + q²)² – (p² – q²)² adalah ...",
+    "opsi": {
+      "A": "48",
+      "B": "72",
+      "C": "96",
+      "D": "36",
+      "E": "144"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aljabar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Diketahui rata-rata nilai ujian 8 siswa adalah 72. Jika ditambahkan nilai dua siswa baru maka rata-rata menjadi 74. Jika selisih nilai dua siswa baru tersebut adalah 6, berapakah nilai tertinggi dari kedua siswa baru itu?",
+    "opsi": {
+      "A": "80",
+      "B": "83",
+      "C": "85",
+      "D": "87",
+      "E": "82"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Statistika/Rata-rata Gabungan",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah tangki dapat diisi penuh oleh pipa A dalam 4 jam dan pipa B dalam 6 jam. Namun, ada kebocoran yang dapat mengosongkan tangki penuh dalam 12 jam. Jika kedua pipa dibuka bersamaan dan terdapat kebocoran, berapa jam untuk mengisi tangki dari kosong menjadi penuh?",
+    "opsi": {
+      "A": "3 jam",
+      "B": "4 jam",
+      "C": "5 jam",
+      "D": "6 jam",
+      "E": "2,5 jam"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Soal Cerita Kompleks",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sebuah survei, 70% responden menyukai produk A, 60% menyukai produk B, dan 20% tidak menyukai keduanya. Berapa persen responden yang menyukai keduanya?",
+    "opsi": {
+      "A": "40%",
+      "B": "45%",
+      "C": "50%",
+      "D": "55%",
+      "E": "30%"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Himpunan",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah bus berangkat dari kota A pukul 07.00 menuju kota B dengan kecepatan 60 km/jam. Sebuah mobil berangkat dari kota A pukul 09.00 dengan kecepatan 90 km/jam menuju kota B di rute yang sama. Pukul berapa mobil menyusul bus?",
+    "opsi": {
+      "A": "13.00",
+      "B": "13.30",
+      "C": "14.00",
+      "D": "12.30",
+      "E": "12.00"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Kecepatan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "3, 7, 13, 21, 31, __",
+    "opsi": {
+      "A": "41",
+      "B": "43",
+      "C": "45",
+      "D": "47",
+      "E": "42"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "2, 6, 12, 20, 30, 42, __",
+    "opsi": {
+      "A": "54",
+      "B": "56",
+      "C": "58",
+      "D": "60",
+      "E": "52"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Angka",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "A, C, F, J, O, __",
+    "opsi": {
+      "A": "T",
+      "B": "U",
+      "C": "V",
+      "D": "W",
+      "E": "S"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Deret Huruf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Semua peserta CPNS yang lulus seleksi administrasi berhak mengikuti SKD. Semua yang lulus SKD berhak mengikuti SKB. Rina tidak mengikuti SKB. Kesimpulan yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Rina tidak lulus seleksi administrasi",
+      "B": "Rina tidak lulus SKD atau tidak lulus seleksi administrasi",
+      "C": "Rina bukan peserta CPNS",
+      "D": "Rina tidak mendaftar CPNS",
+      "E": "Rina mengikuti SKD tetapi gagal"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika harga BBM naik, maka biaya transportasi naik. Jika biaya transportasi naik, maka harga barang-barang kebutuhan pokok naik. Harga barang-barang kebutuhan pokok tidak naik. Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Harga BBM naik",
+      "B": "Biaya transportasi naik",
+      "C": "Harga BBM tidak naik",
+      "D": "Biaya transportasi tidak naik dan harga BBM tidak naik",
+      "E": "Biaya transportasi naik tetapi harga BBM tidak naik"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Penarikan Kesimpulan",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Lima orang pegawai (P, Q, R, S, T) duduk berjajar. P tidak duduk di sebelah Q. R duduk di antara P dan S. T duduk paling kanan. Q duduk di sebelah kiri R. Urutan duduk dari kiri ke kanan yang paling tepat adalah ...",
+    "opsi": {
+      "A": "P – Q – R – S – T",
+      "B": "S – Q – R – P – T",
+      "C": "Q – P – R – S – T",
+      "D": "S – R – Q – P – T",
+      "E": "P – R – Q – S – T"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Verbal",
+      "topik": "Logika Analitik",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Hasil dari (3⁴ × 2⁵) ÷ (6² × 4) adalah ...",
+    "opsi": {
+      "A": "6",
+      "B": "8",
+      "C": "12",
+      "D": "16",
+      "E": "4"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Nilai dari √(144 × 25) + ∛(216) – 5² adalah ...",
+    "opsi": {
+      "A": "41",
+      "B": "46",
+      "C": "51",
+      "D": "36",
+      "E": "56"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Hitung Cepat",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah ruangan berbentuk persegi panjang berukuran 8 m × 6 m. Ruangan tersebut akan dipasangi keramik berukuran 40 cm × 40 cm. Berapa keping keramik yang dibutuhkan?",
+    "opsi": {
+      "A": "280",
+      "B": "300",
+      "C": "320",
+      "D": "340",
+      "E": "360"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Geometri",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Dalam sebuah ujian terdapat 40 soal. Setiap jawaban benar mendapat nilai +4, salah mendapat nilai -1, dan tidak dijawab mendapat nilai 0. Jika Budi menjawab 35 soal dan mendapat total nilai 110, berapa soal yang dijawab benar oleh Budi?",
+    "opsi": {
+      "A": "29",
+      "B": "30",
+      "C": "31",
+      "D": "32",
+      "E": "28"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aljabar",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_5/img/63_soal.png",
+    "soal": "Temukan pola gambar!",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Pola Gambar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_5/img/64_soal.png",
+    "soal": "Carilah Pola gambar yang berbeda!",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Pola Gambar",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "gambar": "data/paket_lawas/paket_5/img/65_soal.png",
+    "soal": " Manakah gambar yang paling tepat?",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Figural",
+      "topik": "Pola Gambar",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Perbandingan uang Amir dan Budi adalah 3 : 5. Jika Amir mendapat tambahan Rp 20.000 dan Budi mengeluarkan Rp 10.000, perbandingan uang mereka menjadi 1 : 1. Berapa uang Amir mula-mula?",
+    "opsi": {
+      "A": "Rp 45.000",
+      "B": "Rp 60.000",
+      "C": "Rp 75.000",
+      "D": "Rp 90.000",
+      "E": "Rp 30.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Perbandingan",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Sebuah toko memberikan diskon bertingkat 20% kemudian 10% untuk suatu barang. Jika harga awal barang Rp 500.000, berapa harga akhir setelah dua kali diskon?",
+    "opsi": {
+      "A": "Rp 340.000",
+      "B": "Rp 350.000",
+      "C": "Rp 360.000",
+      "D": "Rp 370.000",
+      "E": "Rp 380.000"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Aritmetika Sosial",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "gambar": "",
+    "soal": "Jika x^2 - 5x + 1 = 0, maka berapakah nilai dari x^2 + 1/(x^2)?",
+    "opsi": {
+      "A": "20",
+      "B": "21",
+      "C": "22",
+      "D": "23",
+      "E": "24"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kemampuan Numerik",
+      "topik": "Manipulasi aljabar sederhana",
+      "jawaban_benar": "D"
+    }
+  }
+]
