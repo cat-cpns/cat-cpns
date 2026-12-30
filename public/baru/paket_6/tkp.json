@@ -1,0 +1,1082 @@
+[
+  {
+    "kode": "tkp-83-25",
+    "gambar": "",
+    "soal": "Dewa dijadwalkan memaparkan hasil kajian di kantor mitra pukul 09.00. Pukul 08.15 ia terjebak macet akibat kecelakaan dan diperkirakan baru tiba pukul 09.30. Rekannya, yang ikut menyusun kajian itu, sudah berada di lokasi. Pemaparan tersebut merupakan acara pembuka.<br><br>Sikap yang paling tepat dilakukan Dewa adalah ...",
+    "opsi": {
+      "A": "Meneruskan perjalanan secepatnya dan menjelaskan penyebab keterlambatan setibanya di lokasi acara nanti.",
+      "B": "Mencari jalan pintas dengan melawan arus agar tetap tiba tepat waktu.",
+      "C": "Menelepon panitia untuk menjelaskan keterlambatannya serta meminta acara digeser tiga puluh menit.",
+      "D": "Mengabari panitia sekarang dan meminta rekannya membuka pemaparan sampai ia tiba.",
+      "E": "Meminta rekannya membawakan seluruh pemaparan karena ia sendiri belum tentu tiba."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-01",
+    "gambar": "",
+    "soal": "Kantor mewajibkan pegawai mengisi laporan harian di aplikasi baru mulai pekan ini. Prita menilai dua kolom di formulirnya membingungkan sehingga banyak rekan mengisinya keliru. Pengelola aplikasi membuka saluran masukan. Pengisian wajib selesai setiap pukul 16.00.<br><br>Sikap yang paling tepat dilakukan Prita adalah ...",
+    "opsi": {
+      "A": "Mengisi laporannya, lalu meminta atasan yang menyampaikan masukan kepada pengelola aplikasi.",
+      "B": "Mengisi laporannya tepat waktu sambil mengusulkan perbaikan dua kolom itu ke pengelola.",
+      "C": "Mengisi laporan hariannya dengan benar dan tepat waktu sesuai petunjuk yang ada.",
+      "D": "Mengeluhkan formulir itu di grup kantor tanpa menyampaikannya kepada pengelola aplikasi.",
+      "E": "Tidak mengisi laporan sampai pengelola memperbaiki formulir yang menurutnya sangat membingungkan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-02",
+    "gambar": "",
+    "soal": "Seorang warga di loket Rendi meminta didahulukan dan mengancam memviralkan pelayanan bila permintaannya ditolak. Ia tidak termasuk kelompok yang berhak didahulukan. Antrean di depannya masih tujuh orang. Petugas keamanan berjaga di pintu masuk.<br><br>Sikap yang paling tepat dilakukan Rendi adalah ...",
+    "opsi": {
+      "A": "Menjelaskan aturan antrean dengan tenang sambil memberi perkiraan waktu tunggunya kepada warga itu.",
+      "B": "Balik merekam warga tersebut dengan ponselnya sebagai bukti bila nanti ia memviralkan.",
+      "C": "Menyampaikan dengan sopan bahwa pelayanan diberikan sesuai urutan antrean bagi semua warga.",
+      "D": "Mendahulukan warga itu sekali ini saja agar tidak terjadi keributan di ruang layanan.",
+      "E": "Memanggil petugas keamanan agar warga itu diminta menjauh dari loket pelayanan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-03",
+    "gambar": "",
+    "soal": "Sekar menemukan rumus penjumlahan yang keliru di templat laporan keuangan yang dipakai seluruh unit sejak tahun lalu. Akibatnya, total belanja di beberapa laporan lebih kecil dari angka sebenarnya. Templat itu dikelola bagian perencanaan. Laporan bulan ini akan dikirim pekan depan.<br><br>Sikap yang paling tepat dilakukan Sekar adalah ...",
+    "opsi": {
+      "A": "Memperbaiki rumus pada salinan templat miliknya sendiri tanpa memberi tahu unit lain.",
+      "B": "Menyampaikan temuan itu kepada rekan seunit agar mereka berhati-hati saat mengisi laporan.",
+      "C": "Melaporkan kekeliruan rumus itu ke bagian perencanaan dengan contoh hitungan dan usulan perbaikannya.",
+      "D": "Melaporkan kekeliruan itu kepada bagian perencanaan agar templat laporan segera diperbaiki.",
+      "E": "Membiarkan rumus itu karena templat bukan buatannya dan sudah dipakai sejak tahun lalu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-04",
+    "gambar": "",
+    "soal": "Dalam rapat tim, rekan senior Teguh mengkritik laporannya dengan nada keras di depan semua orang. Isi kritik itu benar: ada dua tabel yang datanya tertukar. Teguh merasa malu. Laporan akan dikirim ke pimpinan besok.<br><br>Sikap yang paling tepat dilakukan Teguh adalah ...",
+    "opsi": {
+      "A": "Menjelaskan di rapat bahwa tabel itu tertukar karena data dari unit lain terlambat.",
+      "B": "Membalas kritik itu dengan nada keras karena merasa dipermalukan di depan rekan.",
+      "C": "Meminta rekan lain memeriksa ulang seluruh laporannya sebelum dikirim ke pimpinan besok.",
+      "D": "Memperbaiki kedua tabel tersebut hari ini tanpa menanggapi rekan senior sama sekali.",
+      "E": "Memperbaiki dua tabel itu hari ini dan berterima kasih kepada rekan seniornya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-05",
+    "gambar": "",
+    "soal": "Utari meminjam berkas peta tata ruang dari dinas lain untuk penyusunan kajian. Berkas itu harus dikembalikan hari Jumat sesuai surat peminjaman. Kajiannya ternyata baru selesai pekan depan. Dinas pemilik berkas bisa dihubungi lewat surat atau telepon.<br><br>Sikap yang paling tepat dilakukan Utari adalah ...",
+    "opsi": {
+      "A": "Memfotokopi seluruh berkas, lalu mengembalikan aslinya tanpa izin menggandakan dari pemiliknya.",
+      "B": "Mengajukan perpanjangan tertulis kepada dinas pemilik sebelum Jumat dengan menyebut alasannya.",
+      "C": "Menelepon dinas pemilik sebelum Jumat untuk meminta izin meminjam berkas lebih lama.",
+      "D": "Menahan berkas sampai kajian selesai karena dinas pemilik mungkin belum membutuhkannya.",
+      "E": "Mengembalikan berkas tepat pada hari Jumat walaupun penyusunan kajiannya menjadi tertunda."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-06",
+    "gambar": "",
+    "soal": "Vino dijadwalkan mendata kerusakan jalan di lima desa hari ini. Sejak pagi hujan deras disertai angin kencang, dan ada peringatan resmi cuaca ekstrem sampai sore. Data harus masuk lusa. Atasan Vino bisa dihubungi lewat telepon.<br><br>Sikap yang paling tepat dilakukan Vino adalah ...",
+    "opsi": {
+      "A": "Tetap berangkat ke lapangan meski ada peringatan cuaca ekstrem demi mengejar tenggat.",
+      "B": "Mengisi data kerusakan berdasarkan pendataan tahun lalu karena kondisinya kurang lebih sama.",
+      "C": "Menunda survei, mengabari atasan, lalu menyusun jadwal ulang agar data masuk lusa.",
+      "D": "Menunda survei sampai cuaca membaik dan memberi kabar kepada atasan tentang penundaannya.",
+      "E": "Meminta rekan lain yang berangkat ke lapangan karena dirinya khawatir terjebak hujan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "kode": "tkp-84-07",
+    "gambar": "",
+    "soal": "Widi memandu kunjungan studi banding dari pemerintah daerah lain. Seorang tamu menanyakan biaya pembangunan aplikasi layanan yang sedang mereka lihat. Widi tidak mengetahui angkanya. Tamu itu akan pulang sore ini.<br><br>Sikap yang paling tepat dilakukan Widi adalah ...",
+    "opsi": {
+      "A": "Menyampaikan dengan jujur bahwa ia belum mengetahui angka biaya pembangunan aplikasi tersebut.",
+      "B": "Menyarankan tamu itu menanyakan sendiri melalui surat resmi kepada kepala dinas.",
+      "C": "Menyebut perkiraan angka yang terdengar masuk akal agar tidak terlihat kurang menguasai.",
+      "D": "Menyampaikan belum tahu, mencatat pertanyaannya, lalu mengirim jawaban resmi sebelum tamu pulang.",
+      "E": "Mengalihkan pembicaraan ke fitur aplikasi, lalu berharap tamu itu lupa pertanyaannya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Profesionalisme",
+      "topik": "Profesionalisme",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-7-10",
+    "gambar": "",
+    "soal": "Seorang warga kecewa karena berkasnya dikembalikan Kartika untuk dilengkapi. Ia meminta formulir pengaduan karena ingin mengadukan pelayanan Kartika. Formulir pengaduan tersedia di meja informasi. Kartika yakin pengembalian berkas itu sudah sesuai aturan.<br><br>Sikap yang paling tepat dilakukan Kartika adalah ...",
+    "opsi": {
+      "A": "Memberikan formulir pengaduan kepada warga itu tanpa berusaha sedikit pun menghalangi keinginannya.",
+      "B": "Menolak memberikan formulir karena pengaduan itu ditujukan kepada dirinya sendiri sebagai petugas.",
+      "C": "Menyarankan warga itu menunda pengaduannya sampai berkasnya selesai dilengkapi lebih dulu.",
+      "D": "Menjelaskan kembali alasan berkasnya dikembalikan sebelum memberikan formulir pengaduan itu kepadanya.",
+      "E": "Meyakinkan warga itu bahwa pengaduan tidak akan mengubah keputusan pengembalian berkasnya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-7-11",
+    "gambar": "",
+    "soal": "Saputra melayani pembayaran pajak bumi dan bangunan di loket kecamatan. Seorang ibu lansia hendak membayar tagihannya beserta denda keterlambatan. Dari data, Saputra tahu ibu itu berhak atas pengurangan denda bagi lansia. Formulir pengajuannya sederhana dan tersedia di loket Saputra.<br><br>Sikap yang paling tepat dilakukan Saputra adalah ...",
+    "opsi": {
+      "A": "Menyampaikan adanya keringanan denda bagi lansia dan meminta ibu itu mengurusnya lain hari.",
+      "B": "Menerima pembayaran sekaligus meminta tambahan uang jasa karena sudah membantu mengurus.",
+      "C": "Memberi tahu ibu itu haknya atas pengurangan denda dan membantunya mengisi formulirnya.",
+      "D": "Menerima pembayaran penuh dan berjanji mengurus pengembalian dendanya di lain waktu.",
+      "E": "Menerima pembayaran itu karena ibu itu tidak menanyakan soal keringanan denda."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-7-12",
+    "gambar": "",
+    "soal": "Zahra memverifikasi pendaftar bantuan usaha mikro. Seorang pendaftar menulis penghasilannya satu juta rupiah per bulan, padahal data pajaknya menunjukkan omzet jauh lebih besar. Ketentuan program mewajibkan data pendaftar sesuai dokumen resmi. Pendaftar itu masih berada di ruang verifikasi.<br><br>Sikap yang paling tepat dilakukan Zahra adalah ...",
+    "opsi": {
+      "A": "Meloloskan berkas itu dengan catatan agar bagian lain memeriksanya lebih lanjut di tahap berikutnya.",
+      "B": "Menolak berkas pendaftar itu karena data penghasilannya tidak sesuai dengan dokumen.",
+      "C": "Membiarkan isian itu karena penghasilan pribadi bisa berbeda dari omzet usaha.",
+      "D": "Memberi pendaftar itu kesempatan memperbaiki isiannya setelah menunjukkan perbedaan datanya secara terbuka.",
+      "E": "Mengubah sendiri angka penghasilan di formulir agar pendaftar tetap lolos syarat program."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-7-13",
+    "gambar": "",
+    "soal": "Indira ditugaskan menyosialisasikan kenaikan retribusi pasar kepada para pedagang. Kenaikan itu dipakai untuk memperbaiki atap pasar yang bocor. Banyak pedagang keberatan dan menganggap kenaikan itu hanya menambah beban. Indira membawa rincian rencana perbaikan beserta jadwalnya.<br><br>Sikap yang paling tepat dilakukan Indira adalah ...",
+    "opsi": {
+      "A": "Menyetujui keberatan pedagang dan ikut menyatakan bahwa kenaikan itu memang memberatkan.",
+      "B": "Menjelaskan alasan kenaikan dengan menunjukkan rincian rencana perbaikan atap dan jadwalnya.",
+      "C": "Menjelaskan bahwa kenaikan itu sudah menjadi keputusan resmi dan wajib diikuti pedagang.",
+      "D": "Mendengarkan keberatan para pedagang dan mencatatnya untuk disampaikan kepada pimpinan dinas.",
+      "E": "Menunda sosialisasi itu sampai suasana para pedagang lebih tenang pada pertemuan berikutnya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-7-14",
+    "gambar": "",
+    "soal": "Rafi melayani pembayaran retribusi izin usaha. Ia melihat tagihan seorang pengusaha tercetak jauh lebih kecil dari tarif resmi karena kesalahan sistem. Pengusaha itu belum menyadarinya dan sudah menyiapkan uang sesuai tagihan. Rafi berwenang mengoreksi tagihan sebelum pembayaran diterima.<br><br>Sikap yang paling tepat dilakukan Rafi adalah ...",
+    "opsi": {
+      "A": "Mengoreksi tagihan sesuai tarif resmi dan menjelaskan kesalahan sistem itu kepada pengusaha.",
+      "B": "Membiarkan tagihan itu karena kesalahan berasal dari sistem, bukan dari pengusaha.",
+      "C": "Mengoreksi tagihan itu sesuai tarif resmi tanpa memberi penjelasan apa pun kepada pengusaha.",
+      "D": "Menerima pembayaran itu dan melaporkan kesalahan sistem kepada bagian teknis setelahnya.",
+      "E": "Meminta pengusaha itu membayar selisihnya secara tunai langsung kepadanya tanpa kuitansi."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-7-15",
+    "gambar": "",
+    "soal": "Ningrum melihat rekannya memotret formulir berisi data pribadi seorang warga dan mengirimkannya ke grup percakapan kantor sebagai bahan candaan. Formulir itu memuat nomor KTP dan alamat warga. Grup itu beranggotakan puluhan orang. Kantor memiliki aturan perlindungan data warga.<br><br>Sikap yang paling tepat dilakukan Ningrum adalah ...",
+    "opsi": {
+      "A": "Meneruskan foto itu ke grup lain karena dianggap lucu oleh rekan-rekannya.",
+      "B": "Mengingatkan rekannya agar menghapus foto itu karena melanggar aturan perlindungan data.",
+      "C": "Ikut menanggapi candaan itu agar suasana grup tetap akrab dan tidak canggung.",
+      "D": "Menyampaikan keberatannya secara pribadi kepada rekan itu setelah jam kerja selesai.",
+      "E": "Meminta rekannya segera menghapus foto itu dan melaporkan kejadiannya kepada atasan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-14-01",
+    "gambar": "",
+    "soal": "Wening bertugas di loket pendaftaran beasiswa daerah. Seorang mahasiswa tunanetra datang sendirian untuk mengisi formulir kertas. Formulir versi huruf braille belum tersedia di kantor itu. Mahasiswa itu menyatakan siap menyebutkan jawabannya satu per satu.<br><br>Sikap yang paling tepat dilakukan Wening adalah ...",
+    "opsi": {
+      "A": "Memberikan formulir kosong agar diisi di rumah dengan bantuan teman sekosnya.",
+      "B": "Membacakan setiap isian formulir dan menuliskan jawaban persis seperti yang ia sebutkan.",
+      "C": "Meminta mahasiswa itu datang lagi setelah formulir versi braille tersedia di kantor.",
+      "D": "Mengarahkan mahasiswa itu ke rekan yang biasa melayani pemohon berkebutuhan khusus.",
+      "E": "Membacakan setiap isian, menuliskan jawabannya, dan membacakan ulang seluruh isinya untuk dicek."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-14-02",
+    "gambar": "",
+    "soal": "Loket perizinan tempat Damar bertugas tutup pukul 15.00, dan sistem penerimaan berkas terkunci otomatis pada jam itu. Pukul 15.10, seorang pedagang datang membawa berkas izin usaha mikro. Ia baru bisa datang karena harus menunggu lapaknya. Damar masih berada di mejanya merapikan arsip.<br><br>Sikap yang paling tepat dilakukan Damar adalah ...",
+    "opsi": {
+      "A": "Meminta pedagang itu keluar karena kantor sudah tutup dan pegawai sedang merapikan arsip.",
+      "B": "Memeriksa kelengkapan berkas itu dan memberi tahu yang perlu dilengkapi untuk besok pagi.",
+      "C": "Menjelaskan bahwa loket sudah tutup dan menyebutkan jam buka loket besok pagi.",
+      "D": "Menanyakan kepada atasan apakah berkas pedagang itu masih boleh diterima hari ini.",
+      "E": "Menerima berkas itu dan berjanji memasukkannya ke sistem besok pagi sebelum loket dibuka."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Pelayanan Publik",
+      "topik": "Pelayanan Publik",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-12-01",
+    "gambar": "",
+    "soal": "Kamu guru baru di sebuah SD. Untuk pentas seni dua minggu lagi, kelasmu sudah memilih satu tarian daerah setempat. Dua siswa pindahan dari daerah lain hanya duduk menonton saat latihan karena belum pernah mempelajari tarian itu.<br><br>Sikap yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Meminta kedua siswa itu berlatih lebih keras agar dapat mengikuti tarian yang sudah dipilih.",
+      "B": "Mengajak seluruh kelas menyusun penampilan gabungan yang juga memuat tarian dari daerah asal kedua siswa itu.",
+      "C": "Memberi kedua siswa itu tugas mengurus properti panggung agar tetap ikut dalam pentas.",
+      "D": "Membiarkan kedua siswa itu menonton dulu sampai mereka siap ikut tahun depan.",
+      "E": "Mengajak kedua siswa itu berbicara berdua dan menyemangati mereka agar mau ikut berlatih."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-15-06",
+    "gambar": "",
+    "soal": "Hesti membimbing peserta magang di kantornya. Salah satu peserta berasal dari keluarga kurang mampu dan selalu memakai kemeja yang sama. Beberapa pegawai mulai menjadikan pakaiannya bahan candaan saat jam istirahat. Peserta magang itu kini lebih sering makan sendirian di luar kantor.<br><br>Sikap yang paling tepat dilakukan Hesti adalah ...",
+    "opsi": {
+      "A": "Ikut tertawa agar suasana istirahat tetap akrab di antara para pegawai kantor.",
+      "B": "Menegur pegawai yang bercanda itu dengan sopan dan mengajak peserta magang makan bersama.",
+      "C": "Menyarankan peserta magang tidak terlalu memikirkan candaan, karena hanya bersifat bergurau.",
+      "D": "Mengajak peserta magang itu makan siang bersama tim agar tidak lagi menyendiri di luar.",
+      "E": "Memberikan beberapa kemeja layak pakai kepada peserta magang itu tanpa diketahui pegawai lain."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-15-07",
+    "gambar": "",
+    "soal": "Rekan kerja Ikhsan akan menikah dengan adat Batak di kampung halamannya. Seluruh tim diundang dan diminta memakai kain ulos saat menghadiri acara. Ikhsan berasal dari Sulawesi dan belum pernah mengikuti acara adat Batak. Ia ragu apakah boleh memakai kain adat daerah lain.<br><br>Sikap yang paling tepat dilakukan Ikhsan adalah ...",
+    "opsi": {
+      "A": "Menanyakan cara memakai kain ulos kepada rekannya agar bisa hadir sesuai permintaan.",
+      "B": "Mengusulkan agar tim diberi kelonggaran berpakaian bebas karena berasal dari berbagai daerah.",
+      "C": "Menghadiri acara itu memakai batik rapi agar tetap sopan tanpa salah memakai ulos.",
+      "D": "Tidak menghadiri pernikahan itu, karena merasa tidak pantas memakai pakaian adat suku lain.",
+      "E": "Mengirim kado pernikahan lewat rekan tim tanpa hadir karena takut salah berpakaian adat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-15-08",
+    "gambar": "",
+    "soal": "Juwita adalah wali kelas di sebuah SMP. Saat jam pelajaran agama, dua siswanya yang beragama lain disuruh menunggu di luar kelas tanpa kegiatan. Sekolah belum memiliki guru untuk agama kedua siswa itu. Orang tua salah satu siswa mengeluh anaknya merasa dibedakan.<br><br>Sikap yang paling tepat dilakukan Juwita adalah ...",
+    "opsi": {
+      "A": "Menjelaskan kepada orang tua siswa bahwa sekolah memang belum punya guru agama tersebut.",
+      "B": "Mengusulkan kerja sama dengan guru agama dari rumah ibadah terdekat kepada kepala sekolah.",
+      "C": "Mengizinkan kedua siswa pulang lebih awal pada hari yang ada jam pelajaran agama.",
+      "D": "Menyediakan tugas belajar mandiri di pojok baca kelas bagi kedua siswa selama jam itu.",
+      "E": "Meminta kedua siswa tetap di dalam kelas mengikuti pelajaran agama mayoritas."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-15-09",
+    "gambar": "",
+    "soal": "Krisna mendampingi tamu dinas dari provinsi lain dalam jamuan makan bersama tokoh adat setempat. Tuan rumah menyajikan hidangan khas yang menjadi kebanggaan daerah. Salah satu tamu berbisik kepada Krisna bahwa hidangan itu termasuk pantangan dalam adat keluarganya. Tokoh adat terus mempersilakan tamu untuk mencicipi.<br><br>Sikap yang paling tepat dilakukan Krisna adalah ...",
+    "opsi": {
+      "A": "Membiarkan tamu menghadapi sendiri tawaran tokoh adat karena itu urusan pribadinya.",
+      "B": "Menyarankan tamu itu mengambil hidangan lain tanpa menjelaskan apa pun kepada tokoh adat setempat.",
+      "C": "Meminta tamu mencicipi sedikit agar tuan rumah tidak tersinggung dalam jamuan itu.",
+      "D": "Mengambil sendiri hidangan untuk tamu itu agar tokoh adat tidak terus mempersilakannya.",
+      "E": "Menjelaskan pantangan tamu itu dengan sopan kepada tokoh adat dan menawarkan hidangan lain."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-15-10",
+    "gambar": "",
+    "soal": "Lanang bertugas mendata kebutuhan air bersih di sebuah dusun terpencil. Sebagian besar warga lanjut usia hanya bisa berbahasa daerah. Lanang tidak memahami bahasa tersebut. Kepala dusun menawarkan seorang pemuda setempat untuk membantu menerjemahkan saat pendataan.<br><br>Sikap yang paling tepat dilakukan Lanang adalah ...",
+    "opsi": {
+      "A": "Mewawancarai warga dengan bahasa Indonesia sebisanya meskipun warga tidak memahami pertanyaannya.",
+      "B": "Meminta kepala dusun mengisi seluruh formulir berdasarkan perkiraan kondisi masing-masing warga.",
+      "C": "Menerima bantuan penerjemah itu untuk warga lanjut usia selama proses pendataan berlangsung.",
+      "D": "Mengutamakan warga yang bisa berbahasa Indonesia, untuk warga lanjut usia menyusul belakangan.",
+      "E": "Mendata warga bersama pemuda itu sambil belajar beberapa kata dalam bahasa setempat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-15-11",
+    "gambar": "",
+    "soal": "Rekan baru di tim Maharani mengenakan pakaian sesuai ajaran agamanya yang menutup hampir seluruh tubuh. Di ruang kerja, beberapa pegawai sering mengomentari pakaiannya sambil tertawa. Rekan itu tidak pernah membalas, tetapi jarang ikut berbincang. Maharani duduk tepat di sebelah meja rekan baru tersebut.<br><br>Sikap yang paling tepat dilakukan Maharani adalah ...",
+    "opsi": {
+      "A": "Mengingatkan rekan-rekan yang berkomentar agar menghormati pakaian itu serta mengajak rekan baru berbincang.",
+      "B": "Mengajak rekan baru itu berbincang dan makan siang bersama supaya ia merasa diterima.",
+      "C": "Melaporkan komentar para pegawai itu kepada atasan tanpa berbicara dengan siapa pun lebih dulu.",
+      "D": "Diam saja karena rekan baru itu sendiri tidak pernah membalas atau merasa keberatan.",
+      "E": "Ikut berkomentar ringan agar tidak dianggap kaku oleh pegawai lain di ruangan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Sosial Budaya",
+      "topik": "Sosial Budaya",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-05",
+    "gambar": "",
+    "soal": "Tahun lalu seorang rekan dari bagian lain menolak membantu Gita saat ia kewalahan menyiapkan acara. Kini rekan itu yang kewalahan menyusun laporan dan meminta bantuan Gita. Gita menguasai pengolahan data yang dibutuhkan untuk laporan tersebut. Pekerjaan Gita sendiri minggu ini tidak terlalu padat.<br><br>Sikap yang paling tepat dilakukan Gita adalah ...",
+    "opsi": {
+      "A": "Menolak membantu karena rekan itu dulu juga menolak membantunya saat ia kewalahan.",
+      "B": "Membantu rekan itu mengolah data laporan dengan tulus tanpa mengungkit kejadian tahun lalu.",
+      "C": "Mengirimkan contoh pengolahan data agar rekan itu bisa mengerjakan laporannya sendiri.",
+      "D": "Menyampaikan baik-baik bahwa dulu ia kecewa, lalu membantu rekan itu mengolah data.",
+      "E": "Menyarankan rekan itu meminta bantuan kepada pegawai lain yang juga paham pengolahan data."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-06",
+    "gambar": "",
+    "soal": "Atasan menugaskan Hasan mewakili kantornya dalam pertemuan forum perencana dari berbagai kabupaten. Hasan termasuk pegawai yang pendiam dan jarang berbicara dengan orang yang baru dikenal. Forum itu biasanya menjadi tempat bertukar pengalaman antardaerah. Pertemuan berlangsung selama dua hari.<br><br>Sikap yang paling tepat dilakukan Hasan adalah ...",
+    "opsi": {
+      "A": "Mengikuti seluruh sesi dengan serius dan mencatat materi yang berguna bagi kantornya.",
+      "B": "Hadir pada sesi pembukaan saja, lalu kembali ke kantor untuk mengerjakan tugas rutinnya.",
+      "C": "Mengajak berbincang hanya peserta dari kabupaten tetangga yang sudah ia kenal sebelumnya.",
+      "D": "Berkenalan dengan peserta lain, bertukar pengalaman perencanaan, dan menyimpan kontak untuk komunikasi lanjutan.",
+      "E": "Meminta atasannya menugaskan pegawai lain yang lebih pandai bergaul untuk hadir di forum itu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-07",
+    "gambar": "",
+    "soal": "Sekelompok mahasiswa relawan menawarkan diri membantu program pendataan anak putus sekolah di kantor Intan. Mereka bersemangat, tetapi belum memahami tata cara pendataan. Intan ditunjuk sebagai penanggung jawab kegiatan pendataan. Pendataan dimulai dua minggu lagi.<br><br>Sikap yang paling tepat dilakukan Intan adalah ...",
+    "opsi": {
+      "A": "Menyambut tawaran mereka, membekali tata cara pendataan, dan menyepakati pembagian peran bersama.",
+      "B": "Memberi mereka tugas ringan yang tidak berhubungan dengan pendataan agar tidak mengganggu.",
+      "C": "Menolak tawaran itu karena khawatir mahasiswa relawan akan membuat kesalahan dalam pendataan.",
+      "D": "Meminta mahasiswa itu menunggu sampai pimpinan menyetujui keterlibatan relawan dalam pendataan.",
+      "E": "Menerima tawaran mereka dan langsung membagikan wilayah pendataan kepada setiap mahasiswa."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-08",
+    "gambar": "",
+    "soal": "Kantor Joko pernah membagikan data jumlah penerima bantuan kepada sebuah lembaga mitra. Lembaga itu kemudian mengutip data tersebut secara keliru dalam laporan yang dipublikasikan. Beberapa warga mulai bertanya ke kantor Joko tentang angka yang berbeda itu. Joko adalah petugas yang dulu mengirimkan data tersebut.<br><br>Sikap yang paling tepat dilakukan Joko adalah ...",
+    "opsi": {
+      "A": "Mengirimkan data yang benar kepada lembaga itu dan meminta mereka memperbaiki laporannya.",
+      "B": "Menjelaskan angka yang benar kepada setiap warga yang datang bertanya, lalu mencatatnya.",
+      "C": "Berhenti membagikan data apa pun kepada lembaga itu agar kejadian serupa tidak terulang.",
+      "D": "Menyatakan kepada warga bahwa lembaga itu tidak dapat dipercaya dalam mengolah data.",
+      "E": "Menghubungi lembaga itu untuk meluruskan angkanya dan menyepakati cara pengutipan data ke depan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-09",
+    "gambar": "",
+    "soal": "Kirana baru tiga bulan bekerja di bagian humas. Dua rekan seniornya sering memberi arahan yang berbeda tentang cara menyusun siaran pers. Kirana jadi bingung dan beberapa kali harus mengulang pekerjaannya. Kedua rekan itu sama-sama berpengalaman dan saling menghormati.<br><br>Sikap yang paling tepat dilakukan Kirana adalah ...",
+    "opsi": {
+      "A": "Mengikuti arahan rekan yang lebih sering memeriksa pekerjaannya tanpa membicarakannya dengan siapa pun.",
+      "B": "Bertanya kepada masing-masing rekan tentang alasan arahannya, lalu memilih yang paling masuk akal.",
+      "C": "Meminta kepala bagian humas menetapkan aturan baku tentang cara menyusun siaran pers.",
+      "D": "Menyampaikan perbedaan arahan itu kepada kedua rekannya dan mengajak mereka menyepakati satu cara.",
+      "E": "Mengeluhkan sikap kedua rekan seniornya kepada pegawai lain di kantor saat jam istirahat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-10",
+    "gambar": "",
+    "soal": "Kepala bidang tempat Lukman bekerja sedang bersitegang dengan kepala bidang perencanaan. Akibatnya, staf kedua bidang mulai enggan saling berkoordinasi. Lukman sedang mengerjakan laporan yang membutuhkan data dari bidang perencanaan. Ia cukup akrab dengan salah satu staf di bidang itu.<br><br>Sikap yang paling tepat dilakukan Lukman adalah ...",
+    "opsi": {
+      "A": "Ikut menjauhi staf bidang perencanaan agar dianggap setia kepada kepala bidangnya.",
+      "B": "Tetap menghubungi staf bidang perencanaan secara profesional untuk meminta data yang dibutuhkan laporannya.",
+      "C": "Meminta kepala bidangnya sendiri yang meminta data kepada kepala bidang perencanaan.",
+      "D": "Meminta data itu lewat surat resmi agar tidak terkesan memihak salah satu pihak.",
+      "E": "Menunggu ketegangan kedua kepala bidang mereda sebelum meminta data dari bidang perencanaan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-29-11",
+    "gambar": "",
+    "soal": "Sebuah lembaga swadaya masyarakat datang ke kantor Mirna dan mengkritik program pemberdayaan perempuan yang dijalankan kantornya. Menurut mereka, program itu belum menjangkau perempuan di daerah terpencil. Lembaga itu sudah lama mendampingi warga di daerah tersebut. Mirna adalah pengelola program yang dikritik.<br><br>Sikap yang paling tepat dilakukan Mirna adalah ...",
+    "opsi": {
+      "A": "Mencatat seluruh masukan lembaga itu dan berjanji menjadikannya bahan evaluasi program.",
+      "B": "Menjelaskan panjang lebar bahwa program itu sudah berjalan sesuai rencana yang ditetapkan.",
+      "C": "Mendengarkan masukan lembaga itu dan mengajak mereka bekerja sama menjangkau perempuan terpencil.",
+      "D": "Meminta lembaga itu menyampaikan kritiknya secara tertulis kepada pimpinan kantor lebih dulu.",
+      "E": "Menyarankan lembaga itu tidak mencampuri program pemerintah karena mereka bukan pelaksana program."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Jejaring Kerja",
+      "topik": "Jejaring Kerja",
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-39-11",
+    "gambar": "",
+    "soal": "Seorang wartawan meminta Bella, petugas umum di kantornya, salinan rekaman CCTV lobi untuk bahan berita. Rekaman itu memperlihatkan wajah banyak warga yang sedang mengurus layanan. Kantor memiliki prosedur permohonan informasi publik melalui petugas pengelola informasi. Wartawan itu ingin rekaman diberikan hari ini.<br><br>Sikap yang paling tepat dilakukan Bella adalah ...",
+    "opsi": {
+      "A": "Memberikan salinan rekaman karena berita itu dapat membantu citra pelayanan kantor.",
+      "B": "Mengarahkan wartawan ke petugas pengelola informasi, lalu membantu ia mengisi formulir permohonan.",
+      "C": "Memperlihatkan rekaman itu di layar kantor tanpa memberikan salinannya kepada wartawan.",
+      "D": "Menolak memberikan rekaman itu, lalu menjelaskan bahwa permohonan harus lewat prosedur resmi.",
+      "E": "Meminta wartawan menghubungi kepala kantor langsung untuk meminta izin salinan rekaman itu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    }
+  },
+  {
+    "kode": "tkp-39-12",
+    "gambar": "",
+    "soal": "Kantor Candra memakai aplikasi absensi dari penyedia baru. Saat dipasang, aplikasi itu meminta izin mengakses galeri foto dan seluruh daftar kontak di ponsel pegawai. Untuk absensi, aplikasi sebenarnya hanya memerlukan kamera dan lokasi. Candra ditugasi menguji aplikasi itu sebelum dipakai semua pegawai.<br><br>Sikap yang paling tepat dilakukan Candra adalah ...",
+    "opsi": {
+      "A": "Memberikan semua izin karena aplikasi itu sudah dipilih kantor dan pasti sudah aman.",
+      "B": "Melanjutkan uji coba dengan semua izin, lalu mencatatnya di laporan akhir.",
+      "C": "Hanya memberi izin kamera dan lokasi, kemudian melanjutkan uji coba seperti biasa.",
+      "D": "Menyarankan pegawai memakai ponsel cadangan agar data pribadi di ponsel utama tetap aman.",
+      "E": "Menolak izin galeri dan kontak, lalu melaporkan temuan itu sebelum aplikasi diterapkan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    }
+  },
+  {
+    "kode": "tkp-39-13",
+    "gambar": "",
+    "soal": "Satu jam sebelum rapat pimpinan, Dewanto melihat grafik kinerja menampilkan angka layanan bulan ini naik 300 persen. Angka itu tidak sesuai dengan laporan harian petugas loket. Grafik tersebut menarik data otomatis dari aplikasi layanan. Dewanto adalah analis data yang menyiapkan bahan rapat.<br><br>Sikap yang paling tepat dilakukan Dewanto adalah ...",
+    "opsi": {
+      "A": "Menelusuri data mentah aplikasi untuk menemukan penyebab lonjakan, lalu memberi catatan pada bahan rapat.",
+      "B": "Memakai angka dari laporan harian petugas loket sebagai pengganti angka grafik dalam bahan rapat.",
+      "C": "Menyampaikan kejanggalan angka itu kepada pengelola aplikasi, lalu menunggu pemeriksaan minggu depan.",
+      "D": "Memaparkan angka itu karena kenaikan besar akan memberi kesan baik bagi pimpinan.",
+      "E": "Menampilkan angka grafik apa adanya karena data itu ditarik otomatis oleh sistem."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      }
+    }
+  },
+  {
+    "kode": "tkp-39-14",
+    "gambar": "",
+    "soal": "Pagi ini, Eka tidak bisa masuk ke akun media sosial instansi yang ia kelola. Akun itu mulai mengunggah tawaran investasi yang mencurigakan. Pengikut akun mencapai puluhan ribu warga. Instansi Eka juga memiliki laman resmi dan akun media sosial lain.<br><br>Sikap yang paling tepat dilakukan Eka adalah ...",
+    "opsi": {
+      "A": "Melaporkan kejadian itu kepada atasan, kemudian menunggu arahan sebelum mengambil langkah lain.",
+      "B": "Meminta beberapa rekan melaporkan akun itu agar diblokir oleh platform media sosial.",
+      "C": "Meminta pemulihan akun melalui fitur bantuan resmi platform media sosial secepatnya.",
+      "D": "Mengajukan pemulihan akun ke platform, lalu mengumumkan peretasan lewat laman resmi instansi.",
+      "E": "Membuat akun baru bernama serupa tanpa memberi tahu pengikut tentang peretasan itu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-39-15",
+    "gambar": "",
+    "soal": "Fajri menjadi pengawas ujian seleksi pegawai berbasis komputer. Di tengah ujian, tiga peserta melapor soal di layar mereka tidak muncul. Peserta lain di ruangan itu tidak mengalami kendala. Panitia menyediakan petugas teknis dan formulir berita acara kejadian.<br><br>Sikap yang paling tepat dilakukan Fajri adalah ...",
+    "opsi": {
+      "A": "Memanggil petugas teknis untuk ketiga perangkat, lalu mencatat kejadiannya di berita acara.",
+      "B": "Meminta petugas teknis segera memeriksa perangkat ketiga peserta yang mengalami kendala itu.",
+      "C": "Menganggap peserta itu kurang teliti karena peserta lain bisa mengerjakan dengan lancar.",
+      "D": "Menyuruh ketiga peserta memuat ulang halaman, lalu kembali mengawasi ruangan seperti biasa.",
+      "E": "Meminta ketiga peserta menunggu sampai ujian peserta lain selesai sebelum ditangani."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-40-01",
+    "gambar": "",
+    "soal": "Hilman diminta mengunggah pengumuman hasil seleksi tenaga pendamping ke laman instansi. Berkas yang ia terima memuat nama, NIK, dan tanggal lahir seluruh peserta. Pengumuman cukup memuat nama dan nomor peserta. Unggahan dijadwalkan pukul satu siang ini.<br><br>Sikap yang paling tepat dilakukan Hilman adalah ...",
+    "opsi": {
+      "A": "Mengunggah berkas itu, lalu meminta peserta melapor bila keberatan datanya ditampilkan.",
+      "B": "Menghapus kolom NIK dan tanggal lahir, lalu mengunggah pengumuman tepat pukul satu siang.",
+      "C": "Mengunggah berkas apa adanya karena data itu sudah diserahkan peserta saat mendaftar.",
+      "D": "Mengubah berkas menjadi gambar agar NIK peserta tidak mudah disalin oleh pengunjung laman.",
+      "E": "Menunda unggahan sampai bagian kepegawaian mengirim ulang berkas tanpa NIK dan tanggal lahir."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-40-02",
+    "gambar": "",
+    "soal": "Di kantor Hesti, satu printer dipakai bersama oleh tiga bagian. Dua kali bulan ini, dokumen penilaian pegawai yang bersifat rahasia tertinggal di nampan printer dan terbaca orang lain. Printer itu punya fitur cetak dengan kode PIN. Hesti adalah pengelola perangkat kantor.<br><br>Sikap yang paling tepat dilakukan Hesti adalah ...",
+    "opsi": {
+      "A": "Mengusulkan pembelian printer khusus untuk setiap bagian agar dokumen tidak tercampur.",
+      "B": "Menempelkan pengumuman di printer, lalu meminta pegawai segera mengambil dokumen setelah mencetak.",
+      "C": "Menyalakan fitur cetak ber-PIN pada printer bersama mulai hari itu juga.",
+      "D": "Mengaktifkan fitur cetak ber-PIN, lalu mengajarkan cara memakainya kepada pegawai ketiga bagian.",
+      "E": "Membiarkannya karena dokumen yang tertinggal pada akhirnya selalu dikembalikan kepada pemiliknya."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-40-03",
+    "gambar": "",
+    "soal": "Ilham menyiapkan rapat gabungan tatap muka dan daring yang dimulai 30 menit lagi. Pada rapat sebelumnya, peserta daring mengeluh tidak bisa mendengar pembicara di ruangan. Kantor memiliki mikrofon konferensi yang tersimpan di gudang perlengkapan. Ilham bertanggung jawab atas teknis rapat.<br><br>Sikap yang paling tepat dilakukan Ilham adalah ...",
+    "opsi": {
+      "A": "Memasang mikrofon konferensi, lalu menguji suara bersama peserta daring sebelum rapat dimulai.",
+      "B": "Menyalakan fitur teks otomatis agar peserta daring bisa membaca pembicaraan di ruangan.",
+      "C": "Mengambil mikrofon konferensi dari gudang, lalu memasangnya di tengah meja rapat.",
+      "D": "Menjalankan rapat seperti biasa dan menangani keluhan peserta daring bila muncul nanti.",
+      "E": "Meminta pembicara di ruangan berbicara lebih keras dan dekat dengan laptop rapat."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Adaptasi terhadap Perkembangan TIK",
+      "topik": "Adaptasi terhadap Perkembangan TIK",
+      "skor_opsi": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      }
+    }
+  },
+  {
+    "kode": "tkp-108-03",
+    "gambar": "",
+    "soal": "Indra menjadi moderator diskusi daring yang diikuti mahasiswa dan pegawai muda. Seorang peserta menyebut bahwa kelompok yang berbeda pandangan politik dengannya pantas diserang secara fisik. Beberapa peserta lain mengirim tanda setuju di kolom obrolan. Aturan diskusi yang dibacakan di awal melarang ajakan kekerasan.<br><br>Sikap yang paling tepat dilakukan Indra adalah ...",
+    "opsi": {
+      "A": "Membiarkan pernyataan itu karena setiap peserta bebas menyampaikan pendapat dalam diskusi daring yang terbuka.",
+      "B": "Mengakhiri diskusi lebih cepat agar suasana tidak semakin panas di kolom obrolan para peserta.",
+      "C": "Mengeluarkan semua peserta yang memberi tanda setuju dari ruang diskusi tanpa memberi penjelasan apa pun.",
+      "D": "Menghentikan pernyataan itu sesuai aturan, menegaskan kekerasan tidak dibenarkan, lalu mengarahkan diskusi pada argumen yang sehat.",
+      "E": "Mengingatkan peserta itu tentang aturan diskusi yang melarang ajakan kekerasan, lalu melanjutkan pembahasan ke topik berikutnya seperti biasa."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-108-09",
+    "gambar": "",
+    "soal": "Opik melihat seorang rekan kantornya sering memasang stiker dan membagikan selebaran berisi ajakan mendukung kelompok yang dilarang pemerintah. Rekan itu mengajak Opik ikut pertemuan rutin kelompok tersebut. Beberapa pegawai baru terlihat mulai tertarik. Kantor memiliki unit kepatuhan yang menangani pelanggaran aturan pegawai.<br><br>Sikap yang paling tepat dilakukan Opik adalah ...",
+    "opsi": {
+      "A": "Ikut pertemuan itu sekali untuk menjaga perasaan rekannya yang sudah mengajak dengan baik.",
+      "B": "Mencabut semua stiker dan membuang selebaran itu tanpa melaporkan kegiatan rekannya kepada siapa pun.",
+      "C": "Tidak ikut ajakan itu, tetapi membiarkan rekannya terus membagikan selebaran karena bukan urusan Opik.",
+      "D": "Menolak ajakan itu dengan tegas, mengingatkan pegawai baru, lalu melaporkannya kepada unit kepatuhan kantor.",
+      "E": "Melaporkan kegiatan rekannya itu kepada unit kepatuhan kantor agar ditangani sesuai aturan yang berlaku bagi pegawai."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-108-15",
+    "gambar": "",
+    "soal": "Viktor menemukan sekelompok pemuda di lingkungannya menempelkan poster yang menyebut aparat negara sebagai musuh dan mengajak warga melawan secara bersenjata. Poster itu ditempel di beberapa tiang listrik dekat sekolah. Beberapa anak sekolah berhenti dan membacanya. Lingkungan itu memiliki pos keamanan dan nomor pengaduan aparat berwenang.<br><br>Sikap yang paling tepat dilakukan Viktor adalah ...",
+    "opsi": {
+      "A": "Membiarkan poster itu karena siapa pun bebas menyampaikan pendapat di ruang publik mana pun.",
+      "B": "Mengamankan poster sebagai bukti, melaporkannya kepada aparat berwenang, lalu memberi tahu pihak sekolah agar mendampingi siswanya.",
+      "C": "Merobek semua poster itu secepatnya tanpa melaporkan kejadian tersebut kepada pos keamanan atau siapa pun.",
+      "D": "Memotret poster itu dan mengunggahnya di media sosial agar warga lain ikut mengetahui isinya.",
+      "E": "Melaporkan penempelan poster yang mengajak perlawanan bersenjata itu kepada aparat berwenang melalui nomor pengaduan yang tersedia."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-118-01",
+    "gambar": "",
+    "soal": "Dafa membimbing tiga mahasiswa magang di kantornya. Salah satu dari mereka membagikan undangan diskusi tertutup kepada pegawai muda dengan tema mengganti demokrasi dengan cara apa pun. Dua pegawai sudah menyatakan akan datang. Program magang itu dikoordinasi oleh bagian kepegawaian.<br><br>Sikap yang paling tepat dilakukan Dafa adalah ...",
+    "opsi": {
+      "A": "Membiarkannya karena kegiatan di luar jam kantor bukan tanggung jawab seorang pembimbing.",
+      "B": "Menghadiri diskusi tertutup itu bersama mereka untuk menilai sendiri isi pembahasannya.",
+      "C": "Berbicara dengan mahasiswa itu untuk menghentikan undangannya dan melaporkannya kepada bagian kepegawaian.",
+      "D": "Mengingatkan dua pegawai muda itu supaya mempertimbangkan lagi rencana mereka untuk datang.",
+      "E": "Menegur mahasiswa tersebut, lalu memintanya menarik kembali semua undangan yang sudah telanjur dibagikan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      }
+    }
+  },
+  {
+    "kode": "tkp-118-02",
+    "gambar": "",
+    "soal": "Seorang teman mengirimi Elsa tautan petisi daring. Petisi itu menolak hasil pemilihan kepala daerah dan mengajak warga menduduki kantor penyelenggara sampai hasilnya dibatalkan. Temannya meminta Elsa ikut menandatangani dan menyebarkan. Undang-undang menyediakan jalur sengketa hasil pemilihan di pengadilan.<br><br>Sikap yang paling tepat dilakukan Elsa adalah ...",
+    "opsi": {
+      "A": "Menjawab akan memikirkannya dulu, lalu membiarkan pesan temannya tanpa balasan lagi.",
+      "B": "Memilih tidak menandatangani maupun menyebarkan petisi itu setelah membaca seluruh isinya.",
+      "C": "Menyebarkan tautan petisi itu ke semua grup karena setiap suara layak didengar.",
+      "D": "Menolak menandatanganinya dan menjelaskan kepada temannya jalur sengketa resmi yang tersedia.",
+      "E": "Menandatangani petisi tersebut tetapi menolak ikut hadir menduduki kantor penyelenggara pemilihan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      }
+    }
+  },
+  {
+    "kode": "tkp-118-03",
+    "gambar": "",
+    "soal": "Rekan satu ruangan Vino sering memutar ceramah bernada merendahkan keyakinan lain dengan suara keras saat jam kerja. Dua rekan yang berbeda keyakinan terlihat tidak nyaman tetapi diam. Rekan itu belum pernah ditegur siapa pun. Ruangan mereka dipimpin seorang kepala subbagian.<br><br>Sikap yang paling tepat dilakukan Vino adalah ...",
+    "opsi": {
+      "A": "Mengusulkan di grup ruangan agar semua pegawai menjaga ketenangan selama jam kerja.",
+      "B": "Menyampaikan keberatan kepadanya secara pribadi, kemudian meneruskan kepada kepala subbagian bila terulang.",
+      "C": "Meminta rekan itu secara baik-baik agar memakai pelantang telinga selama jam kerja.",
+      "D": "Membiarkan saja karena dua rekan yang terganggu itu tidak pernah menyampaikan keluhan.",
+      "E": "Menegurnya dengan suara lantang di depan seluruh rekan agar ia merasa malu."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      }
+    }
+  },
+  {
+    "kode": "tkp-118-04",
+    "gambar": "",
+    "soal": "Seorang warga di kampung Nurul baru kembali setelah menjalani pembinaan karena pernah bergabung dengan organisasi terlarang. Ia ingin ikut kerja bakti, tetapi beberapa warga menolaknya. Ia sudah menyatakan setia kepada negara. Ketua RT bersikap terbuka terhadap usul warga.<br><br>Sikap yang paling tepat dilakukan Nurul adalah ...",
+    "opsi": {
+      "A": "Menemaninya bekerja di bagian yang jauh dari warga yang menolak kehadirannya.",
+      "B": "Mendukung penolakan warga karena masa lalunya bisa membahayakan keamanan kampung mereka.",
+      "C": "Mengajaknya bergabung dalam kerja bakti, lalu meminta ketua RT membantu meyakinkan warga.",
+      "D": "Menyarankan ia menunggu beberapa bulan sampai warga siap menerima kehadirannya kembali.",
+      "E": "Meminta ia membuat pernyataan tertulis di depan warga sebelum boleh ikut kegiatan."
+    },
+    "info": {
+      "kategori": "TKP",
+      "sub_kategori": "Anti Radikalisme",
+      "topik": "Anti Radikalisme",
+      "skor_opsi": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      }
+    }
+  }
+]

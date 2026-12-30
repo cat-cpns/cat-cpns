@@ -1,0 +1,590 @@
+[
+  {
+    "kode": "twk-adapt-25",
+    "gambar": "",
+    "soal": "Ir. Soekarno menyampaikan pidato yang menjadi cikal bakal Hari Lahir Pancasila dalam sidang BPUPKI. Pidato tersebut disampaikan pada tanggal ...",
+    "opsi": {
+      "A": "29 Mei 1945",
+      "B": "1 Juni 1945",
+      "C": "18 Agustus 1945",
+      "D": "22 Juni 1945",
+      "E": "17 Agustus 1945"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Sejarah Lahirnya Pancasila",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#4"
+  },
+  {
+    "kode": "twk-adapt-26",
+    "gambar": "",
+    "soal": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (BPUPKI) dibentuk pada 1 Maret 1945 oleh ...",
+    "opsi": {
+      "A": "Letnan Jenderal Kumakichi Harada",
+      "B": "Jenderal Hideki Tojo",
+      "C": "Jenderal Kuniaki Koiso",
+      "D": "Letnan Jenderal Nagano",
+      "E": "Jenderal Itagaki"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Pembentukan BPUPKI",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#5"
+  },
+  {
+    "kode": "twk-adapt-27",
+    "gambar": "",
+    "soal": "Dalam pembahasan aturan pemberian bantuan pendidikan, ada usulan agar anak dari kelompok tertentu tidak memperoleh akses yang sama. Penolakan terhadap usulan tersebut paling sejalan dengan penerapan nasionalisme ...",
+    "opsi": {
+      "A": "etnis karena menjaga kemurnian keturunan",
+      "B": "romantis yang berpegang pada kejayaan masa lalu",
+      "C": "kewarganegaraan yang menjunjung kesetaraan hak seluruh warga",
+      "D": "religius yang berlandaskan hukum agama",
+      "E": "humanis yang menghapus batas negara"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Bentuk Nasionalisme",
+      "jawaban_benar": "C"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#2"
+  },
+  {
+    "kode": "twk-adapt-28",
+    "gambar": "",
+    "soal": "Saat menyusun kebijakan pengadaan pangan, sebagian pihak mendorong impor seluas-luasnya, sedangkan pihak lain meminta perlindungan petani. Sikap yang tetap membuka perdagangan namun melindungi kesejahteraan warga paling sejalan dengan ...",
+    "opsi": {
+      "A": "nasionalisme budaya yang mengagungkan tradisi lama",
+      "B": "nasionalisme etnis yang membatasi perdagangan antarkelompok",
+      "C": "nasionalisme kewarganegaraan yang mengutamakan kesejahteraan seluruh warga",
+      "D": "nasionalisme romantis yang hanya merujuk kejayaan masa lalu",
+      "E": "nasionalisme ekspansif yang menguasai pasar daerah lain"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Nasionalisme Ekonomi",
+      "jawaban_benar": "C"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_8:twk.json#2"
+  },
+  {
+    "kode": "twk-adapt-29",
+    "gambar": "",
+    "soal": "Nasionalisme Indonesia bersifat terbuka dan inklusif. Pernyataan yang paling tepat menggambarkan sifat tersebut adalah ...",
+    "opsi": {
+      "A": "Menerima perbedaan suku, agama, ras, dan golongan untuk bersatu membangun bangsa",
+      "B": "Menolak seluruh budaya asing tanpa seleksi",
+      "C": "Mengutamakan kepentingan kelompok sendiri di atas kepentingan bangsa",
+      "D": "Menerima semua bentuk kerja sama internasional tanpa syarat",
+      "E": "Menganggap bangsa sendiri paling unggul dibanding bangsa lain"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Nasionalisme Inklusif",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#5"
+  },
+  {
+    "kode": "twk-adapt-30",
+    "gambar": "",
+    "soal": "Semboyan yang menggambarkan semangat mempersatukan keragaman suku, agama, ras, dan golongan adalah ...",
+    "opsi": {
+      "A": "Ing Ngarso Sung Tulodho",
+      "B": "Bhinneka Tunggal Ika",
+      "C": "Gemah Ripah Loh Jinawi",
+      "D": "Tan Hana Dharma Mangrwa",
+      "E": "Rawe-rawe Rantas Malang-malang Putung"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Persatuan dalam Keragaman",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:twk.json#2"
+  },
+  {
+    "kode": "twk-adapt-31",
+    "gambar": "",
+    "soal": "Seorang auditor internal menemukan bukti penggelembungan harga pada proyek jalan. Kepala proyek tersebut adalah saudara dekatnya. Tindakan yang menunjukkan integritas auditor adalah ...",
+    "opsi": {
+      "A": "Melaporkan temuan secara objektif kepada pimpinan dan lembaga pengawas tanpa memedulikan hubungan keluarga",
+      "B": "Memberi tahu kerabatnya agar segera memperbaiki laporan secara diam-diam",
+      "C": "Mengundurkan diri dari tim audit untuk menghindari konflik",
+      "D": "Meminta imbalan agar tidak membuka temuan tersebut",
+      "E": "Mengirim teguran pribadi agar kerabatnya tidak mengulangi perbuatan itu"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Konflik Kepentingan",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#13"
+  },
+  {
+    "kode": "twk-adapt-32",
+    "gambar": "",
+    "soal": "Panitia pengadaan barang ditawari komisi 10% oleh pemasok jika perusahaannya dimenangkan. Anggota panitia yang berintegritas akan ...",
+    "opsi": {
+      "A": "Menolak tegas, mengevaluasi tender secara profesional, dan melaporkan tawaran itu sebagai gratifikasi",
+      "B": "Menerima dana tersebut lalu menyumbangkannya ke yayasan sosial",
+      "C": "Meminta komisi dialihkan menjadi tambahan barang di luar kontrak",
+      "D": "Melaporkan pemasok ke polisi sambil meminta ganti rugi waktu",
+      "E": "Mundur dari panitia agar tidak berurusan dengan pemasok"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Antikorupsi dalam Pengadaan",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#18"
+  },
+  {
+    "kode": "twk-adapt-33",
+    "gambar": "",
+    "soal": "Petugas layanan perizinan menolak berkas warga yang datanya dipalsukan. Warga itu mengancam menyebarkan tuduhan palsu di media sosial. Sikap petugas yang berintegritas adalah ...",
+    "opsi": {
+      "A": "Menolak tegas, menjelaskan dasar aturan penolakan, dan melaporkan ancaman ke unit pengaduan internal",
+      "B": "Diam saja dan membiarkan tuduhan itu tersebar karena merasa benar",
+      "C": "Menantang warga tersebut secara fisik di kantor",
+      "D": "Memproses berkas palsu itu karena takut citra kantor rusak",
+      "E": "Mengundurkan diri dari jabatan untuk menghindari konflik"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Keberanian Menegakkan Aturan",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#22"
+  },
+  {
+    "kode": "twk-adapt-34",
+    "gambar": "",
+    "soal": "Seorang pegawai negeri diberi amplop oleh pengusaha seusai urusan perizinannya selesai. Tindakan yang benar menurut peraturan perundang-undangan adalah ...",
+    "opsi": {
+      "A": "Menolak dan melaporkan pemberian itu kepada KPK dalam waktu 30 hari kerja",
+      "B": "Menerima lalu melaporkannya kepada atasan",
+      "C": "Menolak dengan halus tanpa melaporkan pemberian itu",
+      "D": "Menerima lalu menyumbangkannya ke yayasan sosial",
+      "E": "Menerima jika nilainya di bawah Rp 1.000.000"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Gratifikasi",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#15"
+  },
+  {
+    "kode": "twk-adapt-35",
+    "gambar": "",
+    "soal": "Konsistensi antara perkataan dan perbuatan seorang ASN paling tepat tercermin pada nilai ...",
+    "opsi": {
+      "A": "Akuntabilitas, yaitu bertanggung jawab atas setiap tindakan dan keputusan",
+      "B": "Loyalitas kepada atasan di atas segalanya",
+      "C": "Kemampuan beradaptasi dengan situasi politik",
+      "D": "Kecakapan teknis dalam menjalankan tugas",
+      "E": "Kepatuhan prosedural tanpa mempertimbangkan etika"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Nilai Integritas ASN",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:twk.json#15"
+  },
+  {
+    "kode": "twk-adapt-36",
+    "gambar": "",
+    "soal": "Kebijakan efisiensi pegawai dengan pembatasan rekrutmen (zero growth) diterapkan di sebuah instansi. Sikap ASN yang mencerminkan integritas tinggi adalah ...",
+    "opsi": {
+      "A": "Menerima kebijakan dan meningkatkan produktivitas dengan sumber daya yang ada",
+      "B": "Menolak kebijakan karena menghambat peluang merekrut kerabat",
+      "C": "Memprotes kebijakan melalui demonstrasi terbuka",
+      "D": "Bersikap apatis karena kebijakan tidak memengaruhi jabatannya",
+      "E": "Mencari celah aturan agar rekrutmen tetap dapat dilakukan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas dalam Efisiensi Birokrasi",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_13:twk.json#14"
+  },
+  {
+    "kode": "twk-adapt-37",
+    "gambar": "",
+    "soal": "Penyebaran paham yang menolak Pancasila kini banyak dilakukan melalui media sosial dan konten digital. Upaya bela negara yang paling tepat untuk menangkal ancaman tersebut adalah ...",
+    "opsi": {
+      "A": "Meningkatkan literasi digital masyarakat serta menyebarkan narasi moderasi kebangsaan",
+      "B": "Memblokir semua media sosial milik asing",
+      "C": "Menangkap semua pengguna internet yang berpandangan kritis",
+      "D": "Mewajibkan wajib militer bagi seluruh pemuda",
+      "E": "Mematikan akses internet di seluruh wilayah perbatasan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara di Ruang Digital",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#11"
+  },
+  {
+    "kode": "twk-adapt-38",
+    "gambar": "",
+    "soal": "Gaya hidup individualistis dan materialistis mulai melemahkan semangat gotong royong generasi muda. Langkah bela negara yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Mengontekstualisasikan nilai Pancasila melalui konten kreatif dan teladan yang relevan dengan zaman",
+      "B": "Melarang pemakaian produk luar negeri secara total",
+      "C": "Menambah jam pelajaran hafalan sejarah hingga larut malam",
+      "D": "Mendeportasi generasi muda yang meniru gaya hidup asing",
+      "E": "Menyerahkan pendidikan karakter sepenuhnya kepada orang tua"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara melalui Pendidikan Karakter",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#23"
+  },
+  {
+    "kode": "twk-adapt-39",
+    "gambar": "",
+    "soal": "Banjir produk impor murah mengancam usaha kecil dalam negeri. Bentuk bela negara di bidang ekonomi yang dapat dilakukan seorang ASN adalah ...",
+    "opsi": {
+      "A": "Mengutamakan produk dalam negeri dan mendampingi UMKM naik kelas",
+      "B": "Ikut menjadi penjual kembali barang impor agar untung besar",
+      "C": "Menyalahkan regulator secara terbuka di rapat umum",
+      "D": "Melakukan demonstrasi anarkis di kedutaan negara pengekspor",
+      "E": "Meminta kompensasi kepada UMKM yang membeli barang dagangannya"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Ketahanan Ekonomi Nasional",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:twk.json#29"
+  },
+  {
+    "kode": "twk-adapt-40",
+    "gambar": "",
+    "soal": "Batas laut yang ditarik dari garis dasar sejauh 12 mil laut ke arah laut lepas disebut ...",
+    "opsi": {
+      "A": "Zona Ekonomi Eksklusif",
+      "B": "Laut Teritorial",
+      "C": "Landas Kontinen",
+      "D": "Daerah Pabean",
+      "E": "Batas Kedaulatan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Wilayah Negara",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#7"
+  },
+  {
+    "kode": "twk-adapt-41",
+    "gambar": "",
+    "soal": "Lima nilai dasar bela negara menurut Kementerian Pertahanan RI meliputi ...",
+    "opsi": {
+      "A": "Cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, kemampuan awal bela negara",
+      "B": "Nasionalisme, patriotisme, disiplin, kerja keras, dan gotong royong",
+      "C": "Cinta tanah air, jiwa korsa, solidaritas, integritas, dan profesionalisme",
+      "D": "Semangat juang, wawasan nusantara, ketahanan nasional, persatuan, dan keadilan",
+      "E": "Kemandirian, keberanian, kecerdasan, ketangguhan, dan loyalitas"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Nilai Dasar Bela Negara",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:twk.json#8"
+  },
+  {
+    "kode": "twk-adapt-42",
+    "gambar": "",
+    "soal": "Hoaks yang dapat memecah persatuan banyak beredar di media sosial. Wujud bela negara bagi seorang ASN yang paling tepat adalah ...",
+    "opsi": {
+      "A": "Menyebarkan kontra-narasi untuk melawan hoaks yang mengancam keutuhan NKRI",
+      "B": "Mengikuti pelatihan militer secara rutin",
+      "C": "Melaporkan semua teman yang dianggap tidak nasionalis",
+      "D": "Memboikot produk asing sebagai bentuk protes",
+      "E": "Bekerja sesuai tugas tanpa peduli isu kebangsaan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara dalam Menangkal Hoaks",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:twk.json#9"
+  },
+  {
+    "kode": "twk-adapt-43",
+    "gambar": "",
+    "soal": "Ketentuan bahwa bahasa negara adalah bahasa Indonesia termuat dalam UUD 1945 ...",
+    "opsi": {
+      "A": "Pasal 35",
+      "B": "Pasal 36",
+      "C": "Pasal 36A",
+      "D": "Pasal 36B",
+      "E": "Pasal 37"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Bahasa Negara dalam UUD 1945",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#6"
+  },
+  {
+    "kode": "twk-adapt-44",
+    "gambar": "",
+    "soal": "Pengaturan tentang bendera, bahasa, lambang negara, dan lagu kebangsaan terdapat dalam ...",
+    "opsi": {
+      "A": "UU No. 24 Tahun 2009",
+      "B": "UU No. 22 Tahun 1999",
+      "C": "UU No. 30 Tahun 2014",
+      "D": "UU No. 5 Tahun 2014",
+      "E": "UU No. 12 Tahun 2011"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Lambang dan Identitas Negara",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#7"
+  },
+  {
+    "kode": "twk-adapt-45",
+    "gambar": "",
+    "soal": "Menghargai perbedaan suku, agama, dan budaya tanpa menghapus identitas masing-masing disebut ...",
+    "opsi": {
+      "A": "Toleransi",
+      "B": "Asimilasi",
+      "C": "Dominasi",
+      "D": "Sektarianisme",
+      "E": "Etnosentrisme"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Bhinneka Tunggal Ika",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#18"
+  },
+  {
+    "kode": "twk-adapt-46",
+    "gambar": "",
+    "soal": "Sistem demokrasi yang menyeimbangkan kebebasan individu dengan musyawarah untuk kepentingan bersama adalah ...",
+    "opsi": {
+      "A": "Demokrasi Pancasila",
+      "B": "Demokrasi liberal",
+      "C": "Demokrasi parlementer",
+      "D": "Demokrasi terpimpin",
+      "E": "Demokrasi langsung"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Demokrasi Pancasila",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#23"
+  },
+  {
+    "kode": "twk-adapt-47",
+    "gambar": "",
+    "soal": "Dalam tata urutan peraturan perundang-undangan Indonesia, kedudukan UUD 1945 adalah ...",
+    "opsi": {
+      "A": "Sumber hukum tertinggi",
+      "B": "Setara dengan undang-undang",
+      "C": "Peraturan pelaksana undang-undang",
+      "D": "Pedoman teknis penyelenggaraan negara",
+      "E": "Dokumen sejarah tanpa kekuatan hukum"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Hierarki Peraturan Perundang-undangan",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#25"
+  },
+  {
+    "kode": "twk-adapt-48",
+    "gambar": "",
+    "soal": "Pancasila sebagai ideologi terbuka memiliki makna bahwa ...",
+    "opsi": {
+      "A": "Nilai dasarnya tetap, sedangkan penjabarannya dapat menyesuaikan kebutuhan masyarakat",
+      "B": "Nilai dasarnya boleh diganti sesuai perkembangan zaman",
+      "C": "Semua tafsir bebas tanpa batas",
+      "D": "Ideologi hanya berlaku untuk satu kelompok",
+      "E": "Pancasila dapat diganti dengan ideologi lain"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Pancasila sebagai Ideologi Terbuka",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#29"
+  },
+  {
+    "kode": "twk-63-15",
+    "gambar": "",
+    "soal": "(1) Masuknya minimarket waralaba ke desa-desa di sebuah kabupaten membuat warga lebih mudah memperoleh kebutuhan pokok dengan harga yang pasti dan tempat belanja yang lebih nyaman. (2) Jam bukanya yang panjang juga memudahkan warga yang baru pulang bekerja pada malam hari atau membutuhkan barang secara mendadak. (3) Di sisi lain, omzet warung kelontong di sekitarnya turun hingga separuh dalam setahun karena banyak pembeli beralih. (4) Beberapa warung yang telah berdiri puluhan tahun akhirnya tutup sehingga pemiliknya kehilangan sumber penghasilan yang selama ini menghidupi keluarganya.<br><br>Pernyataan yang paling tepat untuk menyimpulkan isi paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Kehadiran minimarket memudahkan warga desa berbelanja, tetapi harga barangnya lebih mahal daripada di warung kelontong.",
+      "B": "Warga desa diuntungkan oleh minimarket, sedangkan pemilik warung harus mencari pekerjaan baru di kota terdekat.",
+      "C": "Warga desa kini memiliki pilihan tempat belanja yang lebih nyaman dan buka lebih lama.",
+      "D": "Minimarket memudahkan warga desa berbelanja, tetapi kehadirannya menggeser warung kelontong yang sudah lama berdiri.",
+      "E": "Persaingan antara minimarket dan warung kelontong membuat harga kebutuhan pokok di desa menjadi lebih murah."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "twk-89-14",
+    "gambar": "",
+    "soal": "Perhatikan kalimat rumpang berikut! Data perdagangan menunjukkan nilai ...(1)... kopi naik, sedangkan ...(2)... gandum turun setelah eksportir memperoleh ...(3)... mutu internasional.<br><br>Kata baku yang tepat untuk melengkapi bagian rumpang tersebut adalah ...",
+    "opsi": {
+      "A": "eksport, impor, sertifikat",
+      "B": "ekspor, import, sertifikat",
+      "C": "ekspor, impor, sertipikat",
+      "D": "ekspor, impor, sertifikat",
+      "E": "eksport, import, sertipikat"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kata Baku",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "twk-90-14",
+    "gambar": "",
+    "soal": "Pemerintah Kota Z menambah jumlah bus pengumpan di kawasan permukiman. (2) Setiap bus dilengkapi kamera pengawas, pendingin udara, dan papan informasi rute. (3) Meskipun tarifnya tidak naik, layanan bus kini lebih sering datang. (4) Jadwal keberangkatan diumumkan melalui aplikasi, agar penumpang tidak menunggu terlalu lama. (5) Petugas juga membantu penumpang lanjut usia naik dan turun bus.<br><br>Penggunaan tanda baca yang tidak tepat terdapat pada kalimat nomor ...",
+    "opsi": {
+      "A": "(1)",
+      "B": "(2)",
+      "C": "(3)",
+      "D": "(4)",
+      "E": "(5)"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Tanda Baca (EYD)",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "twk-96-14",
+    "gambar": "",
+    "soal": "Banyak orang mengira menabung hanya bisa dilakukan oleh orang berpenghasilan besar. Padahal, kebiasaan menyisihkan uang dalam jumlah kecil secara rutin dapat menghasilkan tabungan yang cukup besar. Dengan sepuluh ribu rupiah sehari, misalnya, terkumpul lebih dari tiga juta rupiah setahun. Uang itu dapat dipakai untuk keperluan mendadak tanpa harus berutang.<br><br>Gagasan utama paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Anggapan bahwa menabung hanya bisa dilakukan orang berpenghasilan besar.",
+      "B": "Jumlah tabungan lebih dari tiga juta rupiah yang terkumpul dalam setahun.",
+      "C": "Pemakaian tabungan untuk keperluan mendadak tanpa harus berutang.",
+      "D": "Menabung dalam jumlah kecil secara rutin yang menghasilkan tabungan besar.",
+      "E": "Pentingnya penghasilan besar agar seseorang dapat menabung setiap hari."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Ide Pokok / Gagasan Utama",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "twk-100-09",
+    "gambar": "",
+    "soal": "Kalimat yang tidak efektif adalah ...",
+    "opsi": {
+      "A": "Petugas menjelaskan syarat pendaftaran kepada setiap pelamar yang datang.",
+      "B": "Hasil survei menunjukkan bahwa daripada pelanggan merasa puas dengan layanan baru.",
+      "C": "Sekolah itu mengadakan lomba membaca untuk menumbuhkan minat baca siswa.",
+      "D": "Tim medis memeriksa kesehatan para pengungsi setiap pagi dan sore.",
+      "E": "Pengelola taman memasang papan petunjuk di setiap persimpangan jalan setapak."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kalimat Efektif",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "twk-67-01",
+    "gambar": "",
+    "soal": "(1) Sejak sebuah mobil perpustakaan keliling singgah di desa itu setiap hari Sabtu pagi, anak-anak mulai antre meminjam buku cerita bahkan sebelum mobil berhenti di halaman balai desa. (2) Guru di sekolah dasar setempat mencatat jumlah siswa yang menyelesaikan tugas membaca naik hampir dua kali lipat dalam satu semester. (3) Para orang tua juga ikut meminjam buku resep, pertanian, dan kesehatan keluarga untuk dibaca di rumah setelah pulang dari sawah. (4) Karena permintaan terus bertambah dari minggu ke minggu, pengelola akhirnya menambah jadwal kunjungan menjadi dua kali seminggu.<br><br>Kesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Anak-anak di desa itu kini lebih senang membaca buku daripada bermain gawai di rumah.",
+      "B": "Pengelola perpustakaan keliling menambah jadwal kunjungan karena permintaan pinjaman buku terus bertambah.",
+      "C": "Kehadiran perpustakaan keliling menumbuhkan minat baca warga desa itu, baik anak-anak maupun orang tua.",
+      "D": "Perpustakaan keliling menjadi cara paling efektif untuk meningkatkan prestasi belajar siswa di seluruh pedesaan.",
+      "E": "Pemerintah perlu menyediakan mobil perpustakaan keliling di setiap desa agar minat baca anak meningkat."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "C"
+    }
+  }
+]

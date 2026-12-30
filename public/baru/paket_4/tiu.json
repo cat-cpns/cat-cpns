@@ -1,0 +1,662 @@
+[
+  {
+    "kode": "tiu-adapt-11",
+    "gambar": "",
+    "soal": "Semua siswa kelas XII wajib mengikuti ujian praktik. Sebagian peserta lomba cerdas cermat adalah siswa kelas XII.<br><br>Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Semua peserta lomba wajib mengikuti ujian praktik",
+      "B": "Sebagian peserta lomba wajib mengikuti ujian praktik",
+      "C": "Tidak ada peserta lomba yang wajib mengikuti ujian praktik",
+      "D": "Semua siswa kelas XII adalah peserta lomba",
+      "E": "Sebagian siswa kelas XII tidak wajib mengikuti ujian praktik"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:tiu.json#4"
+  },
+  {
+    "kode": "tiu-adapt-12",
+    "gambar": "",
+    "soal": "Semua pegawai unit keuangan wajib mengikuti pelatihan anggaran. Sebagian pegawai kantor cabang tidak mengikuti pelatihan anggaran.<br><br>Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Semua pegawai kantor cabang adalah pegawai unit keuangan",
+      "B": "Sebagian pegawai kantor cabang bukan pegawai unit keuangan",
+      "C": "Semua pegawai unit keuangan bertugas di luar kantor cabang",
+      "D": "Sebagian pegawai kantor cabang mengikuti pelatihan anggaran",
+      "E": "Tidak ada pegawai kantor cabang yang menjadi pegawai unit keuangan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_8:tiu.json#5"
+  },
+  {
+    "kode": "tiu-adapt-13",
+    "gambar": "",
+    "soal": "Semua kendaraan yang diimpor menggunakan bahan bakar listrik. Sebagian kendaraan operasional dinas adalah kendaraan impor.<br><br>Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Semua kendaraan operasional dinas menggunakan bahan bakar listrik",
+      "B": "Sebagian kendaraan operasional dinas menggunakan bahan bakar listrik",
+      "C": "Semua kendaraan listrik adalah kendaraan operasional dinas",
+      "D": "Sebagian kendaraan operasional tidak memakai bahan bakar",
+      "E": "Tidak ada kendaraan operasional yang diimpor"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_9:tiu.json#5"
+  },
+  {
+    "kode": "tiu-adapt-14",
+    "gambar": "",
+    "soal": "Semua pegawai kontrak wajib menyerahkan berkas pajak tahunan. Rina adalah pegawai kontrak di bagian arsip.<br><br>Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Rina tidak wajib menyerahkan berkas pajak tahunan",
+      "B": "Rina wajib menyerahkan berkas pajak tahunan",
+      "C": "Hanya pegawai tetap yang wajib menyerahkan berkas pajak tahunan",
+      "D": "Kewajiban itu hanya berlaku bagi pejabat",
+      "E": "Rina mungkin tidak wajib menyerahkan berkas pajak tahunan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_13:tiu.json#6"
+  },
+  {
+    "kode": "tiu-adapt-15",
+    "gambar": "",
+    "soal": "Semua peserta yang hadir tepat waktu mendapat sertifikat. Sebagian peserta dari kelompok B tidak mendapat sertifikat.<br><br>Kesimpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Semua peserta kelompok B hadir tepat waktu",
+      "B": "Sebagian peserta kelompok B tidak hadir tepat waktu",
+      "C": "Semua peserta yang mendapat sertifikat berasal dari kelompok B",
+      "D": "Tidak ada peserta kelompok B yang hadir tepat waktu",
+      "E": "Sebagian peserta kelompok B mendapat sertifikat"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Silogisme",
+      "topik": "Silogisme",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_14:tiu.json#8"
+  },
+  {
+    "kode": "tiu-adapt-16",
+    "gambar": "",
+    "soal": "Enam pegawai (A, B, C, D, E, F) duduk melingkar menghadap ke pusat. A berhadapan dengan D. B duduk tepat di sebelah kiri A. C duduk di antara D dan E. F duduk tepat di sebelah kanan D.<br><br>Siapa yang duduk berhadapan dengan B?",
+    "opsi": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "E",
+      "E": "F"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:tiu.json#9"
+  },
+  {
+    "kode": "tiu-adapt-17",
+    "gambar": "",
+    "soal": "Lima pegawai (A, B, C, D, E) mengikuti seleksi. A mendapat skor lebih tinggi daripada C tetapi lebih rendah daripada B. D mendapat skor tertinggi. E mendapat skor lebih rendah daripada C.<br><br>Urutan dari skor tertinggi ke terendah adalah ...",
+    "opsi": {
+      "A": "D, B, A, C, E",
+      "B": "D, A, B, C, E",
+      "C": "D, B, C, A, E",
+      "D": "B, D, A, C, E",
+      "E": "D, B, A, E, C"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:tiu.json#10"
+  },
+  {
+    "kode": "tiu-adapt-18",
+    "gambar": "",
+    "soal": "Enam pegawai (A, B, C, D, E, F) dibagi ke dalam dua kelompok, masing-masing tiga orang. A tidak boleh satu kelompok dengan B. C harus satu kelompok dengan D. Jika E satu kelompok dengan A, siapa yang menjadi anggota ketiga kelompok E?",
+    "opsi": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "F",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:tiu.json#11"
+  },
+  {
+    "kode": "tiu-adapt-19",
+    "gambar": "",
+    "soal": "Lima staf (Ani, Bayu, Citra, Dedi, Eka) duduk berjajar pada kursi 1 (paling kiri) sampai kursi 5 (paling kanan). Bayu duduk di kursi paling kiri. Citra duduk di kursi nomor 3. Ani duduk tepat di sebelah kanan Bayu. Dedi tidak duduk di kursi 1 atau 5. Eka duduk di kursi paling kanan.<br><br>Dedi duduk di kursi nomor ...",
+    "opsi": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5",
+      "E": "Tidak dapat ditentukan"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "C"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:tiu.json#12"
+  },
+  {
+    "kode": "tiu-adapt-20",
+    "gambar": "",
+    "soal": "Jika sebuah perusahaan menerapkan standar keselamatan kerja, maka seluruh karyawannya mendapat pelatihan K3. Perusahaan Y tidak memberikan pelatihan K3 kepada seluruh karyawannya.<br><br>Simpulan yang tepat adalah ...",
+    "opsi": {
+      "A": "Perusahaan Y mungkin menerapkan standar keselamatan kerja",
+      "B": "Perusahaan Y tidak menerapkan standar keselamatan kerja",
+      "C": "Perusahaan Y pasti melanggar hukum",
+      "D": "Pelatihan K3 tidak penting bagi Perusahaan Y",
+      "E": "Tidak dapat disimpulkan apa-apa"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Analitis",
+      "topik": "Penalaran Analitis",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_11:tiu.json#13"
+  },
+  {
+    "kode": "tiu-56-02",
+    "gambar": "",
+    "soal": "Mulai bulan Maret, Perpustakaan Daerah Kota X memperpanjang jam layanan dari pukul 16.00 menjadi pukul 21.00 pada setiap hari kerja. Setelah tiga bulan berjalan, jumlah kunjungan pelajar tercatat naik hampir dua kali lipat dibandingkan rata-rata bulanan sebelum kebijakan berlaku. Kepala perpustakaan menyatakan bahwa perpanjangan jam layanan menjadi penyebab utama meningkatnya kunjungan pelajar tersebut.<br><br>Pernyataan manakah yang paling MEMPERKUAT pernyataan kepala perpustakaan tersebut?",
+    "opsi": {
+      "A": "Biaya listrik dan honor petugas perpustakaan bertambah sekitar 25 persen setiap bulan sejak jam layanan diperpanjang hingga malam hari.",
+      "B": "Pada bulan yang sama, sekolah-sekolah di Kota X mulai mewajibkan siswa menyusun laporan bacaan dari koleksi perpustakaan daerah.",
+      "C": "Sebagian besar kunjungan tambahan pelajar tercatat antara pukul 16.00 dan 21.00 pada hari kerja sejak kebijakan itu berlaku.",
+      "D": "Sebagian besar pengunjung antara pukul 08.00 dan 16.00 adalah mahasiswa dan pegawai yang datang untuk membaca surat kabar.",
+      "E": "Kunjungan tambahan pelajar paling banyak tercatat pada jam layanan Sabtu pukul 08.00 hingga"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperkuat Argumen",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-56-03",
+    "gambar": "",
+    "soal": "Dinas Koperasi Kabupaten X menyelenggarakan pelatihan wirausaha selama tiga bulan bagi pelaku usaha mikro dari berbagai kecamatan. Dua tahun kemudian, 80 persen alumni pelatihan masih menjalankan usahanya, jauh di atas rata-rata usaha mikro baru di kabupaten tersebut. Dinas menyimpulkan bahwa materi pelatihan itu menjadi faktor utama yang membuat usaha para alumni mampu bertahan lama.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan dinas tersebut?",
+    "opsi": {
+      "A": "Peserta pelatihan hanya diterima apabila usahanya sudah berjalan minimal tiga tahun dan memiliki catatan omzet yang stabil.",
+      "B": "Sebanyak 90 persen alumni menyebut materi pengelolaan keuangan sangat membantu mereka menjaga usaha tetap berjalan dengan baik hingga sekarang.",
+      "C": "Biaya penyelenggaraan pelatihan naik setiap tahun karena jumlah pendaftar meningkat hampir dua kali lipat dibandingkan tahun pertama pelaksanaannya.",
+      "D": "Sebagian peserta mengeluhkan lokasi pelatihan yang cukup jauh dari tempat usaha mereka di desa-desa terpencil Kabupaten X.",
+      "E": "Pendaftar pelatihan hanya diterima apabila berdomisili di kabupaten tersebut dan memiliki surat keterangan usaha dari desa."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperlemah Argumen",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-56-04",
+    "gambar": "",
+    "soal": "Pada akhir tahun lalu, Desa P memasang lampu jalan tenaga surya di seluruh gang permukiman yang sebelumnya gelap gulita pada malam hari. Sepanjang tahun ini, laporan pencurian kendaraan bermotor di desa tersebut turun dari 24 kasus menjadi 9 kasus. Kepala desa menyimpulkan bahwa pemasangan lampu jalan tersebut menjadi penyebab utama turunnya pencurian kendaraan di desanya.<br><br>Pernyataan manakah yang paling MEMPERKUAT kesimpulan kepala desa tersebut?",
+    "opsi": {
+      "A": "Warga meminta tambahan lampu di jalan menuju sawah karena area tersebut masih gelap dan rawan saat malam hari.",
+      "B": "Pada tahun yang sama, warga juga membentuk pos ronda baru yang berjaga bergiliran di setiap RT hingga pagi hari.",
+      "C": "Biaya perawatan baterai lampu tenaga surya diperkirakan cukup besar dan harus ditanggung kas desa setiap dua tahun sekali.",
+      "D": "Di Desa R yang belum memasang lampu jalan, jumlah kecelakaan motor pada malam hari tahun ini tetap sama dengan tahun lalu.",
+      "E": "Di Desa 9 yang belum memasang lampu jalan, jumlah pencurian kendaraan tahun ini tetap sama dengan tahun sebelumnya."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperkuat Argumen",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-56-05",
+    "gambar": "",
+    "soal": "Sejak Kelurahan X meluncurkan aplikasi pengaduan warga pada awal semester ini, jumlah warga yang datang langsung ke kantor kelurahan untuk menyampaikan keluhan turun dari 150 menjadi 40 orang per bulan. Dalam laporan kinerjanya, lurah menyimpulkan bahwa kualitas pelayanan kelurahan telah membaik secara nyata sehingga keluhan warga jauh berkurang dibandingkan periode sebelumnya.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan lurah tersebut?",
+    "opsi": {
+      "A": "Petugas kelurahan mengikuti pelatihan pelayanan prima selama dua pekan sebelum aplikasi pengaduan resmi diluncurkan kepada seluruh warga kelurahan itu.",
+      "B": "Sebagian warga lanjut usia mengaku kesulitan memasang aplikasi pengaduan sehingga masih harus meminta bantuan anak atau tetangga mereka.",
+      "C": "Kantor kelurahan kini menyediakan ruang tunggu baru yang lebih nyaman lengkap dengan pendingin udara dan air minum gratis.",
+      "D": "Dalam periode yang sama, aplikasi menerima rata-rata 210 keluhan per bulan dari warga yang tidak lagi datang ke kantor kelurahan.",
+      "E": "Selama semester itu, aplikasi juga menerima rata-rata 35 pesan per bulan berisi pertanyaan tentang syarat pengurusan dokumen."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperlemah Argumen",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-56-06",
+    "gambar": "",
+    "soal": "Mulai semester genap, SMA X melarang siswa membawa ponsel ke dalam kelas selama jam pelajaran berlangsung. Pada akhir semester, nilai rata-rata ujian siswa naik dari 72 menjadi 81 dibandingkan semester sebelumnya. Kepala sekolah menyimpulkan bahwa larangan ponsel di kelas telah membuat konsentrasi belajar siswa meningkat sehingga nilai ujian mereka ikut naik.<br><br>Pernyataan manakah yang paling MEMPERLEMAH kesimpulan kepala sekolah tersebut?",
+    "opsi": {
+      "A": "Pada semester yang sama, dinas pendidikan menyusun soal ujian akhir dengan tingkat kesulitan yang lebih rendah dari semester sebelumnya.",
+      "B": "Guru mencatat siswa lebih sering bertanya dan lebih jarang mengantuk di kelas sejak ponsel dititipkan di loker sekolah setiap pagi.",
+      "C": "Sebagian orang tua keberatan dengan larangan tersebut karena kesulitan menghubungi anaknya ketika ada keperluan mendesak di siang hari.",
+      "D": "Sekolah menyediakan tiga telepon kantor yang dapat dipakai siswa untuk menghubungi keluarga selama jam istirahat setiap hari.",
+      "E": "Mulai semester itu, dinas pendidikan memajukan jadwal ujian akhir dari pertengahan bulan Juni menjadi akhir bulan Mei."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Memperkuat / Memperlemah Argumen",
+      "topik": "Memperlemah Argumen",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-270-01",
+    "gambar": "",
+    "soal": "Diketahui: Sebuah rental menyewakan mobil dengan tarif harian yang sama untuk setiap hari. Ditanyakan: Berapa rupiah tarif sewa mobil itu per hari? Pernyataan (1): Tarif sewanya lebih dari Rp300.000,00 per hari. Pernyataan (2): Tarif sewa mobil itu untuk 3 hari Rp1.050.000,00.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-270-02",
+    "gambar": "",
+    "soal": "Diketahui: Setiap kardus air mineral di sebuah gudang berisi botol yang sama banyak. Ditanyakan: Berapa botol air mineral dalam 5 kardus? Pernyataan (1): Satu kardus berisi 24 botol. Pernyataan (2): Setengah kardus berisi 12 botol.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-270-03",
+    "gambar": "",
+    "soal": "Diketahui: Dalam lomba cerdas cermat, setiap jawaban benar mendapat 10 poin. Ditanyakan: Berapa poin akhir Tim Garuda? Pernyataan (1): Tim Garuda menjawab benar 7 soal, dan lomba itu tidak memakai pengurangan poin. Pernyataan (2): Poin akhir Tim Garuda lebih tinggi daripada tim lawannya.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-270-04",
+    "gambar": "",
+    "soal": "Diketahui: Pak Joko dan Pak Budi masing-masing memiliki sebidang tanah. Ditanyakan: Berapa m? luas tanah Pak Joko? Pernyataan (1): Luas tanah Pak Joko 3 kali luas tanah Pak Budi. Pernyataan (2): Luas tanah Pak Budi lebih dari 100 m?.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "tiu-270-05",
+    "gambar": "",
+    "soal": "Diketahui: Ani membeli kue bolu dan kue lapis di sebuah toko kue. Ditanyakan: Berapa rupiah yang harus dibayar Ani? Pernyataan (1): Ani membeli 6 potong kue bolu dan 4 potong kue lapis. Pernyataan (2): Harga sepotong kue bolu Rp3.000,00 dan sepotong kue lapis Rp5.000,00.<br><br>Apakah pernyataan (1) dan (2) cukup untuk menjawab pertanyaan itu?",
+    "opsi": {
+      "A": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan baru cukup jika digabung, masing-masing saja tidak cukup.",
+      "D": "Masing-masing pernyataan saja sudah cukup.",
+      "E": "Digabung pun kedua pernyataan tetap tidak cukup."
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Kecukupan Data",
+      "topik": "Kecukupan Data",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-71-10",
+    "gambar": "",
+    "soal": "Pasangan perkalian berikut yang menghasilkan nilai sama adalah...",
+    "opsi": {
+      "A": "2.000 × 32 = 400 × 160",
+      "B": "1.780 × 78 = 360 × 390",
+      "C": "440 × 170 = 1.100 × 72",
+      "D": "1.400 × 50 = 260 × 250",
+      "E": "300 × 340 = 1.500 × 65"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-77-15",
+    "gambar": "",
+    "soal": "Manakah pasangan pembagian yang hasil kiri dan kanannya sama?",
+    "opsi": {
+      "A": "1.360 ÷ 850 dan 720 ÷ 450",
+      "B": "400 ÷ 150 dan 1.360 ÷ 490",
+      "C": "1.330 ÷ 950 dan 1.410 ÷ 1.000",
+      "D": "240 ÷ 310 dan 420 ÷ 560",
+      "E": "660 ÷ 550 dan 1.080 ÷ 870"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Pembagian",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-71-11",
+    "gambar": "",
+    "soal": "Persamaan perkalian yang bernilai benar adalah...",
+    "opsi": {
+      "A": "440 × 240 = 110 × 960",
+      "B": "300 × 270 = 150 × 530",
+      "C": "480 × 260 = 240 × 530",
+      "D": "340 × 450 = 170 × 880",
+      "E": "380 × 150 = 180 × 300"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-77-19",
+    "gambar": "",
+    "soal": "Pasangan pembagian berikut yang menghasilkan nilai sama adalah...",
+    "opsi": {
+      "A": "1.200 ÷ 1.350 dan 340 ÷ 360",
+      "B": "630 ÷ 420 dan 480 ÷ 310",
+      "C": "1.980 ÷ 1.560 dan 540 ÷ 420",
+      "D": "250 ÷ 400 dan 600 ÷ 960",
+      "E": "320 ÷ 400 dan 690 ÷ 920"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Pembagian",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "tiu-71-12",
+    "gambar": "",
+    "soal": "Manakah pasangan perkalian yang hasil kiri dan kanannya sama?",
+    "opsi": {
+      "A": "340 × 250 = 170 × 490",
+      "B": "480 × 170 = 120 × 660",
+      "C": "240 × 410 = 120 × 820",
+      "D": "360 × 450 = 190 × 900",
+      "E": "480 × 390 = 240 × 770"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Hitung Cepat",
+      "topik": "Kesetaraan Perkalian",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-120-03",
+    "gambar": "baru/paket_4/img/120_03_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_4/img/120_03_A.png",
+      "B": "baru/paket_4/img/120_03_B.png",
+      "C": "baru/paket_4/img/120_03_C.png",
+      "D": "baru/paket_4/img/120_03_D.png",
+      "E": "baru/paket_4/img/120_03_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-121-03",
+    "gambar": "baru/paket_4/img/121_03_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_4/img/121_03_A.png",
+      "B": "baru/paket_4/img/121_03_B.png",
+      "C": "baru/paket_4/img/121_03_C.png",
+      "D": "baru/paket_4/img/121_03_D.png",
+      "E": "baru/paket_4/img/121_03_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-123-03",
+    "gambar": "baru/paket_4/img/123_03_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_4/img/123_03_A.png",
+      "B": "baru/paket_4/img/123_03_B.png",
+      "C": "baru/paket_4/img/123_03_C.png",
+      "D": "baru/paket_4/img/123_03_D.png",
+      "E": "baru/paket_4/img/123_03_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "tiu-124-03",
+    "gambar": "baru/paket_4/img/124_03_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_4/img/124_03_A.png",
+      "B": "baru/paket_4/img/124_03_B.png",
+      "C": "baru/paket_4/img/124_03_C.png",
+      "D": "baru/paket_4/img/124_03_D.png",
+      "E": "baru/paket_4/img/124_03_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "C"
+    }
+  },
+  {
+    "kode": "tiu-125-03",
+    "gambar": "baru/paket_4/img/125_03_soal.png",
+    "soal": "Perhatikan urutan gambar berikut!<br><br>Gambar yang tepat untuk mengisi kotak (5) adalah ....",
+    "opsi": {
+      "A": "baru/paket_4/img/125_03_A.png",
+      "B": "baru/paket_4/img/125_03_B.png",
+      "C": "baru/paket_4/img/125_03_C.png",
+      "D": "baru/paket_4/img/125_03_D.png",
+      "E": "baru/paket_4/img/125_03_E.png"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Serial",
+      "topik": "Figural Serial",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "tiu-adapt-21",
+    "gambar": "baru/paket_4/img/adapt_analogi_04.png",
+    "soal": "Perhatikan pasangan gambar pada kotak soal. Gambar manakah yang memiliki hubungan setara dengan pasangan tersebut?",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_7:tiu.json#28"
+  },
+  {
+    "kode": "tiu-adapt-22",
+    "gambar": "baru/paket_4/img/adapt_analogi_05.png",
+    "soal": "Amati hubungan gambar (1) dan (2) pada kotak soal, lalu tentukan gambar yang tepat untuk mengisi kotak (4).",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_9:tiu.json#33"
+  },
+  {
+    "kode": "tiu-adapt-23",
+    "gambar": "baru/paket_4/img/adapt_analogi_06.png",
+    "soal": "Perhatikan perubahan bentuk dari kotak (1) ke kotak (2). Pilih gambar yang mengikuti pola yang sama untuk mengisi kotak (4).",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Figural Analogi",
+      "topik": "Figural Analogi",
+      "jawaban_benar": "E"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:tiu.json#33"
+  },
+  {
+    "kode": "tiu-adapt-24",
+    "gambar": "baru/paket_4/img/adapt_matriks_03.png",
+    "soal": "Perhatikan susunan gambar pada matriks 3×3 berikut. Gambar yang tepat untuk mengisi kotak bertanda tanya adalah ...",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Penalaran Matriks",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "internet:https://gaspolsukses.com/latihan-soal-cpns/tiu-penalaran-matriks/"
+  },
+  {
+    "kode": "tiu-adapt-25",
+    "gambar": "baru/paket_4/img/adapt_matriks_04.png",
+    "soal": "Amati pola jumlah dan bentuk pada setiap baris matriks berikut. Pilih gambar yang sesuai untuk menggantikan tanda tanya.",
+    "opsi": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "info": {
+      "kategori": "TIU",
+      "sub_kategori": "Penalaran Matriks",
+      "topik": "Penalaran Matriks",
+      "jawaban_benar": "C"
+    },
+    "adaptasi": true,
+    "sumber": "internet:https://gaspolsukses.com/latihan-soal-cpns/tiu-penalaran-matriks/"
+  }
+]

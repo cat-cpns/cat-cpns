@@ -1,0 +1,590 @@
+[
+  {
+    "kode": "twk-adapt-49",
+    "gambar": "",
+    "soal": "Dalam persidangan pertama BPUPKI, Ir. Soekarno menyampaikan pidato tentang usulan calon dasar negara. Tanggal penyampaian pidato tersebut kini diperingati sebagai Hari Lahir Pancasila, yaitu ...",
+    "opsi": {
+      "A": "29 Mei 1945",
+      "B": "30 Mei 1945",
+      "C": "31 Mei 1945",
+      "D": "1 Juni 1945",
+      "E": "22 Juni 1945"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Hari Lahir Pancasila",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#4"
+  },
+  {
+    "kode": "twk-adapt-50",
+    "gambar": "",
+    "soal": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (BPUPKI) dibentuk pada 1 Maret 1945. Tokoh pemerintahan pendudukan Jepang di Jawa yang membentuk badan tersebut adalah ...",
+    "opsi": {
+      "A": "Letnan Jenderal Kumakichi Harada",
+      "B": "Jenderal Kuniaki Koiso",
+      "C": "Jenderal Itagaki",
+      "D": "Jenderal Hideki Tojo",
+      "E": "Letnan Jenderal Nagano"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Pembentukan BPUPKI",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#5"
+  },
+  {
+    "kode": "twk-adapt-51",
+    "gambar": "",
+    "soal": "Di tengah masyarakat yang majemuk, nasionalisme Indonesia bersifat terbuka dan inklusif. Sikap yang paling mencerminkan sifat nasionalisme tersebut adalah ...",
+    "opsi": {
+      "A": "Menerima perbedaan suku, agama, ras, dan antargolongan sebagai bagian dari kekuatan bersama dalam membangun bangsa",
+      "B": "Menolak semua pengaruh budaya asing tanpa proses seleksi",
+      "C": "Mengutamakan kepentingan kelompok sendiri di atas kepentingan bangsa",
+      "D": "Mendukung semua bentuk kerja sama internasional tanpa syarat apa pun",
+      "E": "Menganggap bangsa lain lebih rendah dalam bidang ilmu pengetahuan dan teknologi"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Nasionalisme Indonesia yang Terbuka",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#5"
+  },
+  {
+    "kode": "twk-adapt-52",
+    "gambar": "",
+    "soal": "Wawasan Nusantara merupakan cara pandang bangsa Indonesia tentang diri dan lingkungannya yang berlandaskan Pancasila dan UUD 1945. Fungsi utama wawasan Nusantara sebagai geopolitik Indonesia adalah ...",
+    "opsi": {
+      "A": "Pedoman penyusunan kebijakan luar negeri Indonesia terhadap negara lain",
+      "B": "Panduan dan rambu-rambu dalam penyelenggaraan kehidupan berbangsa dan bernegara",
+      "C": "Landasan pembagian wilayah administrasi pemerintahan daerah",
+      "D": "Dasar penetapan besaran anggaran pertahanan dan keamanan nasional",
+      "E": "Acuan pembentukan kekuatan militer dalam menghadapi perang terbuka"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Wawasan Nusantara",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#4"
+  },
+  {
+    "kode": "twk-adapt-53",
+    "gambar": "",
+    "soal": "Dalam kehidupan politik modern, terdapat paham yang menetapkan ajaran agama tertentu sebagai hukum politik dan dasar penyelenggaraan negara secara mutlak. Paham tersebut dinamakan ...",
+    "opsi": {
+      "A": "Liberalisme",
+      "B": "Fundamentalisme",
+      "C": "Sosialisme",
+      "D": "Kapitalisme",
+      "E": "Monarkisme"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Paham Ideologi dan Bangsa",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#1"
+  },
+  {
+    "kode": "twk-adapt-54",
+    "gambar": "",
+    "soal": "Dalam pengelolaan kepegawaian, pemindahan pegawai negeri dari satu instansi ke instansi lain perlu memperhatikan faktor-faktor tertentu. Salah satu pertimbangan utamanya adalah ...",
+    "opsi": {
+      "A": "Permintaan pribadi pegawai yang bersangkutan",
+      "B": "Penerapan sanksi atas pelanggaran yang dilakukan pegawai",
+      "C": "Upaya pemerataan penghasilan antardaerah",
+      "D": "Agar pegawai dapat merasakan kebersamaan dalam bekerja",
+      "E": "Sebagai unsur perekat dan pemersatu bangsa"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Nasionalisme",
+      "topik": "Fungsi Aparatur Sipil Negara",
+      "jawaban_benar": "E"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#22"
+  },
+  {
+    "kode": "twk-adapt-55",
+    "gambar": "",
+    "soal": "Setelah pengurusan izin usahanya selesai, seorang pengusaha memberikan oleh-oleh berupa uang tunai kepada pegawai pelayanan perizinan sebagai tanda terima kasih. Sesuai peraturan perundang-undangan, tindakan yang benar bagi pegawai tersebut adalah ...",
+    "opsi": {
+      "A": "Menerima uang itu dan melaporkannya kepada atasan langsung",
+      "B": "Menolak dengan halus karena dianggap tidak sopan apabila dilaporkan",
+      "C": "Menerima uang itu lalu menyumbangkannya kepada yayasan sosial",
+      "D": "Menolak pemberian itu dan melaporkannya kepada KPK dalam waktu 30 hari kerja",
+      "E": "Menerimanya selama nilainya berada di bawah Rp 1.000.000"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Gratifikasi dan Antikorupsi",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#15"
+  },
+  {
+    "kode": "twk-adapt-56",
+    "gambar": "",
+    "soal": "Seorang pejabat memiliki saham pada perusahaan yang sedang mengikuti lelang pengadaan di instansinya. Ketika memutuskan pemenang lelang, keputusan pejabat itu berpotensi tidak objektif. Kondisi tersebut paling tepat disebut ...",
+    "opsi": {
+      "A": "Perbedaan pendapat antara pejabat publik dan masyarakat",
+      "B": "Situasi konflik kepentingan karena kepentingan pribadi dapat memengaruhi pelaksanaan tugas",
+      "C": "Persaingan antarlembaga pemerintah dalam memperebutkan anggaran",
+      "D": "Ketidaksepahaman antara atasan dan bawahan dalam pengambilan keputusan",
+      "E": "Perbedaan kepentingan antara pemerintah pusat dan pemerintah daerah"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Konflik Kepentingan",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#18"
+  },
+  {
+    "kode": "twk-adapt-57",
+    "gambar": "",
+    "soal": "Setiap aparatur sipil negara diharapkan memiliki sembilan nilai dasar antikorupsi. Berikut ini yang bukan merupakan bagian dari sembilan nilai antikorupsi tersebut adalah ...",
+    "opsi": {
+      "A": "Jujur",
+      "B": "Disiplin",
+      "C": "Tanggung jawab",
+      "D": "Kompetitif",
+      "E": "Sederhana"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Nilai Dasar Antikorupsi",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#16"
+  },
+  {
+    "kode": "twk-adapt-58",
+    "gambar": "",
+    "soal": "Sebuah instansi pemerintah menerapkan kebijakan rasionalisasi pegawai dengan membatasi penerimaan pegawai baru dan mendorong transformasi digital. Sikap ASN yang mencerminkan integritas tinggi dalam merespons kebijakan ini adalah ...",
+    "opsi": {
+      "A": "Menolak kebijakan karena menghambat kesempatan merekrut keluarga",
+      "B": "Menerima kebijakan dan meningkatkan produktivitas dengan sumber daya yang ada",
+      "C": "Menggelar demonstrasi terbuka untuk menuntut pembatalan kebijakan",
+      "D": "Bersikap apatis karena kebijakan tidak berpengaruh terhadap jabatannya",
+      "E": "Mencari celah aturan agar penerimaan pegawai tetap dapat dilakukan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Integritas dalam Efisiensi Birokrasi",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_9:twk.json#3"
+  },
+  {
+    "kode": "twk-adapt-59",
+    "gambar": "",
+    "soal": "Seorang mantan pejabat pengawas di sektor pertambangan beberapa bulan setelah berhenti langsung menduduki jabatan komisaris pada perusahaan tambang yang dulu berada di bawah pengawasannya. Kondisi semacam ini merusak prinsip integritas publik terutama karena ...",
+    "opsi": {
+      "A": "Membatasi hak individu mantan pejabat untuk mendapatkan pekerjaan setelah pensiun",
+      "B": "Menciptakan benturan kepentingan yang berpotensi memperdagangkan pengaruh dan melegalkan pelanggaran masa lalu",
+      "C": "Menurunkan efisiensi operasional perusahaan karena harus membayar gaji mantan pejabat",
+      "D": "Melanggar asas kebebasan persaingan pasar yang berlaku di tingkat global",
+      "E": "Mengurangi jangkauan pengawasan lembaga swadaya masyarakat terhadap perusahaan tersebut"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Benturan Kepentingan Pejabat",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_9:twk.json#18"
+  },
+  {
+    "kode": "twk-adapt-60",
+    "gambar": "",
+    "soal": "Upaya pemberantasan tindak pidana korupsi di Indonesia memiliki dasar hukum utama berupa undang-undang tentang pemberantasan tindak pidana korupsi, yaitu ...",
+    "opsi": {
+      "A": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001",
+      "B": "UU No. 20 Tahun 1971 jo. UU No. 22 Tahun 1999",
+      "C": "UU No. 3 Tahun 1971 jo. UU No. 2 Tahun 2000",
+      "D": "UU No. 4 Tahun 1967 jo. UU No. 1 Tahun 2001",
+      "E": "UU No. 4 Tahun 1967 jo. UU No. 2 Tahun 2001"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Integritas",
+      "topik": "Dasar Hukum Pemberantasan Korupsi",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#13"
+  },
+  {
+    "kode": "twk-adapt-61",
+    "gambar": "",
+    "soal": "Berdasarkan hukum laut internasional, wilayah laut yang ditarik dari garis dasar dengan jarak paling jauh 12 mil laut ke arah laut lepas disebut ...",
+    "opsi": {
+      "A": "Zona Ekonomi Eksklusif",
+      "B": "Landas Kontinen",
+      "C": "Laut Teritorial",
+      "D": "Daerah Pabean",
+      "E": "Batas Kedaulatan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Wilayah Kedaulatan NKRI",
+      "jawaban_benar": "C"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#7"
+  },
+  {
+    "kode": "twk-adapt-62",
+    "gambar": "",
+    "soal": "Bela negara tidak selalu berarti mengangkat senjata. Wujud bela negara yang dapat dilakukan warga sipil dalam kehidupan sehari-hari secara non-militer adalah ...",
+    "opsi": {
+      "A": "Mengikuti pendidikan wajib militer yang diselenggarakan negara",
+      "B": "Menjaga persatuan dan kesatuan bangsa dengan menghormati keberagaman",
+      "C": "Mengoperasikan alutsista pertahanan di unit militer",
+      "D": "Memimpin operasi intelijen negara di wilayah perbatasan",
+      "E": "Menjadi anggota pasukan cadangan TNI secara aktif"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara dalam Kehidupan Sehari-hari",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_10:twk.json#12"
+  },
+  {
+    "kode": "twk-adapt-63",
+    "gambar": "",
+    "soal": "Menurut salah satu teori tentang negara, negara dipandang sebagai organisasi yang memiliki kewenangan tertinggi untuk mengatur dan menyelenggarakan kehidupan masyarakat melalui serangkaian jabatan. Pandangan ini meninjau negara dari segi ...",
+    "opsi": {
+      "A": "Organisasi sosial",
+      "B": "Organisasi politik",
+      "C": "Organisasi rakyat",
+      "D": "Organisasi kesusilaan",
+      "E": "Organisasi kekuasaan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Teori Terbentuknya Negara",
+      "jawaban_benar": "E"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#24"
+  },
+  {
+    "kode": "twk-adapt-64",
+    "gambar": "",
+    "soal": "Untuk menghadapi krisis iklim global, pemerintah mendorong peralihan dari energi fosil ke energi terbarukan. Bentuk partisipasi warga negara yang paling tepat dalam upaya bela negara non-militer tersebut adalah ...",
+    "opsi": {
+      "A": "Terus menggunakan energi fosil selama harganya masih disubsidi negara",
+      "B": "Berpartisipasi mengawasi tata kelola lingkungan, melakukan efisiensi energi, dan mengadopsi teknologi ramah lingkungan",
+      "C": "Menolak pembangunan pembangkit listrik tenaga surya di wilayah tempat tinggalnya",
+      "D": "Menyerahkan seluruh tanggung jawab pemulihan iklim kepada lembaga asing",
+      "E": "Mendesak pemerintah menghentikan seluruh kegiatan industri dalam negeri secara serta-merta"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Bela Negara dalam Transisi Energi",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_9:twk.json#12"
+  },
+  {
+    "kode": "twk-adapt-65",
+    "gambar": "",
+    "soal": "Wilayah yurisdiksi suatu negara tidak hanya mencakup daratan dan perairan, tetapi juga tempat kedudukan perwakilan diplomatiknya di luar negeri. Contoh wilayah ekstra teritorial Indonesia adalah ...",
+    "opsi": {
+      "A": "Pulau-pulau kecil terluar yang berada di wilayah Indonesia",
+      "B": "Kapal perang Indonesia yang sedang berlayar di perairan Nusantara",
+      "C": "Pulau-pulau Indonesia yang belum berpenghuni",
+      "D": "Kantor dan halaman kedutaan besar Indonesia di negara lain",
+      "E": "Kantor dan halaman kedutaan besar negara asing di Jakarta"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Unsur dan Wilayah Negara",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_6:twk.json#25"
+  },
+  {
+    "kode": "twk-adapt-66",
+    "gambar": "",
+    "soal": "Di perairan Natuna Utara, kapal penjaga pantai asing kerap mengawal armada nelayan asing yang masuk ke Zona Ekonomi Eksklusif Indonesia secara sepihak. Bentuk bela negara yang paling tepat dalam menghadapi situasi tersebut adalah ...",
+    "opsi": {
+      "A": "Mengerahkan nelayan sipil untuk menghadang kapal asing secara langsung",
+      "B": "Memperkuat patroli penegakan hukum oleh TNI AL dan Bakamla serta menjaga kedaulatan ekonomi dengan melindungi nelayan nasional",
+      "C": "Menyerahkan hak pengelolaan ZEE demi menjaga stabilitas investasi asing",
+      "D": "Mengadukan sengketa itu kepada pengadilan adat setempat untuk menetapkan batas wilayah",
+      "E": "Memutuskan hubungan diplomatik dan menyatakan perang secara terbuka"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bela Negara",
+      "topik": "Kedaulatan Wilayah Laut",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_9:twk.json#17"
+  },
+  {
+    "kode": "twk-adapt-67",
+    "gambar": "",
+    "soal": "Dalam kehidupan bermasyarakat, pengambilan keputusan bersama yang dilakukan melalui musyawarah untuk mencapai mufakat merupakan wujud pengamalan Pancasila sila ke-...",
+    "opsi": {
+      "A": "Satu",
+      "B": "Dua",
+      "C": "Tiga",
+      "D": "Empat",
+      "E": "Lima"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Pengamalan Sila Keempat Pancasila",
+      "jawaban_benar": "D"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#2"
+  },
+  {
+    "kode": "twk-adapt-68",
+    "gambar": "",
+    "soal": "Ketentuan yang menegaskan bahwa Indonesia adalah negara hukum tercantum dalam UUD NRI Tahun 1945 pada ...",
+    "opsi": {
+      "A": "Pasal 1 ayat (1)",
+      "B": "Pasal 1 ayat (2)",
+      "C": "Pasal 1 ayat (3)",
+      "D": "Pasal 2 ayat (1)",
+      "E": "Pasal 3 ayat (1)"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Indonesia sebagai Negara Hukum",
+      "jawaban_benar": "C"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#4"
+  },
+  {
+    "kode": "twk-adapt-69",
+    "gambar": "",
+    "soal": "Empat konsensus kebangsaan yang menjadi fondasi kehidupan berbangsa dan bernegara bagi seluruh rakyat Indonesia adalah ...",
+    "opsi": {
+      "A": "Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika",
+      "B": "Pancasila, UUD NRI Tahun 1945, demokrasi, dan pasar bebas",
+      "C": "NKRI, otonomi daerah, pemilihan umum, dan hak asasi manusia",
+      "D": "Bhinneka Tunggal Ika, bahasa Indonesia, bendera negara, dan lagu kebangsaan",
+      "E": "Pancasila, Garis-Garis Besar Haluan Negara, Repelita, dan P4"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Empat Konsensus Kebangsaan",
+      "jawaban_benar": "A"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#27"
+  },
+  {
+    "kode": "twk-adapt-70",
+    "gambar": "",
+    "soal": "Pada lambang negara Garuda Pancasila, semboyan yang tertulis pada pita yang dicengkeram oleh kaki Garuda adalah ...",
+    "opsi": {
+      "A": "Tut Wuri Handayani",
+      "B": "Bhinneka Tunggal Ika",
+      "C": "Bersatu Kita Teguh",
+      "D": "Bersatu dalam Keberagaman",
+      "E": "NKRI Harga Mati"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Lambang Negara",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#8"
+  },
+  {
+    "kode": "twk-adapt-71",
+    "gambar": "",
+    "soal": "Berdasarkan UUD NRI Tahun 1945, bentuk negara Indonesia adalah ...",
+    "opsi": {
+      "A": "Negara serikat",
+      "B": "Negara kesatuan",
+      "C": "Negara konfederasi",
+      "D": "Negara federasi",
+      "E": "Negara persemakmuran"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Bentuk Negara dan NKRI",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#11"
+  },
+  {
+    "kode": "twk-adapt-72",
+    "gambar": "",
+    "soal": "Menjelang pelaksanaan pemilihan umum, seluruh aparatur sipil negara wajib menjaga netralitas. Perilaku yang paling tepat bagi ASN dalam pemilu adalah ...",
+    "opsi": {
+      "A": "Boleh menjadi anggota tim pemenangan calon tertentu di luar jam kerja",
+      "B": "Tidak berpihak kepada pasangan calon mana pun dan tidak ikut dalam kegiatan kampanye",
+      "C": "Wajib mendukung calon petahana karena bagian dari tugas kedinasan",
+      "D": "Boleh menggunakan fasilitas kantor untuk membantu sosialisasi calon",
+      "E": "Tidak perlu menggunakan hak pilihnya sama sekali untuk menghindari tudingan"
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Empat Konsensus Kebangsaan",
+      "topik": "Netralitas ASN dalam Pemilu",
+      "jawaban_benar": "B"
+    },
+    "adaptasi": true,
+    "sumber": "lawas:paket_18:twk.json#15"
+  },
+  {
+    "kode": "twk-67-02",
+    "gambar": "",
+    "soal": "(1) Di sepanjang jalan utama kota itu, sebagian besar toko, kafe, dan tempat makan yang baru dibuka memasang papan nama berbahasa asing dengan huruf yang besar dan mencolok. (2) Pemiliknya beralasan nama asing terdengar lebih modern dan lebih mudah menarik perhatian pembeli muda. (3) Padahal, survei kecil yang dilakukan mahasiswa setempat terhadap ratusan pengunjung menunjukkan pembeli lebih mudah mengingat toko yang namanya gampang diucapkan dalam bahasa Indonesia. (4) Beberapa toko lama yang sejak awal tetap memakai nama berbahasa Indonesia juga masih ramai dikunjungi pembeli dari berbagai usia hingga sekarang.<br><br>Simpulan paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Anggapan bahwa nama asing lebih menarik pembeli belum tentu benar karena nama berbahasa Indonesia tetap mudah diingat.",
+      "B": "Sebagian besar toko dan kafe baru di jalan utama kota itu memakai papan nama berbahasa asing.",
+      "C": "Pembeli muda di kota itu lebih tertarik mengunjungi toko yang memakai nama berbahasa asing.",
+      "D": "Pemerintah kota mewajibkan semua pemilik toko memakai bahasa Indonesia pada papan nama usahanya.",
+      "E": "Pemilik usaha sebaiknya mengganti nama tokonya ke bahasa Indonesia agar penjualannya meningkat tajam."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "twk-67-03",
+    "gambar": "",
+    "soal": "(1) Pada malam ketika hujan deras turun, sebuah pesan berantai yang disertai foto menyebut tanggul di hulu sungai telah jebol. (2) Dalam hitungan jam, ratusan warga mengungsi dengan panik sambil membawa barang seadanya dan jalan keluar kampung macet total. (3) Petugas kemudian memastikan tanggul dalam keadaan aman dan pesan itu ternyata memakai foto kejadian tahun lalu di daerah lain. (4) Beberapa warga terluka karena terburu-buru, sementara rumah yang ditinggalkan sempat dimasuki pencuri. (5) Sejak kejadian itu, pengurus kampung mengajak warga memeriksa kabar ke petugas sebelum ikut menyebarkannya.<br><br>Kesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Pengurus kampung kini mengajak warga memeriksa kabar ke petugas sebelum ikut menyebarkannya.",
+      "B": "Tanggul di hulu sungai itu sudah lama rusak sehingga warga khawatir setiap kali hujan turun.",
+      "C": "Pesan berantai di telepon genggam selalu menjadi penyebab utama kepanikan saat terjadi bencana.",
+      "D": "Hujan deras pada malam itu membuat warga kampung terpaksa mengungsi dan jalan keluar macet.",
+      "E": "Kabar bohong yang disebarkan tanpa diperiksa dapat menimbulkan kerugian nyata bagi warga yang mempercayainya."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "E"
+    }
+  },
+  {
+    "kode": "twk-75-01",
+    "gambar": "",
+    "soal": "(1) Sejak posyandu lansia di sebuah kelurahan menambah kegiatan senam pagi dan pemeriksaan tekanan darah gratis, jumlah lansia yang datang setiap bulan naik dari belasan menjadi lebih dari enam puluh orang. (2) Kader mencatat banyak peserta kini rutin minum obat sesuai anjuran dokter dan petugas puskesmas setempat. (3) Beberapa lansia bahkan mengajak tetangga yang selama ini jarang keluar rumah untuk ikut datang ke balai warga pada hari pelayanan. (4) Keluarga pun merasa lebih tenang karena kesehatan orang tua mereka terpantau setiap bulan.<br><br>Kesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Lansia di kelurahan itu lebih memilih berobat ke posyandu daripada ke rumah sakit swasta terdekat.",
+      "B": "Penambahan kegiatan di posyandu lansia membuat lansia di kelurahan itu lebih aktif menjaga kesehatannya.",
+      "C": "Kader posyandu mencatat banyak lansia kini rutin minum obat sesuai anjuran petugas puskesmas.",
+      "D": "Senam pagi terbukti menjadi cara terbaik untuk menurunkan tekanan darah lansia di seluruh Indonesia.",
+      "E": "Setiap kelurahan sebaiknya mewajibkan lansia datang ke posyandu agar kesehatannya terpantau tiap bulan."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "B"
+    }
+  },
+  {
+    "kode": "twk-75-02",
+    "gambar": "",
+    "soal": "(1) Kedai kopi yang menjual kopi dari kebun lokal kini mudah ditemukan di kota-kota besar dan ramai pengunjung pada akhir pekan. (2) Segelas kopi susu di kedai itu bisa dijual dengan harga puluhan ribu rupiah. (3) Sayangnya, keuntungan itu belum banyak dirasakan petani kopi di daerah pegunungan. (4) Mereka masih menjual biji kopi mentah kepada pengepul dengan harga rendah karena tidak memiliki alat pengolahan sendiri. (5) Akibatnya, penghasilan sebagian besar petani tetap pas-pasan walaupun nama kopi daerah mereka makin dikenal.<br><br>Simpulan paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Kedai kopi yang menjual kopi lokal ramai dikunjungi pembeli di kota besar pada akhir pekan.",
+      "B": "Petani kopi di pegunungan mulai beralih menanam sayuran karena harga biji kopi terus turun.",
+      "C": "Makin dikenalnya kopi daerah membuat penghasilan petani kopi di pegunungan ikut meningkat pesat.",
+      "D": "Ramainya bisnis kopi lokal di kota belum diikuti dengan membaiknya penghasilan petani kopi di daerah.",
+      "E": "Pemerintah daerah perlu memberikan alat pengolahan kopi kepada petani agar harga jual mereka naik."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "D"
+    }
+  },
+  {
+    "kode": "twk-88-01",
+    "gambar": "",
+    "soal": "(1) Kebakaran lahan gambut di Kabupaten X sejak awal musim kemarau menimbulkan kabut asap tebal yang menyelimuti ibu kota kabupaten. (2) Jarak pandang di jalan raya turun hingga kurang dari seratus meter pada pagi hari. (3) Sekolah-sekolah terpaksa meliburkan siswanya karena udara dinilai berbahaya bagi kesehatan anak. (4) Bandara setempat juga membatalkan belasan penerbangan karena pesawat tidak dapat mendarat dengan aman. (5) Puskesmas mencatat jumlah warga yang berobat karena sesak napas naik tiga kali lipat.<br><br>Pernyataan yang paling tepat menyimpulkan isi paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Kabut asap kebakaran lahan gambut mengganggu jalan, sekolah, penerbangan, dan kesehatan warga Kabupaten X.",
+      "B": "Pemerintah sebaiknya melarang warga membuka lahan dengan cara membakar pada musim kemarau.",
+      "C": "Bandara di Kabupaten X terpaksa membatalkan belasan penerbangan karena pesawat tidak dapat mendarat dengan aman di landasan.",
+      "D": "Kabut asap di Kabupaten X terjadi karena letusan gunung berapi yang terjadi di kabupaten tetangga.",
+      "E": "Warga Kabupaten X tetap beraktivitas seperti biasa karena kabut asap tidak berdampak apa pun."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "A"
+    }
+  },
+  {
+    "kode": "twk-88-02",
+    "gambar": "",
+    "soal": "(1) Sungai yang melintasi Desa P dahulu dipenuhi sampah dan dijauhi warga karena airnya keruh dan berbau. (2) Dua tahun lalu, pemuda desa bergotong royong membersihkan sungai dan memasang jaring penahan sampah di bagian hulu. (3) Setelah airnya jernih, mereka membuka wisata susur sungai dengan ban karet yang dikelola badan usaha desa. (4) Setiap akhir pekan, ratusan pengunjung dari kota datang untuk mencoba wisata tersebut. (5) Warga kini memperoleh penghasilan tambahan dari parkir, penyewaan ban, dan warung makan di tepi sungai.<br><br>Kesimpulan yang paling tepat untuk paragraf tersebut adalah ...",
+    "opsi": {
+      "A": "Sungai di Desa P dahulu dipenuhi sampah dan dijauhi warga karena airnya keruh dan berbau busuk.",
+      "B": "Wisata susur sungai membuat sungai Desa P kembali kotor karena banyak pengunjung membuang sampah sembarangan.",
+      "C": "Pembersihan sungai oleh pemuda Desa P membuka wisata susur sungai yang menambah penghasilan warga.",
+      "D": "Setiap desa yang dilalui sungai sebaiknya segera membuka wisata susur sungai dengan ban karet.",
+      "E": "Sungai Desa P menjadi bersih karena pemerintah provinsi membangun instalasi pengolahan air limbah."
+    },
+    "info": {
+      "kategori": "TWK",
+      "sub_kategori": "Bahasa Indonesia",
+      "topik": "Kesimpulan Paragraf",
+      "jawaban_benar": "C"
+    }
+  }
+]
